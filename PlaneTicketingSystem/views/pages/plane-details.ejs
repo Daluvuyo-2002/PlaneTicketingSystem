@@ -1,0 +1,373 @@
+<style>
+  /* Plane details specific style overrides */
+  .details-card {
+    background: var(--surface-gradient);
+    border: 1px solid var(--border);
+    border-radius: 20px;
+    padding: 36px;
+    box-shadow: var(--card-shadow);
+    margin-bottom: 30px;
+  }
+
+  .flight-details-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-bottom: 1px solid var(--border);
+    padding-bottom: 24px;
+    margin-bottom: 24px;
+  }
+
+  .flight-badge-large {
+    background: var(--primary-gradient);
+    color: #ffffff;
+    padding: 8px 16px;
+    border-radius: 8px;
+    font-weight: 700;
+    font-size: 1.1rem;
+    font-family: inherit;
+  }
+
+  .flight-timeline {
+    display: grid;
+    grid-template-columns: 1fr auto 1fr;
+    align-items: center;
+    gap: 30px;
+    margin: 40px 0;
+  }
+
+  .timeline-station {
+    text-align: center;
+  }
+
+  .timeline-station strong {
+    font-size: 2.5rem;
+    font-weight: 800;
+    color: var(--text);
+    font-family: inherit;
+    display: block;
+  }
+
+  .timeline-station .city {
+    font-size: 1.1rem;
+    color: var(--muted);
+    font-weight: 600;
+    margin-top: 4px;
+  }
+
+  .timeline-station .time {
+    font-size: 0.95rem;
+    color: var(--muted);
+    margin-top: 6px;
+  }
+
+  .timeline-path {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    position: relative;
+    width: 200px;
+  }
+
+  .timeline-line {
+    width: 100%;
+    height: 4px;
+    background: var(--border);
+    border-radius: 2px;
+    position: relative;
+  }
+
+  .timeline-line::before,
+  .timeline-line::after {
+    content: '';
+    position: absolute;
+    width: 12px;
+    height: 12px;
+    background: #3b82f6;
+    border-radius: 50%;
+    top: 50%;
+    transform: translateY(-50%);
+  }
+
+  .timeline-line::before {
+    left: 0;
+  }
+
+  .timeline-line::after {
+    right: 0;
+  }
+
+  .timeline-airplane {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%) rotate(90deg);
+    background: #090d16;
+    padding: 0 14px;
+    color: #3b82f6;
+    font-size: 1.4rem;
+  }
+
+  .specs-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 24px;
+    background: var(--inset-bg);
+    border: 1px solid var(--border);
+    border-radius: 16px;
+    padding: 24px;
+    box-shadow: none;
+  }
+
+  .spec-item {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+  }
+
+  .spec-label {
+    font-size: 0.8rem;
+    color: var(--muted);
+    text-transform: uppercase;
+    font-weight: 600;
+    letter-spacing: 0.5px;
+  }
+
+  .spec-value {
+    font-size: 1.1rem;
+    font-weight: 700;
+    color: var(--text);
+  }
+
+  .user-status-card {
+    background: rgba(16, 185, 129, 0.15);
+    border: 1px solid var(--success);
+    color: var(--text);
+    border-radius: 16px;
+    padding: 20px;
+    margin-bottom: 30px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 16px;
+  }
+
+  .user-status-left {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+    color: var(--text);
+    font-weight: 500;
+  }
+
+  .user-status-left i {
+    font-size: 1.5rem;
+    color: var(--success);
+  }
+
+  .user-status-left strong {
+    display: block;
+    font-size: 1.05rem;
+    color: var(--success);
+  }
+
+  @media (max-width: 768px) {
+    .flight-timeline {
+      grid-template-columns: 1fr;
+      gap: 20px;
+    }
+    .timeline-path {
+      width: 100%;
+      margin: 10px 0;
+    }
+    .timeline-airplane {
+      transform: translate(-50%, -50%) rotate(180deg);
+    }
+  }
+</style>
+
+<div class="animate-fade-in" id="plane-details-root">
+  <div style="text-align: center; padding: 60px;">
+    <i class="fa-solid fa-circle-notch fa-spin" style="font-size: 2rem; color: var(--accent-solid);"></i>
+    <p style="margin-top: 12px; color: #64748b;">Loading flight details...</p>
+  </div>
+</div>
+
+<script>
+  let flightId = null;
+
+  document.addEventListener('DOMContentLoaded', () => {
+    const params = new URLSearchParams(window.location.search);
+    flightId = params.get('id');
+    
+    if (!flightId) {
+      document.getElementById('plane-details-root').innerHTML = `
+        <div style="text-align: center; padding: 40px; color: var(--danger);">
+          <i class="fa-solid fa-plane-slash" style="font-size: 2.5rem; margin-bottom: 16px;"></i>
+          <h3>No Flight Selected</h3>
+          <p>Please specify a valid flight ID in the query parameters.</p>
+          <a href="/" class="btn-primary-sm" style="margin-top: 16px;">Go to Dashboard</a>
+        </div>
+      `;
+      return;
+    }
+
+    // Wait for user before executing check
+    window.addEventListener('user-loaded', () => {
+      loadFlightDetails();
+    });
+    
+    // Fallback if user is already loaded
+    const userId = localStorage.getItem('currentUserId');
+    if (userId) {
+      loadFlightDetails();
+    }
+  });
+
+  async function loadFlightDetails() {
+    try {
+      const res = await fetch(`/api/planes/${flightId}`);
+      if (!res.ok) throw new Error('Flight not found');
+      const flight = await res.json();
+      
+      const userId = localStorage.getItem('currentUserId');
+      let userTicket = null;
+      if (userId) {
+        const ticketRes = await fetch(`/api/users/${userId}/tickets`);
+        const tickets = await ticketRes.json();
+        userTicket = tickets.find(t => t.plane && t.plane._id === flightId);
+      }
+      
+      renderFlightDetails(flight, userTicket);
+    } catch (e) {
+      console.error(e);
+      document.getElementById('plane-details-root').innerHTML = `
+        <div style="text-align: center; padding: 40px; color: var(--danger);">
+          <i class="fa-solid fa-triangle-exclamation" style="font-size: 2.5rem; margin-bottom: 16px;"></i>
+          <h3>Flight Details Unavailable</h3>
+          <p>We couldn't retrieve information for this flight. It may have been deleted.</p>
+          <a href="/" class="btn-primary-sm" style="margin-top: 16px;">Go to Dashboard</a>
+        </div>
+      `;
+    }
+  }
+
+  function renderFlightDetails(flight, ticket) {
+    const root = document.getElementById('plane-details-root');
+    const depDate = new Date(flight.departureTime);
+    const arrDate = new Date(flight.arrivalTime);
+    
+    const formattedDepTime = depDate.toLocaleTimeString('en-US', { hour: '2-digit', minute: '2-digit' });
+    const formattedDepDate = depDate.toLocaleDateString('en-US', { weekday: 'long', month: 'long', day: 'numeric', year: 'numeric' });
+    const formattedArrTime = arrDate.toLocaleTimeString('en-US', { hour: '2-digit', minute: '2-digit' });
+    const formattedArrDate = arrDate.toLocaleDateString('en-US', { weekday: 'long', month: 'long', day: 'numeric', year: 'numeric' });
+
+    let statusHtml = '';
+    if (ticket) {
+      statusHtml = `
+        <div class="user-status-card animate-fade-in">
+          <div class="user-status-left">
+            <i class="fa-solid fa-circle-check"></i>
+            <div>
+              <strong>You are booked on this flight</strong>
+              <span>Your reserved seat is <strong>Seat ${ticket.seatNumber}</strong></span>
+            </div>
+          </div>
+          <a href="/my-tickets" class="btn-primary-sm" style="background: #10b981; color: #ffffff; padding: 8px 20px; text-decoration: none; border-radius: 9999px;">
+            View Pass
+          </a>
+        </div>
+      `;
+    }
+
+    root.innerHTML = `
+      <div class="header" style="margin-bottom: 16px;">
+        <div>
+          <a href="/" style="color: #64748b; text-decoration: none; font-size: 0.9rem; display: flex; align-items: center; gap: 6px; margin-bottom: 8px;">
+            <i class="fa-solid fa-chevron-left"></i> Back to Dashboard
+          </a>
+          <h1>Flight Specifications</h1>
+        </div>
+      </div>
+
+      ${statusHtml}
+
+      <div class="details-card">
+        <div class="flight-details-header">
+          <div>
+            <h2 style="margin: 0; font-size: 1.6rem; color: var(--text);">${flight.airlineCompany}</h2>
+            <p style="margin: 6px 0 0 0; color: var(--muted); font-weight: 500;">Plane Model: ${flight.planeModel}</p>
+          </div>
+          <div class="flight-badge-large">
+            Flight ${flight.flightNumber}
+          </div>
+        </div>
+
+        <!-- Journey Path -->
+        <div class="flight-timeline">
+          <div class="timeline-station">
+            <strong>${flight.departureCode || getAirportCode(flight.departureAirport)}</strong>
+            <div class="city">${getAirportCity(flight.departureAirport)}</div>
+            <div class="time" style="font-weight: 600; color: var(--text);">${formattedDepTime}</div>
+            <div class="time">${formattedDepDate}</div>
+          </div>
+
+          <div class="timeline-path">
+            <div class="timeline-line"></div>
+            <div class="timeline-airplane">
+              <i class="fa-solid fa-plane"></i>
+            </div>
+            <span style="font-size: 0.8rem; color: #94a3b8; font-weight: 600; margin-top: 14px;">Non-stop (2h 00m)</span>
+          </div>
+
+          <div class="timeline-station">
+            <strong>${flight.arrivalCode || getAirportCode(flight.arrivalAirport)}</strong>
+            <div class="city">${getAirportCity(flight.arrivalAirport)}</div>
+            <div class="time" style="font-weight: 600; color: var(--text);">${formattedArrTime}</div>
+            <div class="time">${formattedArrDate}</div>
+          </div>
+        </div>
+
+        <!-- Specifications Grid -->
+        <div class="specs-grid">
+          <div class="spec-item">
+            <span class="spec-label">Service Type</span>
+            <span class="spec-value">Commercial Aviation</span>
+          </div>
+          <div class="spec-item">
+            <span class="spec-label">Total Aircraft Capacity</span>
+            <span class="spec-value">${flight.totalSeats} passengers</span>
+          </div>
+          <div class="spec-item">
+            <span class="spec-label">Available Capacity</span>
+            <span class="spec-value" style="color: var(--success);">${flight.availableSeats} seats left</span>
+          </div>
+          <div class="spec-item">
+            <span class="spec-label">Booking Status</span>
+            <span class="spec-value">${flight.availableSeats > 0 ? 'Open' : 'Sold Out'}</span>
+          </div>
+        </div>
+
+        <div style="margin-top: 30px; display: flex; justify-content: flex-end; gap: 12px;">
+          ${!ticket && flight.availableSeats > 0 ? `
+            <a href="/book" class="btn-primary-sm" style="text-decoration: none; padding: 12px 24px; font-size: 1rem;">
+              Book a Seat on this Flight
+            </a>
+          ` : ''}
+        </div>
+      </div>
+    `;
+  }
+
+  function getAirportCode(fullName) {
+    if (!fullName) return '';
+    const match = fullName.match(/^([A-Z]{3})/);
+    return match ? match[1] : fullName.substring(0, 3).toUpperCase();
+  }
+
+  function getAirportCity(fullName) {
+    if (!fullName) return '';
+    const match = fullName.match(/\(([^)]+)\)/);
+    return match ? match[1] : fullName;
+  }
+</script>

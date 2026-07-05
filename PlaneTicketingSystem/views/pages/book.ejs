@@ -1,0 +1,719 @@
+<style>
+  /* Search & Booking page style overrides */
+  .search-section {
+    background: var(--surface-gradient);
+    border: 1px solid var(--border);
+    border-radius: 16px;
+    padding: 24px;
+    margin-bottom: 30px;
+    box-shadow: var(--card-shadow);
+  }
+
+  .search-section h2 {
+    margin: 0 0 16px 0;
+    font-size: 1.25rem;
+    color: var(--text);
+  }
+
+  .flight-grid {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 20px;
+  }
+
+  .flight-card {
+    background: var(--surface-gradient);
+    border: 1px solid var(--border);
+    border-radius: 16px;
+    padding: 24px;
+    display: grid;
+    grid-template-columns: 2fr 3fr 1.5fr;
+    align-items: center;
+    gap: 24px;
+    box-shadow: var(--card-shadow);
+    transition: transform 0.2s ease, border-color 0.2s ease, box-shadow 0.2s ease;
+  }
+
+  .flight-card:hover {
+    transform: translateY(-2px);
+    border-color: rgba(255, 255, 255, 0.15);
+  }
+
+  .airline-info {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+  }
+
+  .airline-logo-box {
+    width: 48px;
+    height: 48px;
+    background: var(--inset-bg);
+    border: 1px solid var(--border);
+    border-radius: 12px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 1.4rem;
+    color: #3b82f6;
+    box-shadow: none;
+  }
+
+  .airline-details h3 {
+    margin: 0;
+    font-size: 1.15rem;
+    color: var(--text);
+  }
+
+  .airline-details p {
+    margin: 4px 0 0 0;
+    font-size: 0.85rem;
+    color: var(--muted);
+  }
+
+  .flight-path {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 16px;
+  }
+
+  .path-endpoint {
+    text-align: center;
+    min-width: 100px;
+  }
+
+  .path-endpoint strong {
+    display: block;
+    font-size: 1.4rem;
+    color: var(--text);
+  }
+
+  .path-endpoint span {
+    font-size: 0.8rem;
+    color: var(--muted);
+    display: block;
+    margin-top: 4px;
+  }
+
+  .path-arrow-box {
+    flex: 1;
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    color: var(--muted);
+  }
+
+  .path-arrow-line {
+    width: 100%;
+    height: 2px;
+    background: var(--border);
+    position: relative;
+    margin: 10px 0;
+  }
+
+  .path-arrow-line::after {
+    content: '\f072';
+    font-family: 'Font Awesome 6 Free';
+    font-weight: 900;
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%) rotate(90deg);
+    background: #090d16;
+    padding: 0 8px;
+    color: #3b82f6;
+    font-size: 0.85rem;
+  }
+
+  .flight-pricing {
+    text-align: right;
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    align-items: flex-end;
+  }
+
+  .price-tag {
+    font-size: 1.8rem;
+    font-weight: 800;
+    color: var(--text);
+  }
+
+  .seats-left {
+    font-size: 0.85rem;
+    color: var(--success);
+    font-weight: 600;
+  }
+
+  .seats-left.low-seats {
+    color: var(--warning);
+  }
+
+  /* Booking dialog details */
+  .modal-overlay {
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background: rgba(9, 13, 22, 0.7);
+    backdrop-filter: blur(4px);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    z-index: 1000;
+    opacity: 0;
+    pointer-events: none;
+    transition: opacity 0.25s ease;
+  }
+
+  .modal-overlay.active {
+    opacity: 1;
+    pointer-events: auto;
+  }
+
+  .booking-modal {
+    background: var(--surface-gradient);
+    border: 1px solid var(--border);
+    color: var(--text);
+    border-radius: 20px;
+    padding: 30px;
+    max-width: 500px;
+    width: 90%;
+    box-shadow: var(--card-shadow);
+    transform: scale(0.95);
+    transition: transform 0.25s ease;
+  }
+
+  .modal-overlay.active .booking-modal {
+    transform: scale(1);
+  }
+
+  .modal-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 20px;
+  }
+
+  .modal-header h3 {
+    margin: 0;
+    font-size: 1.3rem;
+  }
+
+  .close-modal-btn {
+    background: none;
+    border: none;
+    color: var(--muted);
+    font-size: 1.2rem;
+    cursor: pointer;
+    padding: 4px;
+    border-radius: 50%;
+    transition: background 0.2s ease;
+  }
+
+  .close-modal-btn:hover {
+    background: rgba(255, 255, 255, 0.05);
+    color: var(--text);
+  }
+
+  .summary-card {
+    background: var(--inset-bg);
+    border: 1px solid var(--border);
+    border-radius: 12px;
+    padding: 16px;
+    margin-bottom: 20px;
+  }
+
+  .summary-row {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 8px;
+    font-size: 0.9rem;
+    color: var(--muted);
+  }
+
+  .summary-row:last-child {
+    margin-bottom: 0;
+    padding-top: 8px;
+    border-top: 1px solid var(--border);
+    font-weight: 700;
+    font-size: 1rem;
+    color: var(--text);
+  }
+
+  .seat-selector-grid {
+    display: grid;
+    grid-template-columns: repeat(6, 1fr);
+    gap: 8px;
+    margin-bottom: 24px;
+    max-height: 180px;
+    overflow-y: auto;
+    padding: 8px;
+    border: 1px solid var(--border);
+    background: var(--inset-bg);
+    border-radius: 8px;
+    box-shadow: none;
+  }
+
+  .seat-btn {
+    border: 1px solid var(--border);
+    background: var(--surface-gradient);
+    border-radius: 6px;
+    padding: 8px;
+    font-size: 0.85rem;
+    font-weight: 600;
+    cursor: pointer;
+    text-align: center;
+    transition: all 0.15s ease;
+    color: var(--text);
+  }
+
+  .seat-btn:hover {
+    border-color: #3b82f6;
+    color: var(--text);
+    background: var(--inset-bg);
+  }
+
+  .seat-btn.selected {
+    background: #2563eb;
+    color: #ffffff;
+    border-color: #2563eb;
+    box-shadow: none;
+  }
+
+  .notification-banner {
+    padding: 12px 16px;
+    border-radius: 10px;
+    font-size: 0.85rem;
+    margin-bottom: 16px;
+    display: none;
+    font-weight: 500;
+  }
+
+  .notification-banner.error {
+    background: rgba(239, 68, 68, 0.15);
+    border: 1px solid var(--danger);
+    color: #fca5a5;
+    display: block;
+  }
+
+  .notification-banner.success {
+    background: rgba(16, 185, 129, 0.15);
+    border: 1px solid var(--success);
+    color: #6ee7b7;
+    display: block;
+  }
+
+  .btn-primary-block {
+    width: 100%;
+    padding: 14px;
+    background: #2563eb;
+    color: #ffffff;
+    border: none;
+    border-radius: 9999px;
+    font-weight: 700;
+    font-size: 1rem;
+    cursor: pointer;
+    box-shadow: none;
+    transition: opacity 0.15s ease;
+  }
+
+  .btn-primary-block:hover {
+    opacity: 0.9;
+  }
+
+  .btn-primary-block:active {
+    opacity: 0.8;
+  }
+
+  .btn-primary-block:disabled {
+    background: #27272a !important;
+    color: #71717a !important;
+    cursor: not-allowed;
+    opacity: 1 !important;
+  }
+
+  @media (max-width: 820px) {
+    .flight-card {
+      grid-template-columns: 1fr;
+      text-align: center;
+      gap: 16px;
+    }
+    .flight-pricing {
+      align-items: center;
+    }
+  }
+</style>
+
+<div class="animate-fade-in">
+  <div class="header">
+    <div>
+      <h1>Find and Book Flights</h1>
+      <p>Explore real flight routes, check live scheduling availability, and book tickets instantly.</p>
+    </div>
+  </div>
+
+  <!-- Search and Filter Form -->
+  <div class="search-section">
+    <h2>Flight Search Panel</h2>
+    <div class="form-grid">
+      <div class="field">
+        <label for="search-from">Departure Location</label>
+        <select id="search-from" onchange="triggerSearch()">
+          <option value="">All Locations</option>
+          <option value="JNB">JNB - Johannesburg</option>
+          <option value="CPT">CPT - Cape Town</option>
+          <option value="DUR">DUR - Durban</option>
+          <option value="LHR">LHR - London</option>
+          <option value="JFK">JFK - New York</option>
+          <option value="NRT">NRT - Tokyo</option>
+          <option value="SYD">SYD - Sydney</option>
+          <option value="DXB">DXB - Dubai</option>
+          <option value="CDG">CDG - Paris</option>
+        </select>
+      </div>
+      <div class="field">
+        <label for="search-to">Arrival Location</label>
+        <select id="search-to" onchange="triggerSearch()">
+          <option value="">All Locations</option>
+          <option value="JNB">JNB - Johannesburg</option>
+          <option value="CPT">CPT - Cape Town</option>
+          <option value="DUR">DUR - Durban</option>
+          <option value="LHR">LHR - London</option>
+          <option value="JFK">JFK - New York</option>
+          <option value="NRT">NRT - Tokyo</option>
+          <option value="SYD">SYD - Sydney</option>
+          <option value="DXB">DXB - Dubai</option>
+          <option value="CDG">CDG - Paris</option>
+        </select>
+      </div>
+      <div class="field">
+        <label for="search-airline">Airline Company (Local Filter)</label>
+        <select id="search-airline" onchange="localFilterFlights()">
+          <option value="">All Airlines</option>
+          <option value="South African Airways">South African Airways</option>
+          <option value="British Airways">British Airways</option>
+          <option value="FlySafair">FlySafair</option>
+          <option value="Japan Airlines">Japan Airlines</option>
+          <option value="Qantas Airways">Qantas Airways</option>
+          <option value="Emirates">Emirates</option>
+          <option value="Virgin Atlantic">Virgin Atlantic</option>
+          <option value="United Airlines">United Airlines</option>
+        </select>
+      </div>
+    </div>
+  </div>
+
+  <!-- Flight Grid List -->
+  <div class="flight-grid" id="flight-list">
+    <div style="text-align: center; padding: 40px;">
+      <i class="fa-solid fa-circle-notch fa-spin" style="font-size: 2rem; color: var(--accent-solid);"></i>
+      <p style="margin-top: 12px; color: #64748b;">Finding available flights...</p>
+    </div>
+  </div>
+</div>
+
+<!-- Seat & Booking Selection Modal -->
+<div class="modal-overlay" id="booking-modal-overlay">
+  <div class="booking-modal">
+    <div class="modal-header">
+      <h3 id="modal-flight-number">Book Ticket (Flight SA302)</h3>
+      <button class="close-modal-btn" onclick="closeModal()"><i class="fa-solid fa-xmark"></i></button>
+    </div>
+
+    <div class="notification-banner" id="modal-notification"></div>
+
+    <div class="summary-card">
+      <div class="summary-row">
+        <span>Airline</span>
+        <span id="modal-airline" style="font-weight: 600;">South African Airways</span>
+      </div>
+      <div class="summary-row">
+        <span>Route</span>
+        <span id="modal-route" style="font-weight: 600;">JNB &rarr; CPT</span>
+      </div>
+      <div class="summary-row">
+        <span>Departure Time</span>
+        <span id="modal-departure" style="font-weight: 500;">Tomorrow, 14:00</span>
+      </div>
+      <div class="summary-row">
+        <span>Ticket Price</span>
+        <span class="price-tag" style="font-size: 1.15rem; color: var(--success);" id="modal-price-display">$0.00</span>
+      </div>
+    </div>
+
+    <div style="margin-bottom: 12px; font-weight: 600; font-size: 0.9rem; color: var(--muted);">
+      Select Seat: <span id="selected-seat-indicator" style="color: #3b82f6; font-weight: 700;">None</span>
+    </div>
+
+    <!-- Seat Selector Grid -->
+    <div class="seat-selector-grid" id="seat-grid">
+      <!-- Generated Seats -->
+    </div>
+
+    <button class="btn-primary-block" id="confirm-booking-btn" onclick="submitBooking()" disabled>
+      Confirm & Purchase Ticket
+    </button>
+  </div>
+</div>
+
+<script>
+  let allFlights = [];
+  let renderedFlightsList = [];
+  let selectedFlight = null;
+  let selectedSeat = null;
+
+  document.addEventListener('DOMContentLoaded', () => {
+    loadFlights();
+  });
+
+  async function loadFlights(origin = '', destination = '') {
+    const list = document.getElementById('flight-list');
+    list.innerHTML = `
+      <div style="text-align: center; padding: 40px;">
+        <i class="fa-solid fa-circle-notch fa-spin" style="font-size: 2rem; color: var(--accent-solid);"></i>
+        <p style="margin-top: 12px; color: #64748b;">Querying flight schedules...</p>
+      </div>
+    `;
+    try {
+      let url = '/api/planes';
+      if (origin || destination) {
+        url += `?origin=${origin}&destination=${destination}`;
+      }
+      const res = await fetch(url);
+      allFlights = await res.json();
+      renderedFlightsList = allFlights;
+      renderFlights(allFlights);
+    } catch (e) {
+      console.error("Error loading flights:", e);
+      list.innerHTML = `
+        <div style="text-align: center; color: var(--danger); padding: 40px;">
+          <i class="fa-solid fa-triangle-exclamation" style="font-size: 2.5rem;"></i>
+          <p style="margin-top: 12px;">Failed to load flights. Make sure server & database are online.</p>
+        </div>
+      `;
+    }
+  }
+
+  function renderFlights(flights) {
+    const list = document.getElementById('flight-list');
+    list.innerHTML = '';
+    
+    if (flights.length === 0) {
+      list.innerHTML = `
+        <div style="text-align: center; color: #64748b; padding: 40px;">
+          <i class="fa-solid fa-plane-slash" style="font-size: 2.5rem;"></i>
+          <p style="margin-top: 12px;">No flights match your filter criteria.</p>
+        </div>
+      `;
+      return;
+    }
+
+    flights.forEach(flight => {
+      const price = flight.price || 200.00;
+      const depTime = new Date(flight.departureTime);
+      const formattedTime = depTime.toLocaleTimeString('en-US', { hour: '2-digit', minute: '2-digit' });
+      const formattedDate = depTime.toLocaleDateString('en-US', { month: 'short', day: 'numeric', year: 'numeric' });
+      
+      const seatsClass = flight.availableSeats < 10 ? 'seats-left low-seats' : 'seats-left';
+      
+      list.innerHTML += `
+        <div class="flight-card">
+          <div class="airline-info">
+            <div class="airline-logo-box">
+              <i class="fa-solid fa-plane"></i>
+            </div>
+            <div class="airline-details">
+              <h3>${flight.airlineCompany}</h3>
+              <p>${flight.planeModel} &bull; <strong>${flight.flightNumber}</strong></p>
+            </div>
+          </div>
+
+          <div class="flight-path">
+            <div class="path-endpoint">
+              <strong>${flight.departureCode || getAirportCode(flight.departureAirport)}</strong>
+              <span>${formattedTime}</span>
+              <span style="font-size: 0.75rem; color: #94a3b8; font-weight: normal;">${formattedDate}</span>
+            </div>
+            <div class="path-arrow-box">
+              <div class="path-arrow-line"></div>
+              <span style="font-size: 0.75rem; color: #94a3b8; font-weight: 500;">Direct</span>
+            </div>
+            <div class="path-endpoint">
+              <strong>${flight.arrivalCode || getAirportCode(flight.arrivalAirport)}</strong>
+              <span>${new Date(flight.arrivalTime).toLocaleTimeString('en-US', { hour: '2-digit', minute: '2-digit' })}</span>
+              <span style="font-size: 0.75rem; color: #94a3b8; font-weight: normal;">${new Date(flight.arrivalTime).toLocaleDateString('en-US', { month: 'short', day: 'numeric', year: 'numeric' })}</span>
+            </div>
+          </div>
+
+          <div class="flight-pricing">
+            <span class="price-tag">$${price.toFixed(2)}</span>
+            <span class="${seatsClass}">${flight.availableSeats} of ${flight.totalSeats} seats available</span>
+            <button class="btn-primary-sm" onclick="openBookingModal('${flight._id}')" ${flight.availableSeats <= 0 ? 'disabled' : ''}>
+              ${flight.availableSeats <= 0 ? 'Sold Out' : 'Select Flight'}
+            </button>
+          </div>
+        </div>
+      `;
+    });
+  }
+
+  function triggerSearch() {
+    const fromVal = document.getElementById('search-from').value;
+    const toVal = document.getElementById('search-to').value;
+    
+    // Trigger live backend query based on locations
+    loadFlights(fromVal, toVal);
+  }
+
+  function localFilterFlights() {
+    const airline = document.getElementById('search-airline').value.toLowerCase();
+
+    const filtered = renderedFlightsList.filter(flight => {
+      return !airline || flight.airlineCompany.toLowerCase().includes(airline);
+    });
+
+    renderFlights(filtered);
+  }
+
+  function getAirportCode(fullName) {
+    if (!fullName) return '';
+    const match = fullName.match(/^([A-Z]{3})/);
+    return match ? match[1] : fullName.substring(0, 3).toUpperCase();
+  }
+
+  function openBookingModal(flightId) {
+    selectedFlight = allFlights.find(f => f._id === flightId);
+    if (!selectedFlight) return;
+
+    selectedSeat = null;
+    document.getElementById('selected-seat-indicator').textContent = 'None';
+    document.getElementById('confirm-booking-btn').disabled = true;
+
+    const banner = document.getElementById('modal-notification');
+    banner.style.display = 'none';
+    banner.className = 'notification-banner';
+
+    const price = selectedFlight.price || 200.00;
+    document.getElementById('modal-flight-number').textContent = `Book Ticket (Flight ${selectedFlight.flightNumber})`;
+    document.getElementById('modal-airline').textContent = selectedFlight.airlineCompany;
+    document.getElementById('modal-route').innerHTML = `${selectedFlight.departureCode || getAirportCode(selectedFlight.departureAirport)} &rarr; ${selectedFlight.arrivalCode || getAirportCode(selectedFlight.arrivalAirport)}`;
+    
+    const depDate = new Date(selectedFlight.departureTime);
+    document.getElementById('modal-departure').textContent = depDate.toLocaleDateString('en-US', {
+      weekday: 'short', month: 'short', day: 'numeric', hour: '2-digit', minute: '2-digit'
+    });
+    document.getElementById('modal-price-display').textContent = `$${price.toFixed(2)}`;
+
+    const seatGrid = document.getElementById('seat-grid');
+    seatGrid.innerHTML = '';
+    const rows = ['A', 'B', 'C', 'D', 'E', 'F'];
+    
+    for(let r = 1; r <= 4; r++) {
+      rows.forEach(col => {
+        const seatNo = `${r}${col}`;
+        const isOccupied = Math.random() < 0.25;
+        
+        const seatBtn = document.createElement('button');
+        seatBtn.className = 'seat-btn';
+        seatBtn.textContent = seatNo;
+        if (isOccupied) {
+          seatBtn.disabled = true;
+          seatBtn.style.background = 'var(--inset-bg)';
+          seatBtn.style.color = '#475569';
+          seatBtn.style.borderColor = 'rgba(255, 255, 255, 0.02)';
+          seatBtn.style.cursor = 'not-allowed';
+          seatBtn.style.opacity = '0.35';
+        } else {
+          seatBtn.onclick = () => selectSeat(seatNo, seatBtn);
+        }
+        seatGrid.appendChild(seatBtn);
+      });
+    }
+
+    document.getElementById('booking-modal-overlay').classList.add('active');
+  }
+
+  function selectSeat(seatNo, element) {
+    const buttons = document.querySelectorAll('#seat-grid .seat-btn');
+    buttons.forEach(btn => btn.classList.remove('selected'));
+    
+    selectedSeat = seatNo;
+    element.classList.add('selected');
+    document.getElementById('selected-seat-indicator').textContent = seatNo;
+    document.getElementById('confirm-booking-btn').disabled = false;
+  }
+
+  function closeModal() {
+    document.getElementById('booking-modal-overlay').classList.remove('active');
+    selectedFlight = null;
+    selectedSeat = null;
+  }
+
+  async function submitBooking() {
+    if (!selectedFlight || !selectedSeat) return;
+    
+    const confirmBtn = document.getElementById('confirm-booking-btn');
+    confirmBtn.disabled = true;
+    confirmBtn.textContent = 'Processing Purchase...';
+
+    const banner = document.getElementById('modal-notification');
+    banner.style.display = 'none';
+
+    const userId = localStorage.getItem('currentUserId');
+    const price = selectedFlight.price || 200.00;
+
+    try {
+      const userRes = await fetch(`/api/users/${userId}`);
+      if (!userRes.ok) throw new Error('Could not verify user account');
+      const user = await userRes.json();
+
+      if (user.balance < price) {
+        banner.textContent = `Insufficient balance. This flight costs $${price.toFixed(2)} but you only have $${Number(user.balance).toFixed(2)}.`;
+        banner.className = 'notification-banner error';
+        banner.style.display = 'block';
+        confirmBtn.disabled = false;
+        confirmBtn.textContent = 'Confirm & Purchase Ticket';
+        return;
+      }
+
+      const ticketRes = await fetch('/api/tickets', {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify({
+          userId: userId,
+          planeId: selectedFlight._id,
+          seatNumber: selectedSeat,
+          price: price
+        })
+      });
+
+      const result = await ticketRes.json();
+      if (!ticketRes.ok) {
+        throw new Error(result.message || 'Booking failed');
+      }
+
+      banner.textContent = `Success! Seat ${selectedSeat} booked. Wallet balance updated.`;
+      banner.className = 'notification-banner success';
+      banner.style.display = 'block';
+      
+      await refreshUserWallet();
+
+      setTimeout(() => {
+        closeModal();
+        window.location.href = '/my-tickets';
+      }, 1800);
+
+    } catch (err) {
+      console.error(err);
+      banner.textContent = err.message || 'Error occurred while purchasing ticket';
+      banner.className = 'notification-banner error';
+      banner.style.display = 'block';
+      confirmBtn.disabled = false;
+      confirmBtn.textContent = 'Confirm & Purchase Ticket';
+    }
+  }
+</script>

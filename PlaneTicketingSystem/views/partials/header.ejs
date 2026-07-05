@@ -1,0 +1,184 @@
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title><%= typeof title !== 'undefined' ? title : 'SkyPass' %> | SkyPass Airlines</title>
+
+<!-- Fonts & Icons -->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+<!-- Stylesheets -->
+<link rel="stylesheet" href="/style.css">
+
+<style>
+  /* Premium Design Overrides & Additions */
+  :root {
+    --primary-gradient: linear-gradient(135deg, #0f172a 0%, #1e293b 100%);
+    --accent-gradient: linear-gradient(135deg, #c07a30 0%, #e0a050 100%);
+    --accent-solid: #c07a30;
+    --accent-hover: #a0621f;
+    --success: #c07a30;
+    --warning: #f59e0b;
+    --danger: #ef4444;
+    --card-shadow: inset 1px 1px 0px rgba(255, 255, 255, 0.08), 0 20px 25px -5px rgba(0, 0, 0, 0.4);
+    --glass-bg: rgba(30, 41, 59, 0.7);
+    --glass-border: rgba(255, 255, 255, 0.05);
+  }
+
+  body {
+    font-family: 'Inter', sans-serif;
+    background: var(--bg);
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    overflow-x: hidden;
+  }
+
+  h1, h2, h3, h4, h5, h6 {
+    font-family: inherit;
+    font-weight: 600;
+  }
+
+  /* Navigation Bar styling */
+  .navbar-container {
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    width: 100%;
+    padding: 16px 24px 0 24px;
+  }
+
+  .navbar {
+    max-width: 1000px;
+    margin: 0 auto;
+    padding: 10px 24px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: #fffbf3;
+    backdrop-filter: blur(16px);
+    -webkit-backdrop-filter: blur(16px);
+    border: 1px solid rgba(140,98,53,0.18);
+    border-radius: 9999px;
+    box-shadow: 0 4px 20px rgba(140,98,53,0.12);
+  }
+
+  .logo {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    font-family: inherit;
+    font-size: 1.35rem;
+    font-weight: 800;
+    color: #1e1409;
+    text-decoration: none;
+    transition: opacity 0.2s ease;
+  }
+
+  .logo:hover {
+    opacity: 0.8;
+  }
+
+  .logo i {
+    color: #c07a30;
+    background: none;
+    font-size: 1.25rem;
+    -webkit-text-fill-color: initial;
+  }
+
+  .nav-links {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+  }
+
+  .nav-link {
+    text-decoration: none;
+    color: #7c5c38;
+    font-weight: 500;
+    font-size: 0.9rem;
+    padding: 8px 16px;
+    border-radius: 9999px;
+    transition: all 0.15s ease;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+  }
+
+  .nav-link:hover {
+    color: #1e1409;
+    background: rgba(140,98,53,0.08);
+  }
+
+  .nav-link.active {
+    color: #1a0f05;
+    background: linear-gradient(135deg, rgba(192,122,48,0.15), rgba(224,160,80,0.12));
+    border: 1px solid rgba(192,122,48,0.22);
+    font-weight: 700;
+  }
+
+  .user-badge {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    padding: 6px 14px;
+    border-radius: 9999px;
+    background: rgba(140,98,53,0.07);
+    border: 1px solid rgba(140,98,53,0.15);
+    font-size: 0.85rem;
+    font-weight: 500;
+    color: #1e1409;
+  }
+
+  .user-avatar {
+    width: 24px;
+    height: 24px;
+    border-radius: 50%;
+    background: linear-gradient(135deg, #c07a30, #e0a050);
+    color: #1a0f05;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: 700;
+    font-size: 0.75rem;
+    box-shadow: none;
+  }
+
+  .wallet {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    color: #d4943a;
+    font-weight: 600;
+  }
+
+  /* Main Area Adjustments */
+  main {
+    flex: 1;
+    width: 100%;
+    max-width: 100%;
+    padding: 0;
+    box-sizing: border-box;
+    min-height: 0;
+    overflow: hidden;
+  }
+
+  /* On non-dashboard pages, re-apply container look */
+  main.page-main {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 30px 24px;
+    overflow: visible;
+  }
+
+  /* Micro animations */
+  @keyframes fadeIn {
+    from { opacity: 0; transform: translateY(10px); }
+    to { opacity: 1; transform: translateY(0); }
+  }
+
+  .animate-fade-in {
+    animation: fadeIn 0.4s ease forwards;
+  }
+</style>

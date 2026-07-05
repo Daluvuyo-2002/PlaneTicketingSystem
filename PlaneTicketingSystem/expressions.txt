@@ -1,0 +1,2 @@
+C:\Users\Mr.Magagane\.gemini\antigravity-ide\brain\0e98f7fe-4245-4bcc-9410-21d33c44b860 ==> process.env.ASSET_SOURCE_DIR
+Mr.Magagane ==> developer

@@ -1,0 +1,252 @@
+/* Minimalist Dark Card Design System */
+:root {
+  --bg: rgb(242, 220, 162);
+  --surface: #161618;
+  --surface-gradient: linear-gradient(180deg, #1c1c1e 0%, #121214 100%);
+  --primary: #3b82f6;
+  --primary-contrast: #ffffff;
+  --border: rgba(255, 255, 255, 0.08);
+  --text: #ffffff;
+  --muted: #8e8e93;
+  --success: #c07a30;
+  --warning: #f59e0b;
+  --danger: #ef4444;
+  --inset-bg: #09090b;
+  --card-shadow: 0 8px 30px rgba(0, 0, 0, 0.6);
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: 'Inter', system-ui, -apple-system, BlinkMacSystemFont, "SF Pro Text", "SF Pro Display", "Helvetica Neue", Helvetica, Arial, sans-serif;
+  background: var(--bg);
+  color: #0f172a;
+  /* Dark text for contrast on cream bg */
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+/* Explicit text color for elements in dark cards/components to override body color */
+.card,
+.search-section,
+.flight-card,
+.booking-modal,
+.summary-card,
+.ticket-item,
+.wallet-card,
+.right-card,
+.wallet-stat-box,
+.panel-flight-card,
+.upcoming-flight-row,
+.booked-row,
+.globe-stats-row {
+  color: var(--text);
+}
+
+img {
+  max-width: 100%;
+  display: block;
+}
+
+button,
+input,
+select,
+textarea {
+  font: inherit;
+}
+
+/* Layout container */
+.app-shell {
+  min-height: 100vh;
+  padding: 24px;
+}
+
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 16px;
+}
+
+.card {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 28px;
+  box-shadow: var(--card-shadow);
+  padding: 28px;
+  position: relative;
+  transition: border-color 0.2s ease;
+}
+
+.card:hover {
+  border-color: rgba(255, 255, 255, 0.15);
+}
+
+.header {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+  gap: 16px;
+  margin-bottom: 30px;
+}
+
+.header h1 {
+  margin: 0;
+  font-family: inherit;
+  font-size: 2.2rem;
+  font-weight: 800;
+  color: #0f172a;
+  /* Dark title for cream bg contrast */
+}
+
+.header p {
+  margin: 6px 0 0 0;
+  color: #475569;
+  /* Dark muted description for cream bg contrast */
+  font-size: 1rem;
+}
+
+/* Minimalist Form Fields */
+.form-grid {
+  display: grid;
+  gap: 20px;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+}
+
+.field {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+label {
+  font-size: 0.8rem;
+  font-weight: 600;
+  color: var(--muted);
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+input,
+select,
+textarea {
+  width: 100%;
+  padding: 14px 16px;
+  border: 1px solid var(--border);
+  border-radius: 14px;
+  background: var(--inset-bg);
+  color: var(--text);
+  box-shadow: none;
+  transition: all 0.2s ease;
+}
+
+input:focus,
+select:focus,
+textarea:focus {
+  outline: none;
+  border-color: var(--primary);
+}
+
+.actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  justify-content: flex-end;
+  margin-top: 20px;
+}
+
+/* Minimalist Rounded Pill Buttons */
+button,
+.btn-primary-sm {
+  cursor: pointer;
+  border: none;
+  border-radius: 9999px;
+  padding: 12px 28px;
+  font-weight: 600;
+  font-family: 'Inter', sans-serif;
+  color: #ffffff;
+  background: #2563eb;
+  box-shadow: none;
+  transition: opacity 0.15s ease;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  transform: none;
+}
+
+button:hover,
+.btn-primary-sm:hover {
+  opacity: 0.9;
+  transform: none;
+  box-shadow: none;
+}
+
+button:active,
+.btn-primary-sm:active {
+  opacity: 0.8;
+  transform: none;
+  box-shadow: none;
+}
+
+button:disabled,
+.btn-primary-sm:disabled {
+  background: #27272a !important;
+  color: #71717a !important;
+  cursor: not-allowed;
+  opacity: 1 !important;
+}
+
+/* Ticket lists & Boarding passes */
+.ticket-list {
+  display: grid;
+  gap: 20px;
+  margin-top: 24px;
+}
+
+.ticket-item {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  padding: 24px;
+  border: 1px solid var(--border);
+  border-radius: 24px;
+  background: var(--surface);
+  box-shadow: var(--card-shadow);
+  transition: border-color 0.2s ease;
+}
+
+.ticket-item:hover {
+  border-color: rgba(255, 255, 255, 0.15);
+}
+
+.ticket-item strong {
+  display: block;
+  margin-bottom: 6px;
+  font-family: inherit;
+  font-size: 1.15rem;
+}
+
+.ticket-meta {
+  color: var(--muted);
+  font-size: 0.95rem;
+}
+
+/* Responsive adjustments */
+@media (max-width: 680px) {
+
+  .header,
+  .ticket-item {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .actions {
+    justify-content: stretch;
+  }
+}

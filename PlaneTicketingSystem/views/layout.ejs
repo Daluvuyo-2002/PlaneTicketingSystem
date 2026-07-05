@@ -1,0 +1,13 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <%- include('partials/header') %>
+</head>
+<body>
+    <%- include('partials/navbar') %>
+    <main class="<%= typeof currentPath !== 'undefined' && currentPath !== '/' ? 'page-main' : '' %>">
+        <%- body %>
+    </main>
+</body>
+<%- include('partials/footer') %>
+</html>

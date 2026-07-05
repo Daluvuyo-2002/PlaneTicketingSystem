@@ -1,0 +1,26 @@
+<div class="navbar-container">
+  <nav class="navbar">
+    <a href="/" class="logo">
+      <i class="fa-solid fa-plane-departure"></i>
+      <span>SkyPass</span>
+    </a>
+
+    <div class="nav-links">
+      <a href="/" class="nav-link <%= typeof currentPath !== 'undefined' && currentPath === '/' ? 'active' : '' %>">
+        <i class="fa-solid fa-chart-line"></i> Dashboard
+      </a>
+      <a href="/book" class="nav-link <%= typeof currentPath !== 'undefined' && currentPath === '/book' ? 'active' : '' %>">
+        <i class="fa-solid fa-ticket"></i> Book Flight
+      </a>
+      <a href="/my-tickets" class="nav-link <%= typeof currentPath !== 'undefined' && currentPath === '/my-tickets' ? 'active' : '' %>">
+        <i class="fa-solid fa-receipt"></i> My Tickets
+      </a>
+      
+      <div class="user-badge" id="nav-user-badge" style="display: none;">
+        <div class="user-avatar" id="nav-user-avatar">U</div>
+        <span id="nav-user-name">Loading...</span>
+        <span class="wallet"><i class="fa-solid fa-wallet"></i> $<span id="nav-user-balance">0.00</span></span>
+      </div>
+    </div>
+  </nav>
+</div>

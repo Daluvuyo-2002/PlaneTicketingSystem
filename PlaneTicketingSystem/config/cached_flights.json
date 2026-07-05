@@ -1,0 +1,112 @@
+[
+  {
+    "flightNumber": "SA302",
+    "airlineCompany": "South African Airways",
+    "planeModel": "Airbus A320 Jet",
+    "totalSeats": 150,
+    "availableSeats": 115,
+    "departureTime": "2026-06-23T14:15:18.199Z",
+    "arrivalTime": "2026-06-23T16:15:18.199Z",
+    "departureAirport": "JNB - OR Tambo Intl (Johannesburg)",
+    "departureCode": "JNB",
+    "departureCoordinates": {
+      "lat": -26.139,
+      "lon": 28.246
+    },
+    "arrivalAirport": "CPT - Cape Town Intl (Cape Town)",
+    "arrivalCode": "CPT",
+    "arrivalCoordinates": {
+      "lat": -33.964,
+      "lon": 18.601
+    },
+    "price": 350
+  },
+  {
+    "flightNumber": "BA6401",
+    "airlineCompany": "British Airways",
+    "planeModel": "Boeing 737 Jet",
+    "totalSeats": 150,
+    "availableSeats": 125,
+    "departureTime": "2026-06-23T22:15:18.199Z",
+    "arrivalTime": "2026-06-24T00:15:18.199Z",
+    "departureAirport": "CPT - Cape Town Intl (Cape Town)",
+    "departureCode": "CPT",
+    "departureCoordinates": {
+      "lat": -33.964,
+      "lon": 18.601
+    },
+    "arrivalAirport": "DUR - King Shaka Intl (Durban)",
+    "arrivalCode": "DUR",
+    "arrivalCoordinates": {
+      "lat": -29.614,
+      "lon": 31.119
+    },
+    "price": 280
+  },
+  {
+    "flightNumber": "FA102",
+    "airlineCompany": "FlySafair",
+    "planeModel": "Boeing 737-800 Jet",
+    "totalSeats": 150,
+    "availableSeats": 138,
+    "departureTime": "2026-06-24T06:15:18.199Z",
+    "arrivalTime": "2026-06-24T08:15:18.199Z",
+    "departureAirport": "JNB - OR Tambo Intl (Johannesburg)",
+    "departureCode": "JNB",
+    "departureCoordinates": {
+      "lat": -26.139,
+      "lon": 28.246
+    },
+    "arrivalAirport": "DUR - King Shaka Intl (Durban)",
+    "arrivalCode": "DUR",
+    "arrivalCoordinates": {
+      "lat": -29.614,
+      "lon": 31.119
+    },
+    "price": 150
+  },
+  {
+    "flightNumber": "BA175",
+    "airlineCompany": "British Airways",
+    "planeModel": "Boeing 777 Jet",
+    "totalSeats": 150,
+    "availableSeats": 110,
+    "departureTime": "2026-06-24T14:15:18.199Z",
+    "arrivalTime": "2026-06-24T16:15:18.199Z",
+    "departureAirport": "LHR - Heathrow Airport (London)",
+    "departureCode": "LHR",
+    "departureCoordinates": {
+      "lat": 51.47,
+      "lon": -0.454
+    },
+    "arrivalAirport": "JFK - John F. Kennedy Intl (New York)",
+    "arrivalCode": "JFK",
+    "arrivalCoordinates": {
+      "lat": 40.641,
+      "lon": -73.778
+    },
+    "price": 620
+  },
+  {
+    "flightNumber": "UA812",
+    "airlineCompany": "United Airlines",
+    "planeModel": "Boeing 787 Jet",
+    "totalSeats": 150,
+    "availableSeats": 142,
+    "departureTime": "2026-06-25T14:15:18.199Z",
+    "arrivalTime": "2026-06-25T16:15:18.199Z",
+    "departureAirport": "JFK - John F. Kennedy Intl (New York)",
+    "departureCode": "JFK",
+    "departureCoordinates": {
+      "lat": 40.641,
+      "lon": -73.778
+    },
+    "arrivalAirport": "CPT - Cape Town Intl (Cape Town)",
+    "arrivalCode": "CPT",
+    "arrivalCoordinates": {
+      "lat": -33.964,
+      "lon": 18.601
+    },
+    "price": 850
+  }
+]

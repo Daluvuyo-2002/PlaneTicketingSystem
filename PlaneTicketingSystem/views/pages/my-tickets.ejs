@@ -1,0 +1,1871 @@
+<!-- Load Three.js and OrbitControls for 3D Viewport -->
+<script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/three@0.128.0/examples/js/controls/OrbitControls.js"></script>
+
+<style>
+  /* 3-Column Dashboard Layout */
+  .tickets-layout-root {
+    max-width: 1400px;
+    margin: 0 auto;
+    padding: 24px 16px;
+    box-sizing: border-box;
+  }
+
+  .tickets-dashboard-grid {
+    display: grid;
+    grid-template-columns: 380px 1fr 340px;
+    gap: 24px;
+    align-items: start;
+  }
+
+  .layout-left {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+    max-height: calc(100vh - 160px);
+    overflow-y: auto;
+    padding-right: 6px;
+  }
+
+  .layout-left::-webkit-scrollbar {
+    width: 6px;
+  }
+  .layout-left::-webkit-scrollbar-track {
+    background: rgba(140, 98, 53, 0.04);
+    border-radius: 10px;
+  }
+  .layout-left::-webkit-scrollbar-thumb {
+    background: rgba(140, 98, 53, 0.15);
+    border-radius: 10px;
+  }
+  .layout-left::-webkit-scrollbar-thumb:hover {
+    background: rgba(140, 98, 53, 0.25);
+  }
+
+  .layout-center {
+    position: sticky;
+    top: 24px;
+  }
+
+  .viewport-card-wrapper {
+    width: 100%;
+  }
+
+  .viewport-card {
+    width: 100%;
+    height: 500px;
+    background: transparent;
+    border: 1px solid rgba(140, 98, 53, 0.15);
+    border-radius: 24px;
+    overflow: hidden;
+    position: relative;
+    box-shadow: 0 4px 20px rgba(140, 98, 53, 0.05);
+  }
+
+  #poolside-viewport-container {
+    width: 100%;
+    height: 100%;
+  }
+
+  .viewport-controls-hint {
+    position: absolute;
+    bottom: 12px;
+    left: 50%;
+    transform: translateX(-50%);
+    background: rgba(30, 20, 10, 0.55);
+    backdrop-filter: blur(8px);
+    border: 1px solid rgba(255, 255, 255, 0.15);
+    color: #ffffff;
+    font-size: 0.7rem;
+    font-weight: 600;
+    padding: 5px 12px;
+    border-radius: 9999px;
+    pointer-events: none;
+    display: flex;
+    align-items: center;
+    gap: 5px;
+    z-index: 10;
+    white-space: nowrap;
+  }
+
+  .layout-right {
+    position: sticky;
+    top: 24px;
+  }
+
+  /* HTML Boarding Pass Styling */
+  .tickets-list-container {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+  }
+
+  .boarding-pass {
+    background: #fffbf3;
+    border: 1px solid rgba(140, 98, 53, 0.15);
+    border-radius: 20px;
+    display: flex;
+    flex-direction: column;
+    box-shadow: 0 4px 15px rgba(140, 98, 53, 0.03);
+    overflow: hidden;
+    position: relative;
+    transition: all 0.25s ease;
+    cursor: pointer;
+  }
+
+  .boarding-pass:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 6px 20px rgba(140, 98, 53, 0.08);
+  }
+
+  .boarding-pass.selected {
+    border: 2px solid #c07a30;
+    box-shadow: 0 6px 20px rgba(192, 122, 48, 0.15);
+    background: #fffdf9;
+  }
+
+  .pass-main {
+    display: flex;
+    flex-direction: column;
+  }
+
+  .pass-header-bg {
+    position: relative;
+    height: 120px;
+    background-size: cover;
+    background-position: center;
+    color: #ffffff;
+  }
+
+  .pass-header-overlay {
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(180deg, rgba(0, 0, 0, 0.15) 0%, rgba(0, 0, 0, 0.75) 100%);
+    padding: 12px 16px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+  }
+
+  .pass-header-top {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+  }
+
+  .pass-airline {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    font-weight: 800;
+    font-size: 0.95rem;
+    letter-spacing: -0.2px;
+  }
+
+  .pass-airline i {
+    color: #e0a050;
+  }
+
+  .pass-flight-num {
+    background: rgba(255, 255, 255, 0.18);
+    border: 1px solid rgba(255, 255, 255, 0.3);
+    color: #ffffff;
+    font-weight: 700;
+    font-size: 0.7rem;
+    padding: 2px 8px;
+    border-radius: 9999px;
+  }
+
+  .pass-route {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-top: 4px;
+  }
+
+  .pass-airport {
+    color: #ffffff;
+  }
+
+  .pass-airport strong {
+    font-size: 1.6rem;
+    font-weight: 900;
+    line-height: 1;
+    display: block;
+    text-shadow: 0 2px 4px rgba(0,0,0,0.4);
+  }
+
+  .pass-city {
+    font-size: 0.7rem;
+    opacity: 0.88;
+    margin-top: 2px;
+    font-weight: 500;
+  }
+
+  .pass-flight-arrow {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    flex: 1;
+    max-width: 80px;
+    position: relative;
+  }
+
+  .pass-duration {
+    font-size: 0.6rem;
+    font-weight: 700;
+    letter-spacing: 0.05em;
+    text-transform: uppercase;
+    opacity: 0.85;
+    margin-bottom: 2px;
+    color: #e0a050;
+  }
+
+  .pass-arrow-line {
+    width: 100%;
+    height: 2px;
+    background: rgba(255, 255, 255, 0.3);
+    position: relative;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+  }
+
+  .pass-arrow-line i {
+    font-size: 0.7rem;
+    color: #e0a050;
+    background: transparent;
+  }
+
+  .pass-details-container {
+    padding: 14px 16px;
+    background: transparent;
+  }
+
+  .pass-details-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 12px;
+  }
+
+  .pass-label {
+    font-size: 0.58rem;
+    color: #8c6235;
+    text-transform: uppercase;
+    font-weight: 700;
+    letter-spacing: 0.06em;
+  }
+
+  .pass-value {
+    font-size: 0.8rem;
+    color: #1e1409;
+    font-weight: 750;
+    margin-top: 1px;
+  }
+
+  .class-badge {
+    display: inline-block;
+    padding: 1px 6px;
+    border-radius: 4px;
+    font-size: 0.65rem;
+    font-weight: 800;
+    text-transform: uppercase;
+  }
+  .class-badge.economy {
+    background: rgba(140, 98, 53, 0.08);
+    color: #8c6235;
+    border: 1px solid rgba(140, 98, 53, 0.15);
+  }
+  .class-badge.business {
+    background: rgba(192, 122, 48, 0.1);
+    color: #c07a30;
+    border: 1px solid rgba(192, 122, 48, 0.2);
+  }
+  .class-badge.first, .class-badge.first-class {
+    background: rgba(224, 160, 80, 0.15);
+    color: #b45309;
+    border: 1px solid rgba(224, 160, 80, 0.3);
+  }
+
+  /* Compact Perforation for sidebar stub */
+  .pass-stub {
+    background: rgba(140, 98, 53, 0.02);
+    border-top: 1px dashed rgba(140, 98, 53, 0.12);
+    padding: 14px 16px;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+  }
+
+  .stub-seat-info {
+    display: flex;
+    flex-direction: column;
+  }
+
+  .stub-seat {
+    font-size: 1.4rem;
+    font-weight: 850;
+    color: #c07a30;
+    line-height: 1;
+  }
+
+  .stub-barcode {
+    display: none; /* Hidden on sidebar */
+  }
+
+  .stub-ticket-no {
+    font-size: 0.6rem;
+    color: #8c6235;
+    font-family: monospace;
+    letter-spacing: 0.5px;
+    font-weight: 600;
+    margin-top: 2px;
+  }
+
+  .stub-actions {
+    display: flex;
+    gap: 8px;
+    align-items: center;
+  }
+
+  /* Action Buttons styling */
+  .btn-upgrade-stub {
+    background: linear-gradient(135deg, #c07a30, #e0a050);
+    color: #ffffff;
+    border: none;
+    padding: 6px 12px;
+    font-weight: 700;
+    font-size: 0.7rem;
+    border-radius: 9999px;
+    cursor: pointer;
+    transition: all 0.2s ease;
+    display: flex;
+    align-items: center;
+    gap: 3px;
+  }
+
+  .btn-upgrade-stub:hover {
+    opacity: 0.95;
+    transform: translateY(-1px);
+    box-shadow: 0 4px 10px rgba(192, 122, 48, 0.2);
+  }
+
+  .btn-secondary-outline {
+    background: transparent;
+    border: 1px solid rgba(140, 98, 53, 0.2);
+    color: #8c6235;
+    padding: 6px 12px;
+    font-weight: 600;
+    font-size: 0.7rem;
+    border-radius: 9999px;
+    cursor: pointer;
+    transition: all 0.2s ease;
+    display: flex;
+    align-items: center;
+    gap: 3px;
+  }
+
+  .btn-secondary-outline:hover {
+    background: rgba(140, 98, 53, 0.05);
+    border-color: rgba(140, 98, 53, 0.4);
+    color: #1e1409;
+  }
+
+  .btn-danger-outline {
+    background: transparent;
+    border: 1px solid rgba(239, 68, 68, 0.25);
+    color: #ef4444;
+    padding: 6px 12px;
+    font-weight: 600;
+    font-size: 0.7rem;
+    border-radius: 9999px;
+    cursor: pointer;
+    transition: all 0.2s ease;
+    display: flex;
+    align-items: center;
+    gap: 3px;
+  }
+
+  .btn-danger-outline:hover {
+    background: rgba(239, 68, 68, 0.05);
+    border-color: #ef4444;
+    color: #b91c1c;
+  }
+
+  /* Inline expandable technical specifications drawer */
+  .pass-specs-drawer {
+    margin-top: 10px;
+    border-top: 1px dashed rgba(140, 98, 53, 0.12);
+    padding-top: 10px;
+    animation: slideDown 0.25s ease-out forwards;
+  }
+
+  @keyframes slideDown {
+    from { opacity: 0; transform: translateY(-6px); }
+    to { opacity: 1; transform: translateY(0); }
+  }
+
+  .specs-drawer-inner {
+    background: rgba(140, 98, 53, 0.03);
+    border: 1px solid rgba(140, 98, 53, 0.08);
+    border-radius: 10px;
+    padding: 10px;
+  }
+
+  .specs-drawer-title {
+    font-size: 0.65rem;
+    font-weight: 700;
+    color: #8c6235;
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+    margin-bottom: 6px;
+    display: flex;
+    align-items: center;
+    gap: 4px;
+  }
+
+  .specs-drawer-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 8px;
+  }
+
+  .spec-tile {
+    display: flex;
+    flex-direction: column;
+    background: #ffffff;
+    border: 1px solid rgba(140, 98, 53, 0.06);
+    border-radius: 6px;
+    padding: 6px;
+  }
+
+  .tile-lbl {
+    font-size: 0.55rem;
+    color: #8c6235;
+    text-transform: uppercase;
+    font-weight: 500;
+  }
+
+  .tile-val {
+    font-size: 0.72rem;
+    font-weight: 700;
+    color: #1e1409;
+    margin-top: 1px;
+  }
+
+  .empty-state {
+    background: #fffbf3;
+    border: 1px solid rgba(140, 98, 53, 0.15);
+    border-radius: 20px;
+    padding: 40px 20px;
+    text-align: center;
+    box-shadow: 0 4px 15px rgba(140, 98, 53, 0.05);
+  }
+
+  .empty-state i {
+    font-size: 2.5rem;
+    color: rgba(192, 122, 48, 0.3);
+    margin-bottom: 16px;
+  }
+
+  .empty-state h3 {
+    margin: 0 0 8px 0;
+    font-size: 1.2rem;
+    color: #1e1409;
+    font-weight: 800;
+  }
+
+  .empty-state p {
+    margin: 0 0 20px 0;
+    color: #8c6235;
+    font-size: 0.85rem;
+    line-height: 1.4;
+  }
+
+  .refund-banner {
+    background: rgba(140, 98, 53, 0.06);
+    border: 1px solid rgba(140, 98, 53, 0.13);
+    color: #8c6235;
+    padding: 10px 14px;
+    border-radius: 12px;
+    font-size: 0.78rem;
+    font-weight: 600;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    line-height: 1.3;
+  }
+
+  /* Travel Info Card Styling */
+  .travel-info-card {
+    background: #fffbf3;
+    border: 1px solid rgba(140, 98, 53, 0.15);
+    border-radius: 24px;
+    overflow: hidden;
+    box-shadow: 0 4px 20px rgba(140, 98, 53, 0.05);
+    transition: all 0.3s ease;
+  }
+
+  .info-hero-img {
+    height: 150px;
+    background-size: cover;
+    background-position: center;
+    position: relative;
+  }
+
+  .info-hero-overlay {
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(180deg, rgba(0, 0, 0, 0.1) 0%, rgba(0, 0, 0, 0.75) 100%);
+    padding: 14px 18px;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-end;
+  }
+
+  .info-country-badge {
+    background: rgba(224, 160, 80, 0.25);
+    border: 1px solid rgba(224, 160, 80, 0.4);
+    color: #f2dca2;
+    font-size: 0.65rem;
+    font-weight: 800;
+    text-transform: uppercase;
+    letter-spacing: 0.08em;
+    padding: 2px 8px;
+    border-radius: 4px;
+    align-self: flex-start;
+    margin-bottom: 4px;
+  }
+
+  .info-city-name {
+    color: #ffffff;
+    font-size: 1.5rem;
+    font-weight: 800;
+    margin: 0;
+    text-shadow: 0 2px 4px rgba(0,0,0,0.3);
+  }
+
+  .info-body {
+    padding: 18px;
+  }
+
+  .info-desc {
+    font-size: 0.82rem;
+    line-height: 1.45;
+    color: #8c6235;
+    margin: 0 0 14px 0;
+  }
+
+  .info-airport-box {
+    background: rgba(140, 98, 53, 0.04);
+    border: 1px solid rgba(140, 98, 53, 0.08);
+    border-radius: 12px;
+    padding: 10px 12px;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin-bottom: 14px;
+  }
+
+  .info-icon-gold {
+    color: #c07a30;
+    font-size: 1rem;
+  }
+
+  .info-lbl {
+    font-size: 0.6rem;
+    color: #8c6235;
+    text-transform: uppercase;
+    font-weight: 700;
+    letter-spacing: 0.05em;
+    display: block;
+  }
+
+  .info-val {
+    font-size: 0.8rem;
+    color: #1e1409;
+    font-weight: 750;
+    margin-top: 1px;
+  }
+
+  .info-stats-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 10px;
+    margin-bottom: 14px;
+  }
+
+  .info-stat-item {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+  }
+
+  .info-icon {
+    color: #8c6235;
+    font-size: 0.9rem;
+    width: 14px;
+    text-align: center;
+  }
+
+  .info-attractions {
+    margin-bottom: 14px;
+  }
+
+  .attractions-tags {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 4px;
+  }
+
+  .attraction-tag {
+    background: rgba(140, 98, 53, 0.05);
+    border: 1px solid rgba(140, 98, 53, 0.1);
+    color: #8c6235;
+    font-size: 0.68rem;
+    font-weight: 600;
+    padding: 3px 8px;
+    border-radius: 9999px;
+  }
+
+  .info-divider {
+    height: 1px;
+    background: rgba(140, 98, 53, 0.1);
+    margin: 14px 0;
+  }
+
+  .booking-summary-box {
+    background: rgba(192, 122, 48, 0.04);
+    border: 1px solid rgba(192, 122, 48, 0.1);
+    border-radius: 12px;
+    padding: 12px;
+  }
+
+  .summary-title {
+    font-size: 0.7rem;
+    font-weight: 800;
+    color: #c07a30;
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+    display: flex;
+    align-items: center;
+    gap: 5px;
+    margin-bottom: 8px;
+  }
+
+  .summary-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 8px;
+  }
+
+  .summary-lbl {
+    font-size: 0.58rem;
+    color: #8c6235;
+    text-transform: uppercase;
+    font-weight: 600;
+    display: block;
+  }
+
+  .summary-val {
+    font-size: 0.78rem;
+    color: #1e1409;
+    font-weight: 700;
+    margin-top: 1px;
+    display: block;
+  }
+
+  .travel-info-placeholder {
+    border: 1px dashed rgba(140, 98, 53, 0.25);
+    background: rgba(140, 98, 53, 0.02);
+    border-radius: 24px;
+    padding: 40px 20px;
+    text-align: center;
+    color: #8c6235;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    min-height: 320px;
+  }
+
+  .travel-info-placeholder i {
+    font-size: 2.2rem;
+    color: rgba(140, 98, 53, 0.2);
+    margin-bottom: 12px;
+  }
+
+  .travel-info-placeholder h3 {
+    margin: 0 0 6px 0;
+    font-size: 1.05rem;
+    font-weight: 750;
+    color: #1e1409;
+  }
+
+  .travel-info-placeholder p {
+    margin: 0;
+    font-size: 0.78rem;
+    line-height: 1.45;
+    color: #8c6235;
+  }
+
+  /* Dialog modal styles */
+  .modal-overlay {
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background: rgba(9, 13, 22, 0.75);
+    backdrop-filter: blur(4px);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    z-index: 1000;
+    opacity: 0;
+    pointer-events: none;
+    transition: opacity 0.25s ease;
+  }
+
+  .modal-overlay.active {
+    opacity: 1;
+    pointer-events: auto;
+  }
+
+  .booking-modal {
+    background: #fffbf3;
+    border: 1px solid rgba(140, 98, 53, 0.2);
+    border-radius: 20px;
+    padding: 24px;
+    width: 90%;
+    box-shadow: 0 10px 40px rgba(0, 0, 0, 0.15);
+    transform: scale(0.95);
+    transition: transform 0.25s ease;
+  }
+
+  .modal-overlay.active .booking-modal {
+    transform: scale(1);
+  }
+
+  /* Upgrade options modal cards styling */
+  .upgrade-option-card {
+    background: rgba(140, 98, 53, 0.03);
+    border: 1px solid rgba(140, 98, 53, 0.1);
+    border-radius: 12px;
+    padding: 12px 14px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    cursor: pointer;
+    transition: all 0.2s ease;
+  }
+
+  .upgrade-option-card:hover:not(.disabled) {
+    background: rgba(140, 98, 53, 0.06);
+    border-color: rgba(192, 122, 48, 0.3);
+    transform: translateY(-1px);
+  }
+
+  .upgrade-option-card.selected {
+    background: rgba(192, 122, 48, 0.08);
+    border-color: #c07a30;
+    box-shadow: 0 4px 12px rgba(192, 122, 48, 0.1);
+  }
+
+  .upgrade-option-card.disabled {
+    opacity: 0.4;
+    cursor: not-allowed;
+  }
+
+  .upgrade-option-left {
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+    max-width: 80%;
+  }
+
+  .upgrade-badge {
+    align-self: flex-start;
+    padding: 1px 6px;
+    border-radius: 4px;
+    font-size: 0.6rem;
+    font-weight: 800;
+    text-transform: uppercase;
+  }
+
+  .upgrade-badge.business {
+    background: rgba(192, 122, 48, 0.12);
+    color: #c07a30;
+    border: 1px solid rgba(192, 122, 48, 0.2);
+  }
+
+  .upgrade-badge.first {
+    background: rgba(224, 160, 80, 0.15);
+    color: #b45309;
+    border: 1px solid rgba(224, 160, 80, 0.3);
+  }
+
+  .upgrade-desc {
+    font-size: 0.72rem;
+    color: #8c6235;
+    line-height: 1.35;
+  }
+
+  .upgrade-price {
+    font-size: 1rem;
+    font-weight: 800;
+    color: #c07a30;
+  }
+
+  .notification-banner {
+    padding: 10px;
+    border-radius: 6px;
+    font-size: 0.8rem;
+    font-weight: 600;
+    margin-bottom: 12px;
+    text-align: center;
+  }
+
+  .notification-banner.success {
+    background: rgba(16, 185, 129, 0.12);
+    color: #10b981;
+    border: 1px solid rgba(16, 185, 129, 0.25);
+  }
+
+  .notification-banner.error {
+    background: rgba(239, 68, 68, 0.12);
+    color: #ef4444;
+    border: 1px solid rgba(239, 68, 68, 0.25);
+  }
+
+  /* Responsive Grid Adjustments */
+  @media (max-width: 1200px) {
+    .tickets-dashboard-grid {
+      grid-template-columns: 360px 1fr;
+      gap: 20px;
+    }
+    .layout-right {
+      grid-column: span 2;
+      position: static;
+    }
+  }
+
+  @media (max-width: 900px) {
+    .tickets-dashboard-grid {
+      grid-template-columns: 1fr;
+      gap: 20px;
+    }
+    .layout-left {
+      max-height: none;
+      overflow-y: visible;
+      padding-right: 0;
+    }
+    .layout-center {
+      position: static;
+    }
+    .viewport-card {
+      height: 350px;
+    }
+    .layout-right {
+      grid-column: span 1;
+    }
+  }
+</style>
+
+<div class="tickets-layout-root animate-fade-in">
+  <div class="header" style="margin-bottom: 20px;">
+    <div>
+      <h1 style="color: #1e1409;">My Boarding Passes</h1>
+      <p style="color: #8c6235;">Manage your bookings and explore detailed travel guides for your destinations.</p>
+    </div>
+  </div>
+
+  <div class="tickets-dashboard-grid">
+    <!-- Left Column: Tickets List -->
+    <div class="layout-left">
+      <div class="refund-banner" style="margin-bottom: 16px;">
+        <i class="fa-solid fa-circle-info" style="font-size: 1.1rem; color: #c07a30; margin-top: 1px;"></i>
+        <span>60% refund active for cancellations. Upgrade premium seating below.</span>
+      </div>
+      <div class="tickets-list-container" id="tickets-container">
+        <div style="text-align: center; padding: 40px;">
+          <i class="fa-solid fa-circle-notch fa-spin" style="font-size: 2rem; color: var(--accent-solid);"></i>
+          <p style="margin-top: 12px; color: #8c6235;">Loading boarding passes...</p>
+        </div>
+      </div>
+    </div>
+
+    <!-- Center Column: 3D Luggage Viewport -->
+    <div class="layout-center">
+      <div class="viewport-card-wrapper">
+        <div class="viewport-card">
+          <div id="poolside-viewport-container"></div>
+          <div class="viewport-controls-hint">
+            <i class="fa-solid fa-arrows-spin"></i> Click & drag to rotate luggage &bull; Scroll to zoom
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Right Column: Travel Info Card -->
+    <div class="layout-right">
+      <div id="travel-info-container">
+        <!-- Render placeholder initially -->
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- Custom Cancel Confirmation Modal -->
+<div class="modal-overlay" id="cancel-confirm-modal">
+  <div class="booking-modal" style="max-width: 420px; text-align: center;">
+    <div style="font-size: 3rem; color: #ef4444; margin-bottom: 16px;">
+      <i class="fa-solid fa-triangle-exclamation"></i>
+    </div>
+    <h3 style="margin: 0 0 10px 0; font-size: 1.4rem; color: #1e1409; font-weight: 800;">Cancel Flight Reservation?</h3>
+    <p style="color: #8c6235; font-size: 0.95rem; margin: 0 0 20px 0; line-height: 1.55;">
+      Are you sure you want to cancel this flight? You will receive a 60% refund of <strong id="cancel-refund-display" style="color: #c07a30;">$0.00</strong> immediately back to your wallet.
+    </p>
+    
+    <div style="display: flex; gap: 12px; justify-content: stretch;">
+      <button class="btn-secondary-outline" style="flex: 1; padding: 12px 24px;" onclick="closeCancelModal()">No, Keep Flight</button>
+      <button class="btn-primary-sm" style="flex: 1; background: #ef4444; color: #ffffff; border: none; border-radius: 9999px; outline: none; padding: 12px 24px; font-weight:700;" id="confirm-cancel-btn">Yes, Cancel Flight</button>
+    </div>
+  </div>
+</div>
+
+<!-- Upgrade Class Modal -->
+<div class="modal-overlay" id="upgrade-class-modal">
+  <div class="booking-modal" style="max-width: 440px;">
+    <div style="text-align: center; margin-bottom: 20px;">
+      <div style="font-size: 2.8rem; color: #c07a30; margin-bottom: 10px;">
+        <i class="fa-solid fa-crown"></i>
+      </div>
+      <h3 style="margin: 0; font-size: 1.4rem; color: #1e1409; font-weight: 800;">Upgrade Cabin Class</h3>
+      <p style="margin: 4px 0 0 0; color: #8c6235; font-size: 0.85rem;">Enhance your journey with premium comfort and luxury dining.</p>
+    </div>
+
+    <div style="background: rgba(140,98,53,0.06); border: 1px solid rgba(140,98,53,0.12); border-radius: 12px; padding: 12px 16px; margin-bottom: 20px; text-align: center;">
+      <span style="font-size: 0.65rem; text-transform: uppercase; color: #8c6235; font-weight: 700; letter-spacing: 0.05em; display: block;">Current Seat</span>
+      <div id="upgrade-modal-current-info" style="font-weight: 750; color: #1e1409; font-size: 1rem; margin-top: 2px;">Economy (Seat 12A)</div>
+    </div>
+
+    <div style="display: flex; flex-direction: column; gap: 12px; margin-bottom: 24px;">
+      <!-- Business Option -->
+      <div class="upgrade-option-card" id="opt-business" onclick="selectUpgradeOption('Business', 150)">
+        <div class="upgrade-option-left">
+          <span class="upgrade-badge business">Business Class</span>
+          <span class="upgrade-desc">Premium lounge access, wider reclining seats, priority check-in, and chef-curated meals.</span>
+        </div>
+        <div class="upgrade-price">+$150</div>
+      </div>
+
+      <!-- First Class Option -->
+      <div class="upgrade-option-card" id="opt-first" onclick="selectUpgradeOption('First', 300)">
+        <div class="upgrade-option-left">
+          <span class="upgrade-badge first">First Class</span>
+          <span class="upgrade-desc">Private suite, fully lie-flat bed seats, complimentary champagne, and luxury amenities.</span>
+        </div>
+        <div class="upgrade-price">+$300</div>
+      </div>
+    </div>
+
+    <div id="upgrade-notification" class="notification-banner" style="margin-bottom: 16px; display: none;"></div>
+
+    <div style="display: flex; gap: 12px; justify-content: stretch;">
+      <button class="btn-secondary-outline" style="flex: 1; padding: 12px 24px;" onclick="closeUpgradeModal()">Cancel</button>
+      <button class="btn-primary-sm" style="flex: 1; background: linear-gradient(135deg, #c07a30, #e0a050); color: #ffffff; border: none; border-radius: 9999px; outline: none; padding: 12px 24px; font-weight:700;" id="confirm-upgrade-btn" disabled onclick="submitUpgrade()">Confirm Upgrade</button>
+    </div>
+  </div>
+</div>
+
+<script>
+  let activeTicketId = null;
+  let selectedUpgradeClass = null;
+  let selectedUpgradeCost = 0;
+  let allTickets = [];
+
+  // Destination Details Lookup Database
+  const destDetailsLookup = {
+    CPT: {
+      city: 'Cape Town',
+      country: 'South Africa',
+      airport: 'Cape Town International Airport (CPT)',
+      image: 'https://images.unsplash.com/photo-1580618672591-eb180b1a973f?auto=format&fit=crop&w=600&q=80',
+      weather: '21°C Sunny',
+      weatherIcon: 'fa-sun',
+      timezone: 'GMT+2 (SAST)',
+      currency: 'South African Rand (ZAR)',
+      language: 'English, Afrikaans, Xhosa',
+      duration: '2H 00M (From JNB)',
+      attractions: ['Table Mountain', 'Robben Island', 'V&A Waterfront', 'Cape Point'],
+      desc: 'Cape Town is a port city on South Africa’s southwest coast, on a peninsula beneath the imposing Table Mountain.'
+    },
+    JNB: {
+      city: 'Johannesburg',
+      country: 'South Africa',
+      airport: 'O.R. Tambo International Airport (JNB)',
+      image: 'https://images.unsplash.com/photo-1516026672322-bc52d61a55d5?auto=format&fit=crop&w=600&q=80',
+      weather: '18°C Partly Cloudy',
+      weatherIcon: 'fa-cloud-sun',
+      timezone: 'GMT+2 (SAST)',
+      currency: 'South African Rand (ZAR)',
+      language: 'English, Zulu, Sotho',
+      duration: '2H 00M (From CPT)',
+      attractions: ['Apartheid Museum', 'Constitution Hill', 'Soweto Tour', 'Gold Reef City'],
+      desc: 'Johannesburg, South Africa\'s biggest city and capital of Gauteng province, began as a 19th-century gold-mining settlement.'
+    },
+    LHR: {
+      city: 'London',
+      country: 'United Kingdom',
+      airport: 'Heathrow Airport (LHR)',
+      image: 'https://images.unsplash.com/photo-1513635269975-59663e0ac1ad?auto=format&fit=crop&w=600&q=80',
+      weather: '14°C Light Rain',
+      weatherIcon: 'fa-cloud-showers-heavy',
+      timezone: 'GMT+1 (BST)',
+      currency: 'British Pound (GBP)',
+      language: 'English',
+      duration: '11H 30M (Direct)',
+      attractions: ['Tower of London', 'British Museum', 'London Eye', 'Big Ben'],
+      desc: 'London, the capital of England and the United Kingdom, is a 21st-century city with history stretching back to Roman times.'
+    },
+    JFK: {
+      city: 'New York',
+      country: 'United States',
+      airport: 'John F. Kennedy International Airport (JFK)',
+      image: 'https://images.unsplash.com/photo-1496442226666-8d4d0e62e6e9?auto=format&fit=crop&w=600&q=80',
+      weather: '25°C Sunny',
+      weatherIcon: 'fa-sun',
+      timezone: 'GMT-4 (EDT)',
+      currency: 'US Dollar (USD)',
+      language: 'English',
+      duration: '15H 15M (1 Stop)',
+      attractions: ['Statue of Liberty', 'Central Park', 'Times Square', 'Empire State Building'],
+      desc: 'New York City comprises 5 boroughs sitting where the Hudson River meets the Atlantic Ocean. At its core is Manhattan, a densely populated borough.'
+    },
+    DEFAULT: {
+      city: 'Destination View',
+      country: 'Travel Adventure',
+      airport: 'International Hub',
+      image: 'https://images.unsplash.com/photo-1470071459604-3b5ec3a7fe05?auto=format&fit=crop&w=600&q=80',
+      weather: '20°C Mild',
+      weatherIcon: 'fa-thermometer-half',
+      timezone: 'Local Time',
+      currency: 'Universal',
+      language: 'Multilingual',
+      duration: 'Varies',
+      attractions: ['Local Landmarks', 'Scenic Views', 'Cultural Sites'],
+      desc: 'Explore the sights and sounds of your chosen destination.'
+    }
+  };
+
+  // Three.js instances
+  let scene, camera, renderer, controls;
+  const textureLoader = new THREE.TextureLoader();
+
+  window.addEventListener('user-loaded', (e) => {
+    const user = e.detail;
+    loadTickets(user._id);
+  });
+
+  // Fallback load
+  document.addEventListener('DOMContentLoaded', () => {
+    const userId = localStorage.getItem('currentUserId');
+    if (userId) {
+      loadTickets(userId);
+    }
+  });
+
+  async function loadTickets(userId) {
+    try {
+      const res = await fetch(`/api/users/${userId}/tickets`);
+      allTickets = await res.json();
+      renderTickets(allTickets);
+      
+      // Initialize Three.js scene
+      if (!scene) {
+        initThreeJS();
+      }
+
+      // Auto-select first ticket if available
+      if (allTickets.length > 0) {
+        selectTicket(allTickets[0]._id);
+      } else {
+        renderTravelPlaceholder();
+      }
+    } catch (e) {
+      console.error(e);
+      document.getElementById('tickets-container').innerHTML = `
+        <div style="text-align: center; color: var(--danger); padding: 40px;">
+          <i class="fa-solid fa-triangle-exclamation" style="font-size: 2.5rem;"></i>
+          <p style="margin-top: 12px;">Failed to load boarding passes. Make sure the database is online.</p>
+        </div>
+      `;
+      renderTravelPlaceholder();
+    }
+  }
+
+  function selectTicket(ticketId) {
+    // Highlights the selected card
+    const cards = document.querySelectorAll('.boarding-pass');
+    cards.forEach(card => card.classList.remove('selected'));
+
+    const selectedCard = document.getElementById(`ticket-${ticketId}`);
+    if (selectedCard) {
+      selectedCard.classList.add('selected');
+    }
+
+    const ticket = allTickets.find(t => t._id === ticketId);
+    if (ticket) {
+      renderTravelInfo(ticket);
+    } else {
+      renderTravelPlaceholder();
+    }
+  }
+
+  function renderTravelInfo(ticket) {
+    const container = document.getElementById('travel-info-container');
+    if (!container) return;
+
+    const plane = ticket.plane;
+    if (!plane) return;
+
+    const destCode = plane.arrivalCode || getAirportCode(plane.arrivalAirport);
+    const details = destDetailsLookup[destCode] || destDetailsLookup.DEFAULT;
+    const ticketClass = ticket.seatClass || 'Economy';
+
+    container.innerHTML = `
+      <div class="travel-info-card animate-fade-in">
+        <div class="info-hero-img" style="background-image: url('${details.image}')">
+          <div class="info-hero-overlay">
+            <span class="info-country-badge">${details.country}</span>
+            <h2 class="info-city-name">${details.city}</h2>
+          </div>
+        </div>
+        
+        <div class="info-body">
+          <p class="info-desc">${details.desc}</p>
+          
+          <div class="info-airport-box">
+            <i class="fa-solid fa-plane-arrival info-icon-gold"></i>
+            <div>
+              <span class="info-lbl">Arrival Airport</span>
+              <span class="info-val">${details.airport}</span>
+            </div>
+          </div>
+          
+          <div class="info-stats-grid">
+            <div class="info-stat-item">
+              <i class="fa-solid ${details.weatherIcon} info-icon"></i>
+              <div>
+                <span class="info-lbl">Weather</span>
+                <span class="info-val">${details.weather}</span>
+              </div>
+            </div>
+            <div class="info-stat-item">
+              <i class="fa-solid fa-clock info-icon"></i>
+              <div>
+                <span class="info-lbl">Time Zone</span>
+                <span class="info-val">${details.timezone}</span>
+              </div>
+            </div>
+            <div class="info-stat-item">
+              <i class="fa-solid fa-coins info-icon"></i>
+              <div>
+                <span class="info-lbl">Currency</span>
+                <span class="info-val">${details.currency.split(' ')[0]}</span>
+              </div>
+            </div>
+            <div class="info-stat-item">
+              <i class="fa-solid fa-language info-icon"></i>
+              <div>
+                <span class="info-lbl">Language</span>
+                <span class="info-val">${details.language.split(',')[0]}</span>
+              </div>
+            </div>
+          </div>
+          
+          <div class="info-attractions">
+            <span class="info-lbl" style="display: block; margin-bottom: 8px;">Top Attractions</span>
+            <div class="attractions-tags">
+              ${details.attractions.map(attr => `<span class="attraction-tag">${attr}</span>`).join('')}
+            </div>
+          </div>
+          
+          <div class="info-divider"></div>
+          
+          <div class="booking-summary-box">
+            <span class="summary-title"><i class="fa-solid fa-receipt"></i> Booking Details</span>
+            <div class="summary-grid">
+              <div class="summary-field">
+                <span class="summary-lbl">Seat Class</span>
+                <span class="summary-val">
+                  <span class="class-badge ${ticketClass.toLowerCase().replace(' ', '-')}">${ticketClass}</span>
+                </span>
+              </div>
+              <div class="summary-field">
+                <span class="summary-lbl">Seat No.</span>
+                <span class="summary-val font-bold">${ticket.seatNumber}</span>
+              </div>
+              <div class="summary-field">
+                <span class="summary-lbl">Booking Ref</span>
+                <span class="summary-val font-mono">TKT-${ticket._id.substring(ticket._id.length - 8).toUpperCase()}</span>
+              </div>
+              <div class="summary-field">
+                <span class="summary-lbl">Flight No.</span>
+                <span class="summary-val font-bold">${plane.flightNumber}</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    `;
+  }
+
+  function renderTravelPlaceholder() {
+    const container = document.getElementById('travel-info-container');
+    if (!container) return;
+    container.innerHTML = `
+      <div class="travel-info-placeholder">
+        <i class="fa-regular fa-compass"></i>
+        <h3>Explore Destinations</h3>
+        <p>Select a boarding pass to view detailed travel guides, weather, local currency, language, and attractions.</p>
+      </div>
+    `;
+  }
+
+
+  function renderTickets(tickets) {
+    const container = document.getElementById('tickets-container');
+    container.innerHTML = '';
+
+    if (tickets.length === 0) {
+      container.innerHTML = `
+        <div class="empty-state">
+          <i class="fa-solid fa-receipt"></i>
+          <h3>No Boarding Passes Found</h3>
+          <p>It looks like you haven't booked any flights yet. Search our available flights to book.</p>
+          <a href="/book" class="btn-primary-sm" style="background: linear-gradient(135deg, #c07a30, #e0a050); text-decoration:none; font-weight:700;">Browse Flights</a>
+        </div>
+      `;
+      return;
+    }
+
+    tickets.forEach((ticket, idx) => {
+      if (!ticket.plane) return;
+      
+      const plane = ticket.plane;
+      const depDate = new Date(plane.departureTime);
+      const arrDate = new Date(plane.arrivalTime);
+      
+      const formattedDepTime = depDate.toLocaleTimeString('en-US', { hour: '2-digit', minute: '2-digit' });
+      const formattedDepDate = depDate.toLocaleDateString('en-US', { weekday: 'short', month: 'short', day: 'numeric' });
+      const formattedArrTime = arrDate.toLocaleTimeString('en-US', { hour: '2-digit', minute: '2-digit' });
+      
+      const gateCode = plane.flightNumber.replace(/[0-9]/g, '') + Math.floor(Math.random() * 15 + 1);
+      
+      // Match the original ticket header background illustrations
+      const bgIndex = (idx % 3) + 1;
+      const bgUrl = `/images/ticket-bg-${bgIndex}.png`;
+      const ticketClass = ticket.seatClass || 'Economy';
+      const isMaxUpgrade = ticketClass === 'First' || ticketClass === 'First Class';
+      
+      const destCode = plane.arrivalCode || getAirportCode(plane.arrivalAirport);
+
+      container.innerHTML += `
+        <div class="boarding-pass" id="ticket-${ticket._id}" onclick="selectTicket('${ticket._id}')">
+          <!-- Main Section -->
+          <div class="pass-main">
+            <div class="pass-header-bg" style="background-image: url('${bgUrl}');">
+              <div class="pass-header-overlay">
+                <div class="pass-header-top">
+                  <span class="pass-airline">
+                    <i class="fa-solid fa-plane-departure"></i>
+                    ${plane.airlineCompany}
+                  </span>
+                  <span class="pass-flight-num">${plane.flightNumber}</span>
+                </div>
+
+                <div class="pass-route">
+                  <div class="pass-airport">
+                    <strong>${getAirportCode(plane.departureAirport)}</strong>
+                    <div class="pass-city">${getAirportCity(plane.departureAirport)}</div>
+                  </div>
+                  
+                  <div class="pass-flight-arrow">
+                    <span class="pass-duration">2H 00M</span>
+                    <div class="pass-arrow-line">
+                      <i class="fa-solid fa-plane"></i>
+                    </div>
+                  </div>
+
+                  <div class="pass-airport" style="text-align: right;">
+                    <strong>${getAirportCode(plane.arrivalAirport)}</strong>
+                    <div class="pass-city">${getAirportCity(plane.arrivalAirport)}</div>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <div class="pass-details-container">
+              <div class="pass-details-grid">
+                <div>
+                  <div class="pass-label">Date</div>
+                  <div class="pass-value">${formattedDepDate}</div>
+                </div>
+                <div>
+                  <div class="pass-label">Departure</div>
+                  <div class="pass-value">${formattedDepTime}</div>
+                </div>
+                <div>
+                  <div class="pass-label">Arrival</div>
+                  <div class="pass-value">${formattedArrTime}</div>
+                </div>
+                <div>
+                  <div class="pass-label">Passenger</div>
+                  <div class="pass-value" id="passenger-name-${ticket._id}">Loading...</div>
+                </div>
+                <div>
+                  <div class="pass-label">Gate</div>
+                  <div class="pass-value">${gateCode}</div>
+                </div>
+                <div>
+                  <div class="pass-label">Cabin Class</div>
+                  <div class="pass-value">
+                    <span class="class-badge ${ticketClass.toLowerCase().replace(' ', '-')}">${ticketClass}</span>
+                  </div>
+                </div>
+              </div>
+
+              <!-- Inline expandable specifications drawer -->
+              <div class="pass-specs-drawer" id="specs-drawer-${ticket._id}" style="display: none;">
+                <div class="specs-drawer-inner">
+                  <div class="specs-drawer-title">
+                    <i class="fa-solid fa-gauge-high" style="color:#c07a30; font-size:0.75rem;"></i> Technical Specs
+                  </div>
+                  <div class="specs-drawer-grid">
+                    <div class="spec-tile">
+                      <span class="tile-lbl">Aircraft Model</span>
+                      <span class="tile-val">${plane.planeModel || 'Boeing 737'}</span>
+                    </div>
+                    <div class="spec-tile">
+                      <span class="tile-lbl">Service Ceiling</span>
+                      <span class="tile-val">38,000 ft</span>
+                    </div>
+                    <div class="spec-tile">
+                      <span class="tile-lbl">Cruising Speed</span>
+                      <span class="tile-val">540 mph</span>
+                    </div>
+                    <div class="spec-tile">
+                      <span class="tile-lbl">In-Flight Services</span>
+                      <span class="tile-val">
+                        <i class="fa-solid fa-wifi" style="color:#5acba0;" title="Wi-Fi"></i> 
+                        <i class="fa-solid fa-plug" style="color:#5acba0; margin-left: 4px;" title="Power Outlet"></i>
+                      </span>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Stub Section -->
+          <div class="pass-stub">
+            <div class="stub-seat-info">
+              <div class="pass-label">Seat No.</div>
+              <div class="stub-seat">${ticket.seatNumber}</div>
+              <div class="stub-ticket-no">TKT-${ticket._id.substring(ticket._id.length - 8).toUpperCase()}</div>
+            </div>
+
+            <div class="stub-actions">
+              <!-- Specs toggle -->
+              <button class="btn-secondary-outline" onclick="event.stopPropagation(); toggleSpecs('${ticket._id}')">
+                <i class="fa-solid fa-circle-info"></i> Specs
+              </button>
+
+              <!-- Upgrade class button -->
+              ${!isMaxUpgrade ? `
+                <button class="btn-upgrade-stub" onclick="event.stopPropagation(); openUpgradeModal('${ticket._id}', '${ticketClass}', ${ticket.price})">
+                  <i class="fa-solid fa-crown"></i> Upgrade
+                </button>
+              ` : `
+                <button class="btn-upgrade-stub" style="background: rgba(140,98,53,0.12); color:#8c6235; border:1px solid rgba(140,98,53,0.15); box-shadow:none; cursor:default;" disabled>
+                  <i class="fa-solid fa-check"></i> Max Cabin
+                </button>
+              `}
+
+              <!-- Cancel flight button -->
+              <button class="btn-danger-outline" onclick="event.stopPropagation(); confirmCancelTicket('${ticket._id}', ${ticket.price})">
+                <i class="fa-solid fa-trash-can"></i> Cancel
+              </button>
+            </div>
+          </div>
+        </div>
+      `;
+
+      // Fill in passenger name
+      fetchTicketUser(ticket._id);
+    });
+  }
+
+  async function fetchTicketUser(ticketId) {
+    try {
+      const res = await fetch(`/api/tickets/${ticketId}/user`);
+      const data = await res.json();
+      const node = document.getElementById(`passenger-name-${ticketId}`);
+      if (node && data.user) {
+        node.textContent = data.user.name;
+      }
+    } catch (e) {
+      console.warn("Could not fetch user name for ticket:", ticketId);
+    }
+  }
+
+  function toggleSpecs(ticketId) {
+    const drawer = document.getElementById(`specs-drawer-${ticketId}`);
+    if (drawer) {
+      const isHidden = drawer.style.display === 'none';
+      drawer.style.display = isHidden ? 'block' : 'none';
+    }
+  }
+
+  /* Three.js Poolside Background Viewport Setup */
+  function initThreeJS() {
+    const container = document.getElementById('poolside-viewport-container');
+    if (!container) return;
+    const width = container.clientWidth;
+    const height = container.clientHeight;
+
+    // Scene
+    scene = new THREE.Scene();
+
+    // Camera
+    camera = new THREE.PerspectiveCamera(38, width / height, 0.1, 100);
+    camera.position.set(0, -0.7, 9.5);
+
+    // Renderer (Alpha: true to match body bg)
+    renderer = new THREE.WebGLRenderer({ antialias: true, alpha: true });
+    renderer.setSize(width, height);
+    renderer.setPixelRatio(Math.min(window.devicePixelRatio, 2));
+    renderer.shadowMap.enabled = true;
+    renderer.shadowMap.type = THREE.PCFSoftShadowMap;
+    renderer.setClearColor(0xf2dca2, 1);
+    container.appendChild(renderer.domElement);
+
+    // OrbitControls
+    controls = new THREE.OrbitControls(camera, renderer.domElement);
+    controls.enableDamping = true;
+    controls.dampingFactor = 0.05;
+    controls.maxPolarAngle = Math.PI / 2 - 0.05;
+    controls.minPolarAngle = Math.PI / 4;
+    controls.minDistance = 5;
+    controls.maxDistance = 14;
+    controls.target.set(0, -1.3, 3.5);
+
+    // Lighting
+    const hemiLight = new THREE.HemisphereLight(0xfffbf3, 0x8c6235, 0.6);
+    scene.add(hemiLight);
+
+    const keyLight = new THREE.DirectionalLight(0xfff5ea, 0.85);
+    keyLight.position.set(5, 6, 8);
+    keyLight.castShadow = true;
+    keyLight.shadow.mapSize.width = 1024;
+    keyLight.shadow.mapSize.height = 1024;
+    keyLight.shadow.bias = -0.0005;
+    scene.add(keyLight);
+
+    const fillLight = new THREE.DirectionalLight(0xdbeafe, 0.35);
+    fillLight.position.set(-5, 4, 6);
+    scene.add(fillLight);
+
+    // 3D Luggage bags stack
+    const luggageGroup = new THREE.Group();
+
+    // 1. Retro Trunk Suitcase (Base Bag)
+    const trunkGroup = new THREE.Group();
+    trunkGroup.position.set(-0.2, -2.8, 3.5);
+    
+    // Main Body
+    const trunkGeom = new THREE.BoxGeometry(2.4, 0.75, 1.4);
+    const trunkMat = new THREE.MeshStandardMaterial({
+      color: 0x9c6644,
+      roughness: 0.8,
+      metalness: 0.1
+    });
+    const trunkBody = new THREE.Mesh(trunkGeom, trunkMat);
+    trunkBody.castShadow = true;
+    trunkBody.receiveShadow = true;
+    trunkGroup.add(trunkBody);
+
+    // Leather straps
+    const strapMat = new THREE.MeshStandardMaterial({
+      color: 0x472f22,
+      roughness: 0.9
+    });
+    const strapGeom = new THREE.BoxGeometry(0.08, 0.77, 1.42);
+    
+    const leftStrap = new THREE.Mesh(strapGeom, strapMat);
+    leftStrap.position.set(-0.6, 0, 0);
+    leftStrap.castShadow = true;
+    trunkGroup.add(leftStrap);
+
+    const rightStrap = new THREE.Mesh(strapGeom, strapMat);
+    rightStrap.position.set(0.6, 0, 0);
+    rightStrap.castShadow = true;
+    trunkGroup.add(rightStrap);
+
+    // Locks
+    const metalMat = new THREE.MeshStandardMaterial({
+      color: 0xdddddd,
+      metalness: 0.9,
+      roughness: 0.2
+    });
+    const lockGeom = new THREE.BoxGeometry(0.12, 0.12, 0.05);
+    
+    const leftLock = new THREE.Mesh(lockGeom, metalMat);
+    leftLock.position.set(-0.4, 0.15, 0.71);
+    leftLock.castShadow = true;
+    trunkGroup.add(leftLock);
+
+    const rightLock = new THREE.Mesh(lockGeom, metalMat);
+    rightLock.position.set(0.4, 0.15, 0.71);
+    rightLock.castShadow = true;
+    trunkGroup.add(rightLock);
+
+    // Corners
+    const cornerGeom = new THREE.BoxGeometry(0.16, 0.16, 0.16);
+    const cornerOffsets = [
+      [-1.2, -0.375, -0.7], [-1.2, -0.375, 0.7], [-1.2, 0.375, -0.7], [-1.2, 0.375, 0.7],
+      [1.2, -0.375, -0.7], [1.2, -0.375, 0.7], [1.2, 0.375, -0.7], [1.2, 0.375, 0.7]
+    ];
+    cornerOffsets.forEach(pos => {
+      const corner = new THREE.Mesh(cornerGeom, strapMat);
+      corner.position.set(pos[0], pos[1], pos[2]);
+      trunkGroup.add(corner);
+    });
+
+    // Handle
+    const handleCurve = new THREE.CatmullRomCurve3([
+      new THREE.Vector3(-0.25, 0.375, 0),
+      new THREE.Vector3(-0.15, 0.48, 0),
+      new THREE.Vector3(0.15, 0.48, 0),
+      new THREE.Vector3(0.25, 0.375, 0)
+    ]);
+    const handleGeom = new THREE.TubeGeometry(handleCurve, 16, 0.04, 8, false);
+    const handle = new THREE.Mesh(handleGeom, strapMat);
+    handle.castShadow = true;
+    trunkGroup.add(handle);
+
+    luggageGroup.add(trunkGroup);
+
+    // 2. Modern Hard-shell sage suitcase
+    const trolleyGroup = new THREE.Group();
+    trolleyGroup.position.set(-0.1, -2.1, 3.5);
+    trolleyGroup.rotation.y = 0.22;
+
+    const trolleyMat = new THREE.MeshStandardMaterial({
+      color: 0x6e8e82,
+      roughness: 0.4,
+      metalness: 0.1
+    });
+    const trolleyBody = new THREE.Mesh(new THREE.BoxGeometry(1.6, 0.6, 1.1), trolleyMat);
+    trolleyBody.castShadow = true;
+    trolleyBody.receiveShadow = true;
+    trolleyGroup.add(trolleyBody);
+
+    const ribGeom = new THREE.BoxGeometry(0.04, 0.58, 0.02);
+    const ribOffsets = [-0.6, -0.3, 0, 0.3, 0.6];
+    ribOffsets.forEach(ox => {
+      const ribF = new THREE.Mesh(ribGeom, trolleyMat);
+      ribF.position.set(ox, 0, 0.55 + 0.01);
+      trolleyGroup.add(ribF);
+      
+      const ribB = new THREE.Mesh(ribGeom, trolleyMat);
+      ribB.position.set(ox, 0, -0.55 - 0.01);
+      trolleyGroup.add(ribB);
+    });
+
+    const trolleyCornerGeom = new THREE.BoxGeometry(0.12, 0.12, 0.12);
+    const tcOffsets = [
+      [-0.8, -0.3, -0.55], [-0.8, -0.3, 0.55], [-0.8, 0.3, -0.55], [-0.8, 0.3, 0.55],
+      [0.8, -0.3, -0.55], [0.8, -0.3, 0.55], [0.8, 0.3, -0.55], [0.8, 0.3, 0.55]
+    ];
+    const darkPlasticMat = new THREE.MeshStandardMaterial({ color: 0x222222, roughness: 0.7 });
+    tcOffsets.forEach(pos => {
+      const tc = new THREE.Mesh(trolleyCornerGeom, darkPlasticMat);
+      tc.position.set(pos[0], pos[1], pos[2]);
+      trolleyGroup.add(tc);
+    });
+
+    const wheelGeom = new THREE.CylinderGeometry(0.07, 0.07, 0.08, 12);
+    wheelGeom.rotateZ(Math.PI/2);
+    const wOffsets = [
+      [-0.6, -0.35, -0.35], [-0.6, -0.35, 0.35],
+      [0.6, -0.35, -0.35], [0.6, -0.35, 0.35]
+    ];
+    wOffsets.forEach(pos => {
+      const wheel = new THREE.Mesh(wheelGeom, darkPlasticMat);
+      wheel.position.set(pos[0], pos[1], pos[2]);
+      wheel.castShadow = true;
+      trolleyGroup.add(wheel);
+    });
+
+    const railGeom = new THREE.CylinderGeometry(0.02, 0.02, 0.6, 8);
+    const leftRail = new THREE.Mesh(railGeom, metalMat);
+    leftRail.position.set(-0.25, 0.45, -0.45);
+    leftRail.castShadow = true;
+    trolleyGroup.add(leftRail);
+
+    const rightRail = leftRail.clone();
+    rightRail.position.set(0.25, 0.45, -0.45);
+    trolleyGroup.add(rightRail);
+
+    const topBar = new THREE.Mesh(new THREE.BoxGeometry(0.56, 0.05, 0.06), darkPlasticMat);
+    topBar.position.set(0, 0.75, -0.45);
+    topBar.castShadow = true;
+    trolleyGroup.add(topBar);
+
+    luggageGroup.add(trolleyGroup);
+
+    // 3. Duffel Bag (slate blue)
+    const duffelGroup = new THREE.Group();
+    duffelGroup.position.set(-0.15, -1.62, 3.5);
+    duffelGroup.rotation.y = -0.15;
+    duffelGroup.rotation.z = 0.08;
+
+    const duffelMat = new THREE.MeshStandardMaterial({
+      color: 0x3d5a80,
+      roughness: 0.95
+    });
+    const cylinderGeom = new THREE.CylinderGeometry(0.24, 0.24, 1.2, 16);
+    cylinderGeom.rotateZ(Math.PI/2);
+    const duffelBody = new THREE.Mesh(cylinderGeom, duffelMat);
+    duffelBody.castShadow = true;
+    duffelBody.receiveShadow = true;
+    duffelGroup.add(duffelBody);
+
+    const trimMat = new THREE.MeshStandardMaterial({
+      color: 0x6d4c41,
+      roughness: 0.8
+    });
+    const strapRingGeom = new THREE.CylinderGeometry(0.25, 0.25, 0.05, 16);
+    strapRingGeom.rotateZ(Math.PI/2);
+    
+    const duffelLeftStrap = new THREE.Mesh(strapRingGeom, trimMat);
+    duffelLeftStrap.position.set(-0.35, 0, 0);
+    duffelLeftStrap.castShadow = true;
+    duffelGroup.add(duffelLeftStrap);
+
+    const duffelRightStrap = new THREE.Mesh(strapRingGeom, trimMat);
+    duffelRightStrap.position.set(0.35, 0, 0);
+    duffelRightStrap.castShadow = true;
+    duffelGroup.add(duffelRightStrap);
+
+    const handleCurveD = new THREE.CatmullRomCurve3([
+      new THREE.Vector3(-0.2, 0.2, 0.12),
+      new THREE.Vector3(0, 0.38, 0.12),
+      new THREE.Vector3(0.2, 0.2, 0.12)
+    ]);
+    const handleGeomD = new THREE.TubeGeometry(handleCurveD, 12, 0.02, 8, false);
+    const duffelHandle1 = new THREE.Mesh(handleGeomD, trimMat);
+    duffelHandle1.castShadow = true;
+    duffelGroup.add(duffelHandle1);
+
+    const duffelHandle2 = duffelHandle1.clone();
+    duffelHandle2.position.z = -0.24;
+    duffelGroup.add(duffelHandle2);
+
+    luggageGroup.add(duffelGroup);
+
+    scene.add(luggageGroup);
+
+    window.addEventListener('resize', onWindowResize);
+
+    function animate() {
+      requestAnimationFrame(animate);
+      controls.update();
+      renderer.render(scene, camera);
+    }
+    animate();
+  }
+
+  function onWindowResize() {
+    const container = document.getElementById('poolside-viewport-container');
+    if (!container) return;
+    const width = container.clientWidth;
+    const height = container.clientHeight;
+    camera.aspect = width / height;
+    camera.updateProjectionMatrix();
+    renderer.setSize(width, height);
+  }
+
+  function updateSceneryTexture(destCode) {
+    // No-op
+  }
+
+  /* Upgrade Class Logic */
+  function openUpgradeModal(ticketId, currentClass, currentPrice) {
+    activeTicketId = ticketId;
+    selectedUpgradeClass = null;
+    selectedUpgradeCost = 0;
+
+    document.getElementById('upgrade-notification').style.display = 'none';
+    document.getElementById('confirm-upgrade-btn').disabled = true;
+    
+    document.getElementById('upgrade-modal-current-info').textContent = `${currentClass} Class (TKT: #${ticketId.substring(ticketId.length - 8).toUpperCase()})`;
+
+    const optBusiness = document.getElementById('opt-business');
+    const optFirst = document.getElementById('opt-first');
+
+    optBusiness.className = 'upgrade-option-card';
+    optFirst.className = 'upgrade-option-card';
+
+    if (currentClass === 'Business') {
+      optBusiness.className = 'upgrade-option-card disabled';
+      optBusiness.onclick = null;
+      optFirst.querySelector('.upgrade-price').textContent = '+$150';
+      optFirst.onclick = () => selectUpgradeOption('First', 150);
+    } else {
+      optBusiness.onclick = () => selectUpgradeOption('Business', 150);
+      optFirst.querySelector('.upgrade-price').textContent = '+$300';
+      optFirst.onclick = () => selectUpgradeOption('First', 300);
+    }
+
+    document.getElementById('upgrade-class-modal').classList.add('active');
+  }
+
+  function closeUpgradeModal() {
+    document.getElementById('upgrade-class-modal').classList.remove('active');
+    activeTicketId = null;
+  }
+
+  function selectUpgradeOption(upgradeClass, price) {
+    selectedUpgradeClass = upgradeClass;
+    selectedUpgradeCost = price;
+
+    const optBusiness = document.getElementById('opt-business');
+    const optFirst = document.getElementById('opt-first');
+
+    if (upgradeClass === 'Business') {
+      optBusiness.classList.add('selected');
+      optFirst.classList.remove('selected');
+    } else if (upgradeClass === 'First') {
+      optFirst.classList.add('selected');
+      optBusiness.classList.remove('selected');
+    }
+
+    document.getElementById('confirm-upgrade-btn').disabled = false;
+  }
+
+  async function submitUpgrade() {
+    if (!activeTicketId || !selectedUpgradeClass) return;
+
+    const confirmBtn = document.getElementById('confirm-upgrade-btn');
+    confirmBtn.disabled = true;
+    confirmBtn.textContent = 'Upgrading...';
+
+    const errorBanner = document.getElementById('upgrade-notification');
+    errorBanner.style.display = 'none';
+
+    try {
+      const res = await fetch(`/api/tickets/${activeTicketId}/upgrade`, {
+        method: 'POST',
+        headers: {
+          'Content-Type': 'application/json'
+        },
+        body: JSON.stringify({
+          seatClass: selectedUpgradeClass,
+          upgradeCost: selectedUpgradeCost
+        })
+      });
+
+      const data = await res.json();
+
+      if (!res.ok) {
+        throw new Error(data.message || 'Upgrade failed');
+      }
+
+      errorBanner.className = 'notification-banner success';
+      errorBanner.textContent = `Successfully upgraded to ${selectedUpgradeClass} Class!`;
+      errorBanner.style.display = 'block';
+
+      setTimeout(async () => {
+        closeUpgradeModal();
+        const userId = localStorage.getItem('currentUserId');
+        if (userId) {
+          if (window.refreshUserWallet) {
+            await window.refreshUserWallet();
+          }
+        }
+        loadTickets(userId);
+      }, 1500);
+
+    } catch (err) {
+      console.error(err);
+      errorBanner.className = 'notification-banner error';
+      errorBanner.textContent = err.message || 'Upgrade failed. Please check your simulated balance.';
+      errorBanner.style.display = 'block';
+      confirmBtn.disabled = false;
+      confirmBtn.textContent = 'Confirm Upgrade';
+    }
+  }
+
+  /* Cancellation logic */
+  function confirmCancelTicket(ticketId, price) {
+    activeTicketId = ticketId;
+    const refundAmount = price * 0.60;
+    document.getElementById('cancel-refund-display').textContent = `$${refundAmount.toLocaleString('en-US', { minimumFractionDigits: 2, maximumFractionDigits: 2 })}`;
+    
+    const confirmBtn = document.getElementById('confirm-cancel-btn');
+    confirmBtn.onclick = () => proceedWithCancellation(ticketId);
+    
+    document.getElementById('cancel-confirm-modal').classList.add('active');
+  }
+
+  function closeCancelModal() {
+    document.getElementById('cancel-confirm-modal').classList.remove('active');
+    activeTicketId = null;
+  }
+
+  async function proceedWithCancellation(ticketId) {
+    const confirmBtn = document.getElementById('confirm-cancel-btn');
+    confirmBtn.disabled = true;
+    confirmBtn.textContent = 'Cancelling...';
+    
+    try {
+      const res = await fetch(`/api/tickets/${ticketId}`, {
+        method: 'DELETE'
+      });
+
+      if (!res.ok) throw new Error('Cancellation failed');
+
+      closeCancelModal();
+
+      const userId = localStorage.getItem('currentUserId');
+      if (userId) {
+        if (window.refreshUserWallet) {
+          await window.refreshUserWallet();
+        }
+        loadTickets(userId);
+      }
+    } catch (e) {
+      console.error(e);
+      alert('Failed to cancel ticket. Please try again.');
+      confirmBtn.disabled = false;
+      confirmBtn.textContent = 'Yes, Cancel Flight';
+    }
+  }
+
+  function getAirportCode(fullName) {
+    if (!fullName) return '';
+    const match = fullName.match(/^([A-Z]{3})/);
+    return match ? match[1] : fullName.substring(0, 3).toUpperCase();
+  }
+
+  function getAirportCity(fullName) {
+    if (!fullName) return '';
+    const match = fullName.match(/\(([^)]+)\)/);
+    return match ? match[1] : fullName;
+  }
+</script>

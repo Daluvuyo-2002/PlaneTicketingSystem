@@ -1,0 +1,141 @@
+<style>
+  .footer-container {
+    background: #000000;
+    color: #8e8e93;
+    border-top: 1px solid rgba(255, 255, 255, 0.08);
+    margin-top: auto;
+  }
+
+  .footer-content {
+    max-width: 1000px;
+    margin: 0 auto;
+    padding: 32px 24px;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    align-items: center;
+    gap: 16px;
+  }
+
+  .footer-logo {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    color: #ffffff;
+    font-family: inherit;
+    font-weight: 700;
+    font-size: 1.25rem;
+  }
+
+  .footer-links-list {
+    display: flex;
+    gap: 24px;
+  }
+
+  .footer-links-list a {
+    color: #8e8e93;
+    text-decoration: none;
+    font-size: 0.9rem;
+    transition: color 0.2s ease;
+  }
+
+  .footer-links-list a:hover {
+    color: #ffffff;
+  }
+
+  .copyright {
+    font-size: 0.85rem;
+    color: #8e8e93;
+    width: 100%;
+    text-align: center;
+    border-top: 1px solid rgba(255, 255, 255, 0.08);
+    padding-top: 20px;
+    margin-top: 8px;
+  }
+
+  @media (max-width: 640px) {
+    .footer-content {
+      flex-direction: column;
+      text-align: center;
+    }
+    .footer-links-list {
+      flex-direction: column;
+      gap: 12px;
+    }
+  }
+</style>
+
+<div class="footer-container">
+  <footer class="footer-content">
+    <div class="footer-logo">
+      <i class="fa-solid fa-plane-departure" style="color: #2563eb;"></i>
+      <span>SkyPass</span>
+    </div>
+
+    <div class="footer-links-list">
+      <a href="/">Dashboard</a>
+      <a href="/book">Book Flight</a>
+      <a href="/my-tickets">My Tickets</a>
+    </div>
+
+    <div class="copyright">
+      &copy; 2026 SkyPass Airlines. Practice & Experiments Flight System.
+    </div>
+  </footer>
+</div>
+
+<script>
+  // Global helper to refresh user info at any time
+  async function refreshUserWallet() {
+    const userId = localStorage.getItem('currentUserId');
+    if (!userId) {
+      await initDefaultUser();
+      return;
+    }
+    try {
+      const res = await fetch(`/api/users/${userId}`);
+      if (!res.ok) throw new Error('User not found');
+      const user = await res.json();
+      updateNavbar(user);
+      return user;
+    } catch (e) {
+      console.warn("Retrying user initialization");
+      return await initDefaultUser();
+    }
+  }
+
+  function updateNavbar(user) {
+    const badge = document.getElementById('nav-user-badge');
+    const nameNode = document.getElementById('nav-user-name');
+    const balanceNode = document.getElementById('nav-user-balance');
+    const avatarNode = document.getElementById('nav-user-avatar');
+    
+    if (nameNode && balanceNode && avatarNode && badge) {
+      nameNode.textContent = user.name;
+      balanceNode.textContent = Number(user.balance).toLocaleString('en-US', { minimumFractionDigits: 2, maximumFractionDigits: 2 });
+      avatarNode.textContent = user.name ? user.name.charAt(0).toUpperCase() : 'U';
+      badge.style.display = 'flex';
+    }
+  }
+
+  async function initDefaultUser() {
+    try {
+      const res = await fetch('/api/users/default');
+      if (!res.ok) throw new Error('Failed to retrieve default user');
+      const user = await res.json();
+      localStorage.setItem('currentUserId', user._id);
+      updateNavbar(user);
+      
+      // Dispatch custom loaded event for page scripts
+      window.dispatchEvent(new CustomEvent('user-loaded', { detail: user }));
+      return user;
+    } catch (error) {
+      console.error('Error loading default user:', error);
+    }
+  }
+
+  // Load user on page initialization
+  document.addEventListener('DOMContentLoaded', () => {
+    initDefaultUser();
+  });
+</script>
