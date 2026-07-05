@@ -61,7 +61,7 @@ userSchema.methods.comparePassword = async function (enteredPassword) {
 
     // Debugging: Log the entered password and the hashed password
     console.log('Comparing passwords:', enteredPassword, this.password);
-    return await bcrypt.compare(enteredPassword, this.password);
+    return await bcryptjs.compare(enteredPassword, this.password);
 };
 
 module.exports = mongoose.model('User', userSchema);

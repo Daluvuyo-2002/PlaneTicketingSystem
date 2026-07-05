@@ -7,6 +7,7 @@ const pageRoutes = require('./routes/pageRoutes');
 const apiRoutes = require('./routes/apiRoutes');
 const path = require('path');
 const cors = require('cors');
+const requestLogger = require('./middleware/requestLogger');
 const connectDB = require('./config/db');
 
 const app = express();
@@ -26,6 +27,7 @@ app.use((req, res, next) => {
 });
 app.use(express.json());
 app.use(express.urlencoded({ extended: true }));
+app.use(requestLogger);
 app.use(cors());
 app.use(express.static(path.join(__dirname, 'public')));
 app.use(expressLayouts);

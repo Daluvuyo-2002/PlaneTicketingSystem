@@ -1537,9 +1537,13 @@
   <section class="dash-center">
     <div id="globe-container"></div>
 
-    <div class="globe-hero-label">
+    <div class="globe-hero-label" style="display: flex; flex-direction: column; align-items: center;">
       <h2>SkyPass Globe</h2>
-      <p>Live Flight Network</p>
+      <p style="margin-bottom: 8px;">Live Flight Network</p>
+      <button id="refresh-flights-btn" onclick="refreshFlights()" style="background: rgba(140, 98, 53, 0.08); border: 1px solid rgba(140, 98, 53, 0.2); border-radius: 18px; color: #8c6235; padding: 6px 14px; font-size: 0.7rem; font-weight: 600; cursor: pointer; display: inline-flex; align-items: center; gap: 6px; transition: all 0.2s ease; outline: none; margin: 4px auto 0;" onmouseover="this.style.background='rgba(140, 98, 53, 0.15)'; this.style.borderColor='rgba(140, 98, 53, 0.35)';" onmouseout="this.style.background='rgba(140, 98, 53, 0.08)'; this.style.borderColor='rgba(140, 98, 53, 0.2)';">
+        <i class="fa-solid fa-arrows-rotate" id="refresh-icon"></i>
+        <span id="refresh-btn-text">Refresh Live Data</span>
+      </button>
     </div>
     <div class="globe-hero-dots">
       <span class="active"></span>
@@ -2371,6 +2375,58 @@
 
   function handleTransfer() {
     alert('Transfer feature coming soon!');
+  }
+
+  async function refreshFlights() {
+    const btn = document.getElementById('refresh-flights-btn');
+    const icon = document.getElementById('refresh-icon');
+    const text = document.getElementById('refresh-btn-text');
+
+    if (!btn) return;
+
+    // Show loading spinner
+    btn.disabled = true;
+    btn.style.opacity = '0.6';
+    btn.style.cursor = 'not-allowed';
+    icon.classList.add('fa-spin');
+    text.textContent = 'Refreshing...';
+
+    try {
+      const flightsRes = await fetch('/api/planes?refresh=true');
+      if (!flightsRes.ok) {
+        throw new Error(`Failed to refresh: ${flightsRes.statusText}`);
+      }
+      const flights = await flightsRes.json();
+      allFlightsDataset = flights;
+      
+      // Update flights count stat
+      const gsFlightsEl = document.getElementById('gs-flights');
+      if (gsFlightsEl) {
+        gsFlightsEl.textContent = flights.length;
+      }
+
+      // Re-initialize the Three.js globe
+      if (window.initGlobe) {
+        window.initGlobe('globe-container', flights);
+      }
+
+      // Update the left sidebar list of flights if it's currently open
+      if (typeof renderLeftBookingFlights === 'function') {
+        renderLeftBookingFlights();
+      }
+
+      console.log('Successfully refreshed flights data.');
+    } catch (err) {
+      console.error('Failed to refresh flights:', err);
+      alert('Error refreshing live data: ' + err.message);
+    } finally {
+      // Restore normal state
+      btn.disabled = false;
+      btn.style.opacity = '1';
+      btn.style.cursor = 'pointer';
+      icon.classList.remove('fa-spin');
+      text.textContent = 'Refresh Live Data';
+    }
   }
 
   window.addEventListener('beforeunload', () => {

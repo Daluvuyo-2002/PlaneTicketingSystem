@@ -84,14 +84,205 @@
   </footer>
 </div>
 
+<!-- Auth Modal Overlay -->
+<div class="auth-modal-overlay" id="auth-modal-overlay">
+  <div class="auth-modal-container">
+    <div class="auth-logo">
+      <i class="fa-solid fa-plane-departure"></i>
+      <span>SkyPass Airlines</span>
+    </div>
+    
+    <div class="auth-tabs">
+      <button class="auth-tab-btn active" id="tab-login-btn" onclick="switchAuthTab('login')">Log In</button>
+      <button class="auth-tab-btn" id="tab-register-btn" onclick="switchAuthTab('register')">Sign Up</button>
+    </div>
+    
+    <!-- Login Form -->
+    <form id="auth-login-form" onsubmit="handleLoginSubmit(event)" class="auth-form-content active">
+      <div class="auth-input-group">
+        <label for="login-email">Email Address</label>
+        <input type="email" id="login-email" required placeholder="Enter your email">
+      </div>
+      <div class="auth-input-group">
+        <label for="login-password">Password</label>
+        <input type="password" id="login-password" required placeholder="Enter your password">
+      </div>
+      <div class="auth-error-msg" id="login-error-msg"></div>
+      <button type="submit" class="auth-submit-btn">Access Dashboard</button>
+    </form>
+    
+    <!-- Register Form -->
+    <form id="auth-register-form" onsubmit="handleRegisterSubmit(event)" class="auth-form-content">
+      <div class="auth-input-group">
+        <label for="register-name">Full Name</label>
+        <input type="text" id="register-name" required placeholder="John Doe">
+      </div>
+      <div class="auth-input-group">
+        <label for="register-email">Email Address</label>
+        <input type="email" id="register-email" required placeholder="john@example.com">
+      </div>
+      <div class="auth-input-group">
+        <label for="register-password">Password</label>
+        <input type="password" id="register-password" required placeholder="Create a strong password">
+      </div>
+      <div class="auth-input-group">
+        <label for="register-age">Age</label>
+        <input type="number" id="register-age" required placeholder="25" min="18" max="120">
+      </div>
+      <div class="auth-error-msg" id="register-error-msg"></div>
+      <button type="submit" class="auth-submit-btn">Create Account</button>
+    </form>
+  </div>
+</div>
+
+<style>
+  .auth-modal-overlay {
+    position: fixed;
+    top: 0; left: 0; right: 0; bottom: 0;
+    background: rgba(9, 13, 22, 0.95);
+    backdrop-filter: blur(16px);
+    display: none;
+    align-items: center;
+    justify-content: center;
+    z-index: 99999;
+    opacity: 0;
+    transition: opacity 0.3s ease;
+  }
+  .auth-modal-overlay.active {
+    display: flex;
+    opacity: 1;
+  }
+  .auth-modal-container {
+    background: linear-gradient(135deg, #1e293b 0%, #0f172a 100%);
+    border: 1px solid rgba(255, 255, 255, 0.08);
+    border-radius: 24px;
+    padding: 36px;
+    width: 90%;
+    max-width: 420px;
+    box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.5), inset 1px 1px 0px rgba(255, 255, 255, 0.05);
+    color: #f1f5f9;
+    animation: authModalScaleIn 0.3s cubic-bezier(0.34, 1.56, 0.64, 1) forwards;
+  }
+  @keyframes authModalScaleIn {
+    from { transform: scale(0.9); opacity: 0; }
+    to { transform: scale(1); opacity: 1; }
+  }
+  .auth-logo {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 12px;
+    font-size: 1.6rem;
+    font-weight: 800;
+    color: #f8fafc;
+    margin-bottom: 24px;
+  }
+  .auth-logo i {
+    color: #c07a30;
+  }
+  .auth-tabs {
+    display: flex;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+    margin-bottom: 24px;
+    gap: 16px;
+  }
+  .auth-tab-btn {
+    flex: 1;
+    background: none;
+    border: none;
+    border-bottom: 2px solid transparent;
+    color: #94a3b8;
+    font-size: 1rem;
+    font-weight: 600;
+    padding-bottom: 12px;
+    cursor: pointer;
+    transition: all 0.2s ease;
+  }
+  .auth-tab-btn:hover {
+    color: #f8fafc;
+  }
+  .auth-tab-btn.active {
+    color: #e0a050;
+    border-color: #c07a30;
+  }
+  .auth-form-content {
+    display: none;
+    flex-direction: column;
+    gap: 16px;
+  }
+  .auth-form-content.active {
+    display: flex;
+  }
+  .auth-input-group {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+  }
+  .auth-input-group label {
+    font-size: 0.85rem;
+    font-weight: 500;
+    color: #94a3b8;
+  }
+  .auth-input-group input {
+    background: rgba(15, 23, 42, 0.6);
+    border: 1px solid rgba(255, 255, 255, 0.08);
+    border-radius: 12px;
+    padding: 12px;
+    color: #f8fafc;
+    font-size: 0.95rem;
+    transition: all 0.2s ease;
+  }
+  .auth-input-group input:focus {
+    outline: none;
+    border-color: #c07a30;
+    box-shadow: 0 0 0 2px rgba(192, 122, 48, 0.2);
+  }
+  .auth-error-msg {
+    color: #ef4444;
+    font-size: 0.85rem;
+    min-height: 18px;
+  }
+  .auth-submit-btn {
+    background: linear-gradient(135deg, #c07a30 0%, #e0a050 100%);
+    border: none;
+    color: #1a0f05;
+    padding: 14px;
+    border-radius: 12px;
+    font-weight: 700;
+    font-size: 1rem;
+    cursor: pointer;
+    transition: opacity 0.2s ease;
+    box-shadow: 0 4px 12px rgba(192, 122, 48, 0.3);
+  }
+  .auth-submit-btn:hover {
+    opacity: 0.9;
+  }
+</style>
+
 <script>
+  // ── Global Fetch JWT Interceptor ──
+  const originalFetch = window.fetch;
+  window.fetch = function (url, options = {}) {
+    const token = localStorage.getItem('jwt_token');
+    if (token) {
+      options.headers = options.headers || {};
+      if (options.headers instanceof Headers) {
+        if (!options.headers.has('Authorization')) {
+          options.headers.append('Authorization', `Bearer ${token}`);
+        }
+      } else {
+        if (!options.headers['Authorization'] && !options.headers['authorization']) {
+          options.headers['Authorization'] = `Bearer ${token}`;
+        }
+      }
+    }
+    return originalFetch(url, options);
+  };
+
   // Global helper to refresh user info at any time
   async function refreshUserWallet() {
     const userId = localStorage.getItem('currentUserId');
-    if (!userId) {
-      await initDefaultUser();
-      return;
-    }
+    if (!userId) return;
     try {
       const res = await fetch(`/api/users/${userId}`);
       if (!res.ok) throw new Error('User not found');
@@ -99,8 +290,7 @@
       updateNavbar(user);
       return user;
     } catch (e) {
-      console.warn("Retrying user initialization");
-      return await initDefaultUser();
+      console.error("Wallet refresh error:", e);
     }
   }
 
@@ -109,33 +299,129 @@
     const nameNode = document.getElementById('nav-user-name');
     const balanceNode = document.getElementById('nav-user-balance');
     const avatarNode = document.getElementById('nav-user-avatar');
+    const logoutBtn = document.getElementById('nav-logout-btn');
     
     if (nameNode && balanceNode && avatarNode && badge) {
       nameNode.textContent = user.name;
       balanceNode.textContent = Number(user.balance).toLocaleString('en-US', { minimumFractionDigits: 2, maximumFractionDigits: 2 });
       avatarNode.textContent = user.name ? user.name.charAt(0).toUpperCase() : 'U';
       badge.style.display = 'flex';
+      if (logoutBtn) logoutBtn.style.display = 'flex';
     }
   }
 
-  async function initDefaultUser() {
+  window.switchAuthTab = function(tab) {
+    const loginBtn = document.getElementById('tab-login-btn');
+    const registerBtn = document.getElementById('tab-register-btn');
+    const loginForm = document.getElementById('auth-login-form');
+    const registerForm = document.getElementById('auth-register-form');
+    
+    if (tab === 'login') {
+      loginBtn.classList.add('active');
+      registerBtn.classList.remove('active');
+      loginForm.classList.add('active');
+      registerForm.classList.remove('active');
+    } else {
+      loginBtn.classList.remove('active');
+      registerBtn.classList.add('active');
+      loginForm.classList.remove('active');
+      registerForm.classList.add('active');
+    }
+  };
+
+  window.handleRegisterSubmit = async function(e) {
+    e.preventDefault();
+    const name = document.getElementById('register-name').value;
+    const email = document.getElementById('register-email').value;
+    const password = document.getElementById('register-password').value;
+    const age = Number(document.getElementById('register-age').value);
+    const errorEl = document.getElementById('register-error-msg');
+    errorEl.textContent = '';
+    
     try {
-      const res = await fetch('/api/users/default');
-      if (!res.ok) throw new Error('Failed to retrieve default user');
-      const user = await res.json();
-      localStorage.setItem('currentUserId', user._id);
-      updateNavbar(user);
+      const res = await originalFetch('/api/users', {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify({ name, email, password, age })
+      });
+      const data = await res.json();
+      if (!res.ok) throw new Error(data.message || 'Registration failed');
       
-      // Dispatch custom loaded event for page scripts
+      localStorage.setItem('jwt_token', data.token);
+      localStorage.setItem('currentUserId', data.user._id);
+      updateNavbar(data.user);
+      document.getElementById('auth-modal-overlay').classList.remove('active');
+      window.dispatchEvent(new CustomEvent('user-loaded', { detail: data.user }));
+    } catch (err) {
+      errorEl.textContent = err.message;
+    }
+  };
+
+  window.handleLoginSubmit = async function(e) {
+    e.preventDefault();
+    const email = document.getElementById('login-email').value;
+    const password = document.getElementById('login-password').value;
+    const errorEl = document.getElementById('login-error-msg');
+    errorEl.textContent = '';
+    
+    try {
+      const res = await originalFetch('/api/users/login', {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify({ email, password })
+      });
+      const data = await res.json();
+      if (!res.ok) throw new Error(data.message || 'Login failed');
+      
+      localStorage.setItem('jwt_token', data.token);
+      localStorage.setItem('currentUserId', data.user._id);
+      updateNavbar(data.user);
+      document.getElementById('auth-modal-overlay').classList.remove('active');
+      window.dispatchEvent(new CustomEvent('user-loaded', { detail: data.user }));
+    } catch (err) {
+      errorEl.textContent = err.message;
+    }
+  };
+
+  window.handleLogout = function(e) {
+    if (e) e.preventDefault();
+    localStorage.removeItem('jwt_token');
+    localStorage.removeItem('currentUserId');
+    window.location.reload();
+  };
+
+  async function initializeUserSession() {
+    const token = localStorage.getItem('jwt_token');
+    const userId = localStorage.getItem('currentUserId');
+    const logoutBtn = document.getElementById('nav-logout-btn');
+    
+    if (!token || !userId) {
+      if (logoutBtn) logoutBtn.style.display = 'none';
+      document.getElementById('auth-modal-overlay').classList.add('active');
+      return;
+    }
+    
+    try {
+      const res = await fetch(`/api/users/${userId}`);
+      if (!res.ok) throw new Error('Token verification failed');
+      
+      const user = await res.json();
+      updateNavbar(user);
+      if (logoutBtn) logoutBtn.style.display = 'flex';
+      
+      // Dispatch user-loaded event for page scripts
       window.dispatchEvent(new CustomEvent('user-loaded', { detail: user }));
-      return user;
-    } catch (error) {
-      console.error('Error loading default user:', error);
+    } catch (err) {
+      console.warn('Session verification failed, logging out:', err);
+      localStorage.removeItem('jwt_token');
+      localStorage.removeItem('currentUserId');
+      if (logoutBtn) logoutBtn.style.display = 'none';
+      document.getElementById('auth-modal-overlay').classList.add('active');
     }
   }
 
-  // Load user on page initialization
+  // Load user session on page initialization
   document.addEventListener('DOMContentLoaded', () => {
-    initDefaultUser();
+    initializeUserSession();
   });
 </script>

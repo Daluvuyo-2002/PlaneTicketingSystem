@@ -4,6 +4,7 @@ const Plane = require('../models/Plane');
 const Ticket = require('../models/Ticket');
 const flightService = require('../config/flightService');
 const { default: mongoose } = require('mongoose');
+const jwt = require('jsonwebtoken');
 
 //User Api Controllers --------------------------------------------------------------------------------------------
 exports.createUser = async (req, res) => {
@@ -12,9 +13,32 @@ exports.createUser = async (req, res) => {
         const ticketNumber = "TK-" + Math.floor(Math.random() * 1000000);
         const user = new User({ name, email, password, age, ticketNumber, balance: 1000.00 });
         await user.save();
-        res.status(201).json(user);
+        
+        // Generate JWT token
+        const token = jwt.sign({ id: user._id }, process.env.JWT_SECRET || 'fallback_secret', { expiresIn: '1d' });
+        res.status(201).json({ user, token });
     } catch (error) {
         res.status(400).json({ message: error.message });
+    }
+};
+
+exports.loginUser = async (req, res) => {
+    try {
+        const { email, password } = req.body;
+        const user = await User.findOne({ email });
+        if (!user) {
+            return res.status(401).json({ message: 'Invalid email or password' });
+        }
+        
+        const isMatch = await user.comparePassword(password);
+        if (!isMatch) {
+            return res.status(401).json({ message: 'Invalid email or password' });
+        }
+        
+        const token = jwt.sign({ id: user._id }, process.env.JWT_SECRET || 'fallback_secret', { expiresIn: '1d' });
+        res.status(200).json({ user, token });
+    } catch (error) {
+        res.status(500).json({ message: error.message });
     }
 };
 
@@ -136,13 +160,19 @@ exports.getPlaneDetails = async (req, res) => {
 
 exports.getAllPlanes = async (req, res) => {
     try {
-        const { origin, destination, date } = req.query;
+        const { origin, destination, date, refresh } = req.query;
+        const forceRefresh = refresh === 'true';
 
         // Clear out any legacy planes that don't have airport codes to avoid validation errors
         await Plane.deleteMany({ departureCode: { $exists: false } });
 
         // Fetch flights from flight service (handles live Amadeus search or mocks)
-        const flights = await flightService.searchFlights(origin, destination, date);
+        const flights = await flightService.searchFlights(origin, destination, date, forceRefresh);
+
+        // Delete cached flights from the database that are NOT currently booked by any user
+        // to prevent duplicate accumulation when caching is enabled.
+        const bookedPlanes = await Ticket.distinct('plane');
+        await Plane.deleteMany({ _id: { $nin: bookedPlanes } });
 
         // Upsert flights into local MongoDB to ensure they are referenceable by tickets
         const savedPlanes = [];

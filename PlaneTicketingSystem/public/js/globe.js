@@ -182,8 +182,8 @@ function createToyPlane() {
     model.position.sub(center.multiplyScalar(scaleFactor));
 
     // Custom model orientation offset adjustment
-    // Removed 180-degree rotation so the plane flies forward along the path
-    model.rotation.y = 0;
+    // Set to 180-degree rotation (Math.PI) so the plane flies forward along the path
+    model.rotation.y = Math.PI;
 
     return parentGroup;
   }
@@ -778,8 +778,16 @@ function animateFlightParticles() {
 /* ─────────────────────────────────────────────
    MAIN INIT
 ───────────────────────────────────────────── */
+const USE_HIGH_POLY_GLTF_MODEL = true; // Set to false to bypass loading the heavy GLB file for high performance 60 FPS rendering
+
 /* Helper loader to fetch the custom GLB plane model */
 function loadPlaneModel(callback) {
+  if (!USE_HIGH_POLY_GLTF_MODEL) {
+    console.log("High-poly GLTF plane model bypassed for performance. Using optimized low-poly procedural toy planes.");
+    if (callback) callback();
+    return;
+  }
+
   if (planeModelTemplate) {
     if (callback) callback();
     return;
@@ -1012,6 +1020,22 @@ function initGlobe(containerId, flightsData) {
       controls.update();
       renderer.render(scene, camera);
     }
+
+    // Apply the active state if set before initialization completed
+    if (window.currentGlobeViewState === 'booking') {
+      targetEarthScale = 0.0;
+      targetFlightSceneScale = 1.0;
+      if (flightSceneGroup) {
+        flightSceneGroup.visible = true;
+      }
+    } else {
+      targetEarthScale = 1.0;
+      targetFlightSceneScale = 0.0;
+      if (flightSceneGroup) {
+        flightSceneGroup.visible = false;
+      }
+    }
+
     animate();
 
     // Attach pointer handlers to renderer for clean disposal
@@ -1076,6 +1100,7 @@ function destroyGlobe() {
 }
 
 function setGlobeViewState(state) {
+  window.currentGlobeViewState = state;
   if (state === 'booking') {
     targetEarthScale = 0.0;
     targetFlightSceneScale = 1.0;

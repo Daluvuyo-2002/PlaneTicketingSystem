@@ -108,5 +108,6539 @@
       "lon": 18.601
     },
     "price": 850
+  },
+  {
+    "flightNumber": "FV6881",
+    "airlineCompany": "Rossiya",
+    "planeModel": "Boeing 737 Jet",
+    "totalSeats": 150,
+    "availableSeats": 137,
+    "departureTime": "2026-07-05T08:00:00.000Z",
+    "arrivalTime": "2026-07-05T10:40:00.000Z",
+    "departureAirport": "Krasnojarsk",
+    "departureCode": "KJA",
+    "departureCoordinates": {
+      "lat": 24,
+      "lon": -62
+    },
+    "arrivalAirport": "Irkutsk",
+    "arrivalCode": "IKT",
+    "arrivalCoordinates": {
+      "lat": 22,
+      "lon": 154
+    },
+    "price": 728
+  },
+  {
+    "flightNumber": "FV6797",
+    "airlineCompany": "Rossiya",
+    "planeModel": "Boeing 737 Jet",
+    "totalSeats": 150,
+    "availableSeats": 115,
+    "departureTime": "2026-07-05T07:55:00.000Z",
+    "arrivalTime": "2026-07-05T12:15:00.000Z",
+    "departureAirport": "Krasnojarsk",
+    "departureCode": "KJA",
+    "departureCoordinates": {
+      "lat": 24,
+      "lon": -62
+    },
+    "arrivalAirport": "Chita",
+    "arrivalCode": "HTA",
+    "arrivalCoordinates": {
+      "lat": -19,
+      "lon": -73
+    },
+    "price": 277
+  },
+  {
+    "flightNumber": "FV5753",
+    "airlineCompany": "Rossiya",
+    "planeModel": "Boeing 737 Jet",
+    "totalSeats": 150,
+    "availableSeats": 135,
+    "departureTime": "2026-07-05T07:45:00.000Z",
+    "arrivalTime": "2026-07-05T15:40:00.000Z",
+    "departureAirport": "Krasnojarsk",
+    "departureCode": "KJA",
+    "departureCoordinates": {
+      "lat": 24,
+      "lon": -62
+    },
+    "arrivalAirport": "Vladivostok",
+    "arrivalCode": "VVO",
+    "arrivalCoordinates": {
+      "lat": -19,
+      "lon": -43
+    },
+    "price": 654
+  },
+  {
+    "flightNumber": "JL891",
+    "airlineCompany": "Japan Airlines",
+    "planeModel": "Boeing 737 Jet",
+    "totalSeats": 150,
+    "availableSeats": 139,
+    "departureTime": "2026-07-05T10:15:00.000Z",
+    "arrivalTime": "2026-07-05T11:45:00.000Z",
+    "departureAirport": "Kansai International",
+    "departureCode": "KIX",
+    "departureCoordinates": {
+      "lat": 16,
+      "lon": -118
+    },
+    "arrivalAirport": "Shanghai Pudong International",
+    "arrivalCode": "PVG",
+    "arrivalCoordinates": {
+      "lat": 37,
+      "lon": -141
+    },
+    "price": 713
+  },
+  {
+    "flightNumber": "EM558",
+    "airlineCompany": "empty",
+    "planeModel": "Boeing 737 Jet",
+    "totalSeats": 150,
+    "availableSeats": 138,
+    "departureTime": "2026-07-05T12:00:00.000Z",
+    "arrivalTime": "2026-07-05T12:48:00.000Z",
+    "departureAirport": "Launceston",
+    "departureCode": "LST",
+    "departureCoordinates": {
+      "lat": -37,
+      "lon": 111
+    },
+    "arrivalAirport": "King Island",
+    "arrivalCode": "KNS",
+    "arrivalCoordinates": {
+      "lat": 56,
+      "lon": -148
+    },
+    "price": 728
+  },
+  {
+    "flightNumber": "3U2385",
+    "airlineCompany": "Sichuan Airlines",
+    "planeModel": "Boeing 737 Jet",
+    "totalSeats": 150,
+    "availableSeats": 124,
+    "departureTime": "2026-07-05T16:00:00.000Z",
+    "arrivalTime": "2026-07-05T18:05:00.000Z",
+    "departureAirport": "Jinjiang",
+    "departureCode": "JJN",
+    "departureCoordinates": {
+      "lat": -44,
+      "lon": 142
+    },
+    "arrivalAirport": "Jinan",
+    "arrivalCode": "TNA",
+    "arrivalCoordinates": {
+      "lat": -3,
+      "lon": 149
+    },
+    "price": 937
+  },
+  {
+    "flightNumber": "CZ4414",
+    "airlineCompany": "China Southern Airlines",
+    "planeModel": "Boeing 737 Jet",
+    "totalSeats": 150,
+    "availableSeats": 143,
+    "departureTime": "2026-07-05T15:30:00.000Z",
+    "arrivalTime": "2026-07-05T17:05:00.000Z",
+    "departureAirport": "Jinjiang",
+    "departureCode": "JJN",
+    "departureCoordinates": {
+      "lat": -44,
+      "lon": 142
+    },
+    "arrivalAirport": "Shanghai Hongqiao International",
+    "arrivalCode": "SHA",
+    "arrivalCoordinates": {
+      "lat": -50,
+      "lon": 40
+    },
+    "price": 543
+  },
+  {
+    "flightNumber": "NS8533",
+    "airlineCompany": "Hebei Airlines",
+    "planeModel": "Boeing 737 Jet",
+    "totalSeats": 150,
+    "availableSeats": 145,
+    "departureTime": "2026-07-05T15:30:00.000Z",
+    "arrivalTime": "2026-07-05T17:05:00.000Z",
+    "departureAirport": "Jinjiang",
+    "departureCode": "JJN",
+    "departureCoordinates": {
+      "lat": -44,
+      "lon": 142
+    },
+    "arrivalAirport": "Shanghai Hongqiao International",
+    "arrivalCode": "SHA",
+    "arrivalCoordinates": {
+      "lat": -50,
+      "lon": 40
+    },
+    "price": 843
+  },
+  {
+    "flightNumber": "3U2635",
+    "airlineCompany": "Sichuan Airlines",
+    "planeModel": "Boeing 737 Jet",
+    "totalSeats": 150,
+    "availableSeats": 143,
+    "departureTime": "2026-07-05T15:30:00.000Z",
+    "arrivalTime": "2026-07-05T17:05:00.000Z",
+    "departureAirport": "Jinjiang",
+    "departureCode": "JJN",
+    "departureCoordinates": {
+      "lat": -44,
+      "lon": 142
+    },
+    "arrivalAirport": "Shanghai Hongqiao International",
+    "arrivalCode": "SHA",
+    "arrivalCoordinates": {
+      "lat": -50,
+      "lon": 40
+    },
+    "price": 564
+  },
+  {
+    "flightNumber": "MU4662",
+    "airlineCompany": "China Eastern Airlines",
+    "planeModel": "Boeing 737 Jet",
+    "totalSeats": 150,
+    "availableSeats": 142,
+    "departureTime": "2026-07-05T15:30:00.000Z",
+    "arrivalTime": "2026-07-05T17:05:00.000Z",
+    "departureAirport": "Jinjiang",
+    "departureCode": "JJN",
+    "departureCoordinates": {
+      "lat": -44,
+      "lon": 142
+    },
+    "arrivalAirport": "Shanghai Hongqiao International",
+    "arrivalCode": "SHA",
+    "arrivalCoordinates": {
+      "lat": -50,
+      "lon": 40
+    },
+    "price": 535
+  },
+  {
+    "flightNumber": "PN6302",
+    "airlineCompany": "West Air",
+    "planeModel": "Boeing 737 Jet",
+    "totalSeats": 150,
+    "availableSeats": 139,
+    "departureTime": "2026-07-05T09:45:00.000Z",
+    "arrivalTime": "2026-07-05T12:25:00.000Z",
+    "departureAirport": "Jinjiang",
+    "departureCode": "JJN",
+    "departureCoordinates": {
+      "lat": -44,
+      "lon": 142
+    },
+    "arrivalAirport": "Chongqing Jiangbei International",
+    "arrivalCode": "CKG",
+    "arrivalCoordinates": {
+      "lat": -37,
+      "lon": 21
+    },
+    "price": 348
+  },
+  {
+    "flightNumber": "KQ5775",
+    "airlineCompany": "Kenya Airways",
+    "planeModel": "Boeing 737 Jet",
+    "totalSeats": 150,
+    "availableSeats": 138,
+    "departureTime": "2026-07-05T09:00:00.000Z",
+    "arrivalTime": "2026-07-05T10:45:00.000Z",
+    "departureAirport": "King Khaled International",
+    "departureCode": "RUH",
+    "departureCoordinates": {
+      "lat": 59,
+      "lon": 143
+    },
+    "arrivalAirport": "King Abdulaziz International",
+    "arrivalCode": "JED",
+    "arrivalCoordinates": {
+      "lat": 11,
+      "lon": 67
+    },
+    "price": 796
+  },
+  {
+    "flightNumber": "OY9",
+    "airlineCompany": "Oyonnair",
+    "planeModel": "Boeing 737 Jet",
+    "totalSeats": 150,
+    "availableSeats": 115,
+    "departureTime": "2026-07-05T06:45:00.000Z",
+    "arrivalTime": "2026-07-05T08:39:00.000Z",
+    "departureAirport": "Bron",
+    "departureCode": "LYN",
+    "departureCoordinates": {
+      "lat": 33,
+      "lon": -69
+    },
+    "arrivalAirport": "Ibiza",
+    "arrivalCode": "IBZ",
+    "arrivalCoordinates": {
+      "lat": -31,
+      "lon": 43
+    },
+    "price": 435
+  },
+  {
+    "flightNumber": "5Y8296",
+    "airlineCompany": "Atlas Air",
+    "planeModel": "Boeing 737 Jet",
+    "totalSeats": 150,
+    "availableSeats": 126,
+    "departureTime": "2026-07-05T07:38:00.000Z",
+    "arrivalTime": "2026-07-05T14:01:00.000Z",
+    "departureAirport": "Frankfurt-Hahn",
+    "departureCode": "HHN",
+    "departureCoordinates": {
+      "lat": -48,
+      "lon": -66
+    },
+    "arrivalAirport": "King Fahd International Airport",
+    "arrivalCode": "DMM",
+    "arrivalCoordinates": {
+      "lat": 2,
+      "lon": 24
+    },
+    "price": 333
+  },
+  {
+    "flightNumber": "SC125",
+    "airlineCompany": "Shandong Airlines",
+    "planeModel": "Boeing 737 Jet",
+    "totalSeats": 150,
+    "availableSeats": 134,
+    "departureTime": "2026-07-05T09:10:00.000Z",
+    "arrivalTime": "2026-07-05T12:20:00.000Z",
+    "departureAirport": "Hangzhou",
+    "departureCode": "HGH",
+    "departureCoordinates": {
+      "lat": 25,
+      "lon": 35
+    },
+    "arrivalAirport": "Seoul (Incheon)",
+    "arrivalCode": "ICN",
+    "arrivalCoordinates": {
+      "lat": -12,
+      "lon": 176
+    },
+    "price": 202
+  },
+  {
+    "flightNumber": "OZ6828",
+    "airlineCompany": "Asiana Airlines",
+    "planeModel": "Boeing 737 Jet",
+    "totalSeats": 150,
+    "availableSeats": 143,
+    "departureTime": "2026-07-05T09:10:00.000Z",
+    "arrivalTime": "2026-07-05T12:20:00.000Z",
+    "departureAirport": "Hangzhou",
+    "departureCode": "HGH",
+    "departureCoordinates": {
+      "lat": 25,
+      "lon": 35
+    },
+    "arrivalAirport": "Seoul (Incheon)",
+    "arrivalCode": "ICN",
+    "arrivalCoordinates": {
+      "lat": -12,
+      "lon": 176
+    },
+    "price": 460
+  },
+  {
+    "flightNumber": "MU3534",
+    "airlineCompany": "China Eastern Airlines",
+    "planeModel": "Boeing 737 Jet",
+    "totalSeats": 150,
+    "availableSeats": 126,
+    "departureTime": "2026-07-05T09:00:00.000Z",
+    "arrivalTime": "2026-07-05T12:00:00.000Z",
+    "departureAirport": "Hangzhou",
+    "departureCode": "HGH",
+    "departureCoordinates": {
+      "lat": 25,
+      "lon": 35
+    },
+    "arrivalAirport": "Shuangliu",
+    "arrivalCode": "CTU",
+    "arrivalCoordinates": {
+      "lat": 36,
+      "lon": -88
+    },
+    "price": 265
+  },
+  {
+    "flightNumber": "MF5074",
+    "airlineCompany": "Xiamen Air",
+    "planeModel": "Boeing 737 Jet",
+    "totalSeats": 150,
+    "availableSeats": 130,
+    "departureTime": "2026-07-05T09:00:00.000Z",
+    "arrivalTime": "2026-07-05T12:00:00.000Z",
+    "departureAirport": "Hangzhou",
+    "departureCode": "HGH",
+    "departureCoordinates": {
+      "lat": 25,
+      "lon": 35
+    },
+    "arrivalAirport": "Shuangliu",
+    "arrivalCode": "CTU",
+    "arrivalCoordinates": {
+      "lat": 36,
+      "lon": -88
+    },
+    "price": 640
+  },
+  {
+    "flightNumber": "HO5919",
+    "airlineCompany": "Juneyao Air",
+    "planeModel": "Boeing 737 Jet",
+    "totalSeats": 150,
+    "availableSeats": 128,
+    "departureTime": "2026-07-05T09:00:00.000Z",
+    "arrivalTime": "2026-07-05T12:00:00.000Z",
+    "departureAirport": "Hangzhou",
+    "departureCode": "HGH",
+    "departureCoordinates": {
+      "lat": 25,
+      "lon": 35
+    },
+    "arrivalAirport": "Shuangliu",
+    "arrivalCode": "CTU",
+    "arrivalCoordinates": {
+      "lat": 36,
+      "lon": -88
+    },
+    "price": 382
+  },
+  {
+    "flightNumber": "GJ3456",
+    "airlineCompany": "Loong Air",
+    "planeModel": "Boeing 737 Jet",
+    "totalSeats": 150,
+    "availableSeats": 137,
+    "departureTime": "2026-07-05T09:00:00.000Z",
+    "arrivalTime": "2026-07-05T12:00:00.000Z",
+    "departureAirport": "Hangzhou",
+    "departureCode": "HGH",
+    "departureCoordinates": {
+      "lat": 25,
+      "lon": 35
+    },
+    "arrivalAirport": "Shuangliu",
+    "arrivalCode": "CTU",
+    "arrivalCoordinates": {
+      "lat": 36,
+      "lon": -88
+    },
+    "price": 488
+  },
+  {
+    "flightNumber": "G58912",
+    "airlineCompany": "China Express Airlines",
+    "planeModel": "Boeing 737 Jet",
+    "totalSeats": 150,
+    "availableSeats": 117,
+    "departureTime": "2026-07-05T09:00:00.000Z",
+    "arrivalTime": "2026-07-05T12:00:00.000Z",
+    "departureAirport": "Hangzhou",
+    "departureCode": "HGH",
+    "departureCoordinates": {
+      "lat": 25,
+      "lon": 35
+    },
+    "arrivalAirport": "Shuangliu",
+    "arrivalCode": "CTU",
+    "arrivalCoordinates": {
+      "lat": 36,
+      "lon": -88
+    },
+    "price": 855
+  },
+  {
+    "flightNumber": "EU7504",
+    "airlineCompany": "Chengdu Airlines",
+    "planeModel": "Boeing 737 Jet",
+    "totalSeats": 150,
+    "availableSeats": 139,
+    "departureTime": "2026-07-05T09:00:00.000Z",
+    "arrivalTime": "2026-07-05T12:00:00.000Z",
+    "departureAirport": "Hangzhou",
+    "departureCode": "HGH",
+    "departureCoordinates": {
+      "lat": 25,
+      "lon": 35
+    },
+    "arrivalAirport": "Shuangliu",
+    "arrivalCode": "CTU",
+    "arrivalCoordinates": {
+      "lat": 36,
+      "lon": -88
+    },
+    "price": 195
+  },
+  {
+    "flightNumber": "CZ9160",
+    "airlineCompany": "China Southern Airlines",
+    "planeModel": "Boeing 737 Jet",
+    "totalSeats": 150,
+    "availableSeats": 115,
+    "departureTime": "2026-07-05T09:00:00.000Z",
+    "arrivalTime": "2026-07-05T12:00:00.000Z",
+    "departureAirport": "Hangzhou",
+    "departureCode": "HGH",
+    "departureCoordinates": {
+      "lat": 25,
+      "lon": 35
+    },
+    "arrivalAirport": "Shuangliu",
+    "arrivalCode": "CTU",
+    "arrivalCoordinates": {
+      "lat": 36,
+      "lon": -88
+    },
+    "price": 870
+  },
+  {
+    "flightNumber": "W24997",
+    "airlineCompany": "Flexflight",
+    "planeModel": "Boeing 737 Jet",
+    "totalSeats": 150,
+    "availableSeats": 149,
+    "departureTime": "2026-07-05T10:25:00.000Z",
+    "arrivalTime": "2026-07-05T16:25:00.000Z",
+    "departureAirport": "Noibai International",
+    "departureCode": "HAN",
+    "departureCoordinates": {
+      "lat": -45,
+      "lon": -145
+    },
+    "arrivalAirport": "Ngurah Rai International",
+    "arrivalCode": "DPS",
+    "arrivalCoordinates": {
+      "lat": -9,
+      "lon": -3
+    },
+    "price": 329
+  },
+  {
+    "flightNumber": "A12997",
+    "airlineCompany": "Global Airlines",
+    "planeModel": "Boeing 737 Jet",
+    "totalSeats": 150,
+    "availableSeats": 142,
+    "departureTime": "2026-07-05T10:25:00.000Z",
+    "arrivalTime": "2026-07-05T16:25:00.000Z",
+    "departureAirport": "Noibai International",
+    "departureCode": "HAN",
+    "departureCoordinates": {
+      "lat": -45,
+      "lon": -145
+    },
+    "arrivalAirport": "Ngurah Rai International",
+    "arrivalCode": "DPS",
+    "arrivalCoordinates": {
+      "lat": -9,
+      "lon": -3
+    },
+    "price": 295
+  },
+  {
+    "flightNumber": "HU7041",
+    "airlineCompany": "Hainan Airlines",
+    "planeModel": "Boeing 737 Jet",
+    "totalSeats": 150,
+    "availableSeats": 143,
+    "departureTime": "2026-07-05T15:00:00.000Z",
+    "arrivalTime": "2026-07-05T18:00:00.000Z",
+    "departureAirport": "Haikou",
+    "departureCode": "HAK",
+    "departureCoordinates": {
+      "lat": -48,
+      "lon": -166
+    },
+    "arrivalAirport": "Jinan",
+    "arrivalCode": "TNA",
+    "arrivalCoordinates": {
+      "lat": -3,
+      "lon": 149
+    },
+    "price": 558
+  },
+  {
+    "flightNumber": "GJ7019",
+    "airlineCompany": "Loong Air",
+    "planeModel": "Boeing 737 Jet",
+    "totalSeats": 150,
+    "availableSeats": 112,
+    "departureTime": "2026-07-05T15:00:00.000Z",
+    "arrivalTime": "2026-07-05T18:00:00.000Z",
+    "departureAirport": "Haikou",
+    "departureCode": "HAK",
+    "departureCoordinates": {
+      "lat": -48,
+      "lon": -166
+    },
+    "arrivalAirport": "Jinan",
+    "arrivalCode": "TNA",
+    "arrivalCoordinates": {
+      "lat": -3,
+      "lon": 149
+    },
+    "price": 216
+  },
+  {
+    "flightNumber": "7L8587",
+    "airlineCompany": "Silk Way West Airlines",
+    "planeModel": "Boeing 737 Jet",
+    "totalSeats": 150,
+    "availableSeats": 137,
+    "departureTime": "2026-07-05T07:30:00.000Z",
+    "arrivalTime": "2026-07-05T13:00:00.000Z",
+    "departureAirport": "Heydar Aliyev International (Bina International)",
+    "departureCode": "GYD",
+    "departureCoordinates": {
+      "lat": 58,
+      "lon": 66
+    },
+    "arrivalAirport": "Hartsfield-jackson Atlanta International",
+    "arrivalCode": "ATL",
+    "arrivalCoordinates": {
+      "lat": 33.64,
+      "lon": -84.427
+    },
+    "price": 201
+  },
+  {
+    "flightNumber": "EM18",
+    "airlineCompany": "empty",
+    "planeModel": "Boeing 737 Jet",
+    "totalSeats": 150,
+    "availableSeats": 140,
+    "departureTime": "2026-07-05T09:00:00.000Z",
+    "arrivalTime": "2026-07-05T11:13:00.000Z",
+    "departureAirport": "Geraldton",
+    "departureCode": "GET",
+    "departureCoordinates": {
+      "lat": 4,
+      "lon": 158
+    },
+    "arrivalAirport": "Geraldton",
+    "arrivalCode": "GET",
+    "arrivalCoordinates": {
+      "lat": 4,
+      "lon": 158
+    },
+    "price": 349
+  },
+  {
+    "flightNumber": "QR5276",
+    "airlineCompany": "Qatar Airways",
+    "planeModel": "Boeing 737 Jet",
+    "totalSeats": 150,
+    "availableSeats": 121,
+    "departureTime": "2026-07-05T05:00:00.000Z",
+    "arrivalTime": "2026-07-05T06:15:00.000Z",
+    "departureAirport": "Galeao Antonio Carlos Jobim",
+    "departureCode": "GIG",
+    "departureCoordinates": {
+      "lat": -22.81,
+      "lon": -43.25
+    },
+    "arrivalAirport": "Aeroporto Internacional Guarulhos",
+    "arrivalCode": "GRU",
+    "arrivalCoordinates": {
+      "lat": -23.435,
+      "lon": -46.473
+    },
+    "price": 865
+  },
+  {
+    "flightNumber": "QF3942",
+    "airlineCompany": "Qantas",
+    "planeModel": "Boeing 737 Jet",
+    "totalSeats": 150,
+    "availableSeats": 124,
+    "departureTime": "2026-07-05T05:00:00.000Z",
+    "arrivalTime": "2026-07-05T06:15:00.000Z",
+    "departureAirport": "Galeao Antonio Carlos Jobim",
+    "departureCode": "GIG",
+    "departureCoordinates": {
+      "lat": -22.81,
+      "lon": -43.25
+    },
+    "arrivalAirport": "Aeroporto Internacional Guarulhos",
+    "arrivalCode": "GRU",
+    "arrivalCoordinates": {
+      "lat": -23.435,
+      "lon": -46.473
+    },
+    "price": 913
+  },
+  {
+    "flightNumber": "DL6162",
+    "airlineCompany": "Delta Air Lines",
+    "planeModel": "Boeing 737 Jet",
+    "totalSeats": 150,
+    "availableSeats": 125,
+    "departureTime": "2026-07-05T05:00:00.000Z",
+    "arrivalTime": "2026-07-05T06:15:00.000Z",
+    "departureAirport": "Galeao Antonio Carlos Jobim",
+    "departureCode": "GIG",
+    "departureCoordinates": {
+      "lat": -22.81,
+      "lon": -43.25
+    },
+    "arrivalAirport": "Aeroporto Internacional Guarulhos",
+    "arrivalCode": "GRU",
+    "arrivalCoordinates": {
+      "lat": -23.435,
+      "lon": -46.473
+    },
+    "price": 852
+  },
+  {
+    "flightNumber": "AR8149",
+    "airlineCompany": "Aerolineas Argentinas",
+    "planeModel": "Boeing 737 Jet",
+    "totalSeats": 150,
+    "availableSeats": 115,
+    "departureTime": "2026-07-05T05:00:00.000Z",
+    "arrivalTime": "2026-07-05T06:15:00.000Z",
+    "departureAirport": "Galeao Antonio Carlos Jobim",
+    "departureCode": "GIG",
+    "departureCoordinates": {
+      "lat": -22.81,
+      "lon": -43.25
+    },
+    "arrivalAirport": "Aeroporto Internacional Guarulhos",
+    "arrivalCode": "GRU",
+    "arrivalCoordinates": {
+      "lat": -23.435,
+      "lon": -46.473
+    },
+    "price": 693
+  },
+  {
+    "flightNumber": "AM8523",
+    "airlineCompany": "Aeromexico",
+    "planeModel": "Boeing 737 Jet",
+    "totalSeats": 150,
+    "availableSeats": 144,
+    "departureTime": "2026-07-05T05:00:00.000Z",
+    "arrivalTime": "2026-07-05T06:15:00.000Z",
+    "departureAirport": "Galeao Antonio Carlos Jobim",
+    "departureCode": "GIG",
+    "departureCoordinates": {
+      "lat": -22.81,
+      "lon": -43.25
+    },
+    "arrivalAirport": "Aeroporto Internacional Guarulhos",
+    "arrivalCode": "GRU",
+    "arrivalCoordinates": {
+      "lat": -23.435,
+      "lon": -46.473
+    },
+    "price": 265
+  },
+  {
+    "flightNumber": "DL6314",
+    "airlineCompany": "Delta Air Lines",
+    "planeModel": "Boeing 737 Jet",
+    "totalSeats": 150,
+    "availableSeats": 131,
+    "departureTime": "2026-07-05T02:45:00.000Z",
+    "arrivalTime": "2026-07-05T06:35:00.000Z",
+    "departureAirport": "Galeao Antonio Carlos Jobim",
+    "departureCode": "GIG",
+    "departureCoordinates": {
+      "lat": -22.81,
+      "lon": -43.25
+    },
+    "arrivalAirport": "Arturo Merino Benitez",
+    "arrivalCode": "SCL",
+    "arrivalCoordinates": {
+      "lat": -33.393,
+      "lon": -70.786
+    },
+    "price": 920
+  },
+  {
+    "flightNumber": "G36610",
+    "airlineCompany": "GOL",
+    "planeModel": "Boeing 737 Jet",
+    "totalSeats": 150,
+    "availableSeats": 113,
+    "departureTime": "2026-07-05T01:35:00.000Z",
+    "arrivalTime": "2026-07-05T06:00:00.000Z",
+    "departureAirport": "Galeao Antonio Carlos Jobim",
+    "departureCode": "GIG",
+    "departureCoordinates": {
+      "lat": -22.81,
+      "lon": -43.25
+    },
+    "arrivalAirport": "El Nuevo Dorado International",
+    "arrivalCode": "BOG",
+    "arrivalCoordinates": {
+      "lat": 4.701,
+      "lon": -74.146
+    },
+    "price": 351
+  },
+  {
+    "flightNumber": "G36912",
+    "airlineCompany": "GOL",
+    "planeModel": "Boeing 737 Jet",
+    "totalSeats": 150,
+    "availableSeats": 122,
+    "departureTime": "2026-07-05T01:30:00.000Z",
+    "arrivalTime": "2026-07-05T06:45:00.000Z",
+    "departureAirport": "Galeao Antonio Carlos Jobim",
+    "departureCode": "GIG",
+    "departureCoordinates": {
+      "lat": -22.81,
+      "lon": -43.25
+    },
+    "arrivalAirport": "Tocumen International",
+    "arrivalCode": "PTY",
+    "arrivalCoordinates": {
+      "lat": -7,
+      "lon": -89
+    },
+    "price": 197
+  },
+  {
+    "flightNumber": "EK4752",
+    "airlineCompany": "Emirates",
+    "planeModel": "Boeing 737 Jet",
+    "totalSeats": 150,
+    "availableSeats": 131,
+    "departureTime": "2026-07-05T01:30:00.000Z",
+    "arrivalTime": "2026-07-05T06:45:00.000Z",
+    "departureAirport": "Galeao Antonio Carlos Jobim",
+    "departureCode": "GIG",
+    "departureCoordinates": {
+      "lat": -22.81,
+      "lon": -43.25
+    },
+    "arrivalAirport": "Tocumen International",
+    "arrivalCode": "PTY",
+    "arrivalCoordinates": {
+      "lat": -7,
+      "lon": -89
+    },
+    "price": 873
+  },
+  {
+    "flightNumber": "AD7578",
+    "airlineCompany": "Azul",
+    "planeModel": "Boeing 737 Jet",
+    "totalSeats": 150,
+    "availableSeats": 121,
+    "departureTime": "2026-07-05T01:30:00.000Z",
+    "arrivalTime": "2026-07-05T06:45:00.000Z",
+    "departureAirport": "Galeao Antonio Carlos Jobim",
+    "departureCode": "GIG",
+    "departureCoordinates": {
+      "lat": -22.81,
+      "lon": -43.25
+    },
+    "arrivalAirport": "Tocumen International",
+    "arrivalCode": "PTY",
+    "arrivalCoordinates": {
+      "lat": -7,
+      "lon": -89
+    },
+    "price": 405
+  },
+  {
+    "flightNumber": "NH80",
+    "airlineCompany": "All Nippon Airways",
+    "planeModel": "Boeing 737 Jet",
+    "totalSeats": 150,
+    "availableSeats": 123,
+    "departureTime": "2026-07-05T08:50:00.000Z",
+    "arrivalTime": "2026-07-05T09:25:00.000Z",
+    "departureAirport": "Tsushima",
+    "departureCode": "TSJ",
+    "departureCoordinates": {
+      "lat": 51,
+      "lon": -143
+    },
+    "arrivalAirport": "Fukuoka",
+    "arrivalCode": "FUK",
+    "arrivalCoordinates": {
+      "lat": -30,
+      "lon": 80
+    },
+    "price": 699
+  },
+  {
+    "flightNumber": "MF3112",
+    "airlineCompany": "Xiamen Air",
+    "planeModel": "Boeing 737 Jet",
+    "totalSeats": 150,
+    "availableSeats": 117,
+    "departureTime": "2026-07-05T12:10:00.000Z",
+    "arrivalTime": "2026-07-05T15:05:00.000Z",
+    "departureAirport": "Fuzhou",
+    "departureCode": "FOC",
+    "departureCoordinates": {
+      "lat": -4,
+      "lon": 162
+    },
+    "arrivalAirport": "Xianyang",
+    "arrivalCode": "XIY",
+    "arrivalCoordinates": {
+      "lat": -30,
+      "lon": -140
+    },
+    "price": 470
+  },
+  {
+    "flightNumber": "3U5020",
+    "airlineCompany": "Sichuan Airlines",
+    "planeModel": "Boeing 737 Jet",
+    "totalSeats": 150,
+    "availableSeats": 149,
+    "departureTime": "2026-07-05T12:10:00.000Z",
+    "arrivalTime": "2026-07-05T15:05:00.000Z",
+    "departureAirport": "Fuzhou",
+    "departureCode": "FOC",
+    "departureCoordinates": {
+      "lat": -4,
+      "lon": 162
+    },
+    "arrivalAirport": "Xianyang",
+    "arrivalCode": "XIY",
+    "arrivalCoordinates": {
+      "lat": -30,
+      "lon": -140
+    },
+    "price": 651
+  },
+  {
+    "flightNumber": "G56867",
+    "airlineCompany": "China Express Airlines",
+    "planeModel": "Boeing 737 Jet",
+    "totalSeats": 150,
+    "availableSeats": 134,
+    "departureTime": "2026-07-05T12:10:00.000Z",
+    "arrivalTime": "2026-07-05T15:05:00.000Z",
+    "departureAirport": "Fuzhou",
+    "departureCode": "FOC",
+    "departureCoordinates": {
+      "lat": -4,
+      "lon": 162
+    },
+    "arrivalAirport": "Xianyang",
+    "arrivalCode": "XIY",
+    "arrivalCoordinates": {
+      "lat": -30,
+      "lon": -140
+    },
+    "price": 509
+  },
+  {
+    "flightNumber": "SV6037",
+    "airlineCompany": "Saudia",
+    "planeModel": "Boeing 737 Jet",
+    "totalSeats": 150,
+    "availableSeats": 147,
+    "departureTime": "2026-07-05T12:00:00.000Z",
+    "arrivalTime": "2026-07-05T14:40:00.000Z",
+    "departureAirport": "Fuzhou",
+    "departureCode": "FOC",
+    "departureCoordinates": {
+      "lat": -4,
+      "lon": 162
+    },
+    "arrivalAirport": "Beijing Daxing International Airport",
+    "arrivalCode": "PKX",
+    "arrivalCoordinates": {
+      "lat": 43,
+      "lon": 111
+    },
+    "price": 706
+  },
+  {
+    "flightNumber": "KL4265",
+    "airlineCompany": "KLM",
+    "planeModel": "Boeing 737 Jet",
+    "totalSeats": 150,
+    "availableSeats": 127,
+    "departureTime": "2026-07-05T12:00:00.000Z",
+    "arrivalTime": "2026-07-05T14:40:00.000Z",
+    "departureAirport": "Fuzhou",
+    "departureCode": "FOC",
+    "departureCoordinates": {
+      "lat": -4,
+      "lon": 162
+    },
+    "arrivalAirport": "Beijing Daxing International Airport",
+    "arrivalCode": "PKX",
+    "arrivalCoordinates": {
+      "lat": 43,
+      "lon": 111
+    },
+    "price": 457
+  },
+  {
+    "flightNumber": "NS8107",
+    "airlineCompany": "Hebei Airlines",
+    "planeModel": "Boeing 737 Jet",
+    "totalSeats": 150,
+    "availableSeats": 114,
+    "departureTime": "2026-07-05T12:00:00.000Z",
+    "arrivalTime": "2026-07-05T14:40:00.000Z",
+    "departureAirport": "Fuzhou",
+    "departureCode": "FOC",
+    "departureCoordinates": {
+      "lat": -4,
+      "lon": 162
+    },
+    "arrivalAirport": "Beijing Daxing International Airport",
+    "arrivalCode": "PKX",
+    "arrivalCoordinates": {
+      "lat": 43,
+      "lon": 111
+    },
+    "price": 843
+  },
+  {
+    "flightNumber": "MU4600",
+    "airlineCompany": "China Eastern Airlines",
+    "planeModel": "Boeing 737 Jet",
+    "totalSeats": 150,
+    "availableSeats": 115,
+    "departureTime": "2026-07-05T12:00:00.000Z",
+    "arrivalTime": "2026-07-05T14:40:00.000Z",
+    "departureAirport": "Fuzhou",
+    "departureCode": "FOC",
+    "departureCoordinates": {
+      "lat": -4,
+      "lon": 162
+    },
+    "arrivalAirport": "Beijing Daxing International Airport",
+    "arrivalCode": "PKX",
+    "arrivalCoordinates": {
+      "lat": 43,
+      "lon": 111
+    },
+    "price": 702
+  },
+  {
+    "flightNumber": "HO7026",
+    "airlineCompany": "Juneyao Air",
+    "planeModel": "Boeing 737 Jet",
+    "totalSeats": 150,
+    "availableSeats": 111,
+    "departureTime": "2026-07-05T12:00:00.000Z",
+    "arrivalTime": "2026-07-05T14:40:00.000Z",
+    "departureAirport": "Fuzhou",
+    "departureCode": "FOC",
+    "departureCoordinates": {
+      "lat": -4,
+      "lon": 162
+    },
+    "arrivalAirport": "Beijing Daxing International Airport",
+    "arrivalCode": "PKX",
+    "arrivalCoordinates": {
+      "lat": 43,
+      "lon": 111
+    },
+    "price": 787
+  },
+  {
+    "flightNumber": "G59203",
+    "airlineCompany": "China Express Airlines",
+    "planeModel": "Boeing 737 Jet",
+    "totalSeats": 150,
+    "availableSeats": 144,
+    "departureTime": "2026-07-05T12:00:00.000Z",
+    "arrivalTime": "2026-07-05T14:40:00.000Z",
+    "departureAirport": "Fuzhou",
+    "departureCode": "FOC",
+    "departureCoordinates": {
+      "lat": -4,
+      "lon": 162
+    },
+    "arrivalAirport": "Beijing Daxing International Airport",
+    "arrivalCode": "PKX",
+    "arrivalCoordinates": {
+      "lat": 43,
+      "lon": 111
+    },
+    "price": 514
+  },
+  {
+    "flightNumber": "CZ4064",
+    "airlineCompany": "China Southern Airlines",
+    "planeModel": "Boeing 737 Jet",
+    "totalSeats": 150,
+    "availableSeats": 112,
+    "departureTime": "2026-07-05T12:00:00.000Z",
+    "arrivalTime": "2026-07-05T14:40:00.000Z",
+    "departureAirport": "Fuzhou",
+    "departureCode": "FOC",
+    "departureCoordinates": {
+      "lat": -4,
+      "lon": 162
+    },
+    "arrivalAirport": "Beijing Daxing International Airport",
+    "arrivalCode": "PKX",
+    "arrivalCoordinates": {
+      "lat": 43,
+      "lon": 111
+    },
+    "price": 903
+  },
+  {
+    "flightNumber": "3U2271",
+    "airlineCompany": "Sichuan Airlines",
+    "planeModel": "Boeing 737 Jet",
+    "totalSeats": 150,
+    "availableSeats": 130,
+    "departureTime": "2026-07-05T12:00:00.000Z",
+    "arrivalTime": "2026-07-05T14:40:00.000Z",
+    "departureAirport": "Fuzhou",
+    "departureCode": "FOC",
+    "departureCoordinates": {
+      "lat": -4,
+      "lon": 162
+    },
+    "arrivalAirport": "Beijing Daxing International Airport",
+    "arrivalCode": "PKX",
+    "arrivalCoordinates": {
+      "lat": 43,
+      "lon": 111
+    },
+    "price": 843
+  },
+  {
+    "flightNumber": "MU3528",
+    "airlineCompany": "China Eastern Airlines",
+    "planeModel": "Boeing 737 Jet",
+    "totalSeats": 150,
+    "availableSeats": 135,
+    "departureTime": "2026-07-05T11:55:00.000Z",
+    "arrivalTime": "2026-07-05T15:05:00.000Z",
+    "departureAirport": "Fuzhou",
+    "departureCode": "FOC",
+    "departureCoordinates": {
+      "lat": -4,
+      "lon": 162
+    },
+    "arrivalAirport": "Shuangliu",
+    "arrivalCode": "CTU",
+    "arrivalCoordinates": {
+      "lat": 36,
+      "lon": -88
+    },
+    "price": 904
+  },
+  {
+    "flightNumber": "MF5068",
+    "airlineCompany": "Xiamen Air",
+    "planeModel": "Boeing 737 Jet",
+    "totalSeats": 150,
+    "availableSeats": 149,
+    "departureTime": "2026-07-05T11:55:00.000Z",
+    "arrivalTime": "2026-07-05T15:05:00.000Z",
+    "departureAirport": "Fuzhou",
+    "departureCode": "FOC",
+    "departureCoordinates": {
+      "lat": -4,
+      "lon": 162
+    },
+    "arrivalAirport": "Shuangliu",
+    "arrivalCode": "CTU",
+    "arrivalCoordinates": {
+      "lat": 36,
+      "lon": -88
+    },
+    "price": 511
+  },
+  {
+    "flightNumber": "HO5913",
+    "airlineCompany": "Juneyao Air",
+    "planeModel": "Boeing 737 Jet",
+    "totalSeats": 150,
+    "availableSeats": 130,
+    "departureTime": "2026-07-05T11:55:00.000Z",
+    "arrivalTime": "2026-07-05T15:05:00.000Z",
+    "departureAirport": "Fuzhou",
+    "departureCode": "FOC",
+    "departureCoordinates": {
+      "lat": -4,
+      "lon": 162
+    },
+    "arrivalAirport": "Shuangliu",
+    "arrivalCode": "CTU",
+    "arrivalCoordinates": {
+      "lat": 36,
+      "lon": -88
+    },
+    "price": 862
+  },
+  {
+    "flightNumber": "G56290",
+    "airlineCompany": "China Express Airlines",
+    "planeModel": "Boeing 737 Jet",
+    "totalSeats": 150,
+    "availableSeats": 141,
+    "departureTime": "2026-07-05T11:55:00.000Z",
+    "arrivalTime": "2026-07-05T15:05:00.000Z",
+    "departureAirport": "Fuzhou",
+    "departureCode": "FOC",
+    "departureCoordinates": {
+      "lat": -4,
+      "lon": 162
+    },
+    "arrivalAirport": "Shuangliu",
+    "arrivalCode": "CTU",
+    "arrivalCoordinates": {
+      "lat": 36,
+      "lon": -88
+    },
+    "price": 386
+  },
+  {
+    "flightNumber": "EU7498",
+    "airlineCompany": "Chengdu Airlines",
+    "planeModel": "Boeing 737 Jet",
+    "totalSeats": 150,
+    "availableSeats": 115,
+    "departureTime": "2026-07-05T11:55:00.000Z",
+    "arrivalTime": "2026-07-05T15:05:00.000Z",
+    "departureAirport": "Fuzhou",
+    "departureCode": "FOC",
+    "departureCoordinates": {
+      "lat": -4,
+      "lon": 162
+    },
+    "arrivalAirport": "Shuangliu",
+    "arrivalCode": "CTU",
+    "arrivalCoordinates": {
+      "lat": 36,
+      "lon": -88
+    },
+    "price": 346
+  },
+  {
+    "flightNumber": "CZ9154",
+    "airlineCompany": "China Southern Airlines",
+    "planeModel": "Boeing 737 Jet",
+    "totalSeats": 150,
+    "availableSeats": 117,
+    "departureTime": "2026-07-05T11:55:00.000Z",
+    "arrivalTime": "2026-07-05T15:05:00.000Z",
+    "departureAirport": "Fuzhou",
+    "departureCode": "FOC",
+    "departureCoordinates": {
+      "lat": -4,
+      "lon": 162
+    },
+    "arrivalAirport": "Shuangliu",
+    "arrivalCode": "CTU",
+    "arrivalCoordinates": {
+      "lat": 36,
+      "lon": -88
+    },
+    "price": 438
+  },
+  {
+    "flightNumber": "AF5253",
+    "airlineCompany": "Air France",
+    "planeModel": "Boeing 737 Jet",
+    "totalSeats": 150,
+    "availableSeats": 125,
+    "departureTime": "2026-07-05T11:40:00.000Z",
+    "arrivalTime": "2026-07-05T14:50:00.000Z",
+    "departureAirport": "Fuzhou",
+    "departureCode": "FOC",
+    "departureCoordinates": {
+      "lat": -4,
+      "lon": 162
+    },
+    "arrivalAirport": "Kunming",
+    "arrivalCode": "KMG",
+    "arrivalCoordinates": {
+      "lat": 13,
+      "lon": -89
+    },
+    "price": 939
+  },
+  {
+    "flightNumber": "HO5535",
+    "airlineCompany": "Juneyao Air",
+    "planeModel": "Boeing 737 Jet",
+    "totalSeats": 150,
+    "availableSeats": 116,
+    "departureTime": "2026-07-05T11:40:00.000Z",
+    "arrivalTime": "2026-07-05T14:50:00.000Z",
+    "departureAirport": "Fuzhou",
+    "departureCode": "FOC",
+    "departureCoordinates": {
+      "lat": -4,
+      "lon": 162
+    },
+    "arrivalAirport": "Kunming",
+    "arrivalCode": "KMG",
+    "arrivalCoordinates": {
+      "lat": 13,
+      "lon": -89
+    },
+    "price": 558
+  },
+  {
+    "flightNumber": "MF3859",
+    "airlineCompany": "Xiamen Air",
+    "planeModel": "Boeing 737 Jet",
+    "totalSeats": 150,
+    "availableSeats": 145,
+    "departureTime": "2026-07-05T11:40:00.000Z",
+    "arrivalTime": "2026-07-05T14:50:00.000Z",
+    "departureAirport": "Fuzhou",
+    "departureCode": "FOC",
+    "departureCoordinates": {
+      "lat": -4,
+      "lon": 162
+    },
+    "arrivalAirport": "Kunming",
+    "arrivalCode": "KMG",
+    "arrivalCoordinates": {
+      "lat": 13,
+      "lon": -89
+    },
+    "price": 725
+  },
+  {
+    "flightNumber": "AA8803",
+    "airlineCompany": "American Airlines",
+    "planeModel": "Boeing 737 Jet",
+    "totalSeats": 150,
+    "availableSeats": 133,
+    "departureTime": "2026-07-05T07:20:00.000Z",
+    "arrivalTime": "2026-07-05T08:55:00.000Z",
+    "departureAirport": "Barajas",
+    "departureCode": "MAD",
+    "departureCoordinates": {
+      "lat": 40.498,
+      "lon": -3.567
+    },
+    "arrivalAirport": "Dublin International",
+    "arrivalCode": "DUB",
+    "arrivalCoordinates": {
+      "lat": 53.421,
+      "lon": -6.27
+    },
+    "price": 439
+  },
+  {
+    "flightNumber": "EM152",
+    "airlineCompany": "empty",
+    "planeModel": "Boeing 737 Jet",
+    "totalSeats": 150,
+    "availableSeats": 123,
+    "departureTime": "2026-07-05T15:25:00.000Z",
+    "arrivalTime": "2026-07-05T16:22:00.000Z",
+    "departureAirport": "Port Keats",
+    "departureCode": "PKT",
+    "departureCoordinates": {
+      "lat": 39,
+      "lon": 83
+    },
+    "arrivalAirport": "Darwin",
+    "arrivalCode": "DRW",
+    "arrivalCoordinates": {
+      "lat": 57,
+      "lon": 99
+    },
+    "price": 811
+  },
+  {
+    "flightNumber": "EM829",
+    "airlineCompany": "empty",
+    "planeModel": "Boeing 737 Jet",
+    "totalSeats": 150,
+    "availableSeats": 125,
+    "departureTime": "2026-07-05T13:15:00.000Z",
+    "arrivalTime": "2026-07-05T13:44:00.000Z",
+    "departureAirport": "Snake Bay",
+    "departureCode": "SNB",
+    "departureCoordinates": {
+      "lat": 27,
+      "lon": -91
+    },
+    "arrivalAirport": "Darwin",
+    "arrivalCode": "DRW",
+    "arrivalCoordinates": {
+      "lat": 57,
+      "lon": 99
+    },
+    "price": 530
+  },
+  {
+    "flightNumber": "EM941",
+    "airlineCompany": "empty",
+    "planeModel": "Boeing 737 Jet",
+    "totalSeats": 150,
+    "availableSeats": 130,
+    "departureTime": "2026-07-05T12:50:00.000Z",
+    "arrivalTime": "2026-07-05T13:13:00.000Z",
+    "departureAirport": "Bathurst Island",
+    "departureCode": "BRT",
+    "departureCoordinates": {
+      "lat": 2,
+      "lon": -56
+    },
+    "arrivalAirport": "Darwin",
+    "arrivalCode": "DRW",
+    "arrivalCoordinates": {
+      "lat": 57,
+      "lon": 99
+    },
+    "price": 835
+  },
+  {
+    "flightNumber": "5J6954",
+    "airlineCompany": "Cebu Pacific",
+    "planeModel": "Boeing 737 Jet",
+    "totalSeats": 150,
+    "availableSeats": 128,
+    "departureTime": "2026-07-05T09:10:00.000Z",
+    "arrivalTime": "2026-07-05T10:30:00.000Z",
+    "departureAirport": "Francisco Bangoy International",
+    "departureCode": "DVO",
+    "departureCoordinates": {
+      "lat": -47,
+      "lon": -169
+    },
+    "arrivalAirport": "Tagbilaran",
+    "arrivalCode": "TAG",
+    "arrivalCoordinates": {
+      "lat": 40,
+      "lon": -110
+    },
+    "price": 525
+  },
+  {
+    "flightNumber": "EM600",
+    "airlineCompany": "empty",
+    "planeModel": "Boeing 737 Jet",
+    "totalSeats": 150,
+    "availableSeats": 122,
+    "departureTime": "2026-07-05T14:00:00.000Z",
+    "arrivalTime": "2026-07-05T14:54:00.000Z",
+    "departureAirport": "Darwin",
+    "departureCode": "DRW",
+    "departureCoordinates": {
+      "lat": 57,
+      "lon": 99
+    },
+    "arrivalAirport": "Port Keats",
+    "arrivalCode": "PKT",
+    "arrivalCoordinates": {
+      "lat": 39,
+      "lon": 83
+    },
+    "price": 307
+  },
+  {
+    "flightNumber": "EM818",
+    "airlineCompany": "empty",
+    "planeModel": "Boeing 737 Jet",
+    "totalSeats": 150,
+    "availableSeats": 141,
+    "departureTime": "2026-07-05T12:00:00.000Z",
+    "arrivalTime": "2026-07-05T12:27:00.000Z",
+    "departureAirport": "Darwin",
+    "departureCode": "DRW",
+    "departureCoordinates": {
+      "lat": 57,
+      "lon": 99
+    },
+    "arrivalAirport": "Garden Point",
+    "arrivalCode": "GPN",
+    "arrivalCoordinates": {
+      "lat": 9,
+      "lon": -17
+    },
+    "price": 407
+  },
+  {
+    "flightNumber": "EM716",
+    "airlineCompany": "empty",
+    "planeModel": "Boeing 737 Jet",
+    "totalSeats": 150,
+    "availableSeats": 139,
+    "departureTime": "2026-07-05T10:30:00.000Z",
+    "arrivalTime": "2026-07-05T10:46:00.000Z",
+    "departureAirport": "Darwin",
+    "departureCode": "DRW",
+    "departureCoordinates": {
+      "lat": 57,
+      "lon": 99
+    },
+    "arrivalAirport": "Bathurst Island",
+    "arrivalCode": "BRT",
+    "arrivalCoordinates": {
+      "lat": 2,
+      "lon": -56
+    },
+    "price": 774
+  },
+  {
+    "flightNumber": "VN3939",
+    "airlineCompany": "Vietnam Airlines",
+    "planeModel": "Boeing 737 Jet",
+    "totalSeats": 150,
+    "availableSeats": 146,
+    "departureTime": "2026-07-05T15:45:00.000Z",
+    "arrivalTime": "2026-07-05T16:45:00.000Z",
+    "departureAirport": "Ngurah Rai International",
+    "departureCode": "DPS",
+    "departureCoordinates": {
+      "lat": -9,
+      "lon": -3
+    },
+    "arrivalAirport": "Soekarno-Hatta International",
+    "arrivalCode": "CGK",
+    "arrivalCoordinates": {
+      "lat": -47,
+      "lon": -99
+    },
+    "price": 783
+  },
+  {
+    "flightNumber": "A12636",
+    "airlineCompany": "Global Airlines",
+    "planeModel": "Boeing 737 Jet",
+    "totalSeats": 150,
+    "availableSeats": 118,
+    "departureTime": "2026-07-05T13:00:00.000Z",
+    "arrivalTime": "2026-07-05T14:20:00.000Z",
+    "departureAirport": "Tan Son Nhat International",
+    "departureCode": "SGN",
+    "departureCoordinates": {
+      "lat": 42,
+      "lon": -86
+    },
+    "arrivalAirport": "Da Nang",
+    "arrivalCode": "DAD",
+    "arrivalCoordinates": {
+      "lat": -49,
+      "lon": -123
+    },
+    "price": 812
+  },
+  {
+    "flightNumber": "WY5560",
+    "airlineCompany": "Oman Air",
+    "planeModel": "Boeing 737 Jet",
+    "totalSeats": 150,
+    "availableSeats": 135,
+    "departureTime": "2026-07-05T12:00:00.000Z",
+    "arrivalTime": "2026-07-05T13:40:00.000Z",
+    "departureAirport": "Kuala Lumpur International Airport (klia)",
+    "departureCode": "KUL",
+    "departureCoordinates": {
+      "lat": 46,
+      "lon": -118
+    },
+    "arrivalAirport": "Da Nang",
+    "arrivalCode": "DAD",
+    "arrivalCoordinates": {
+      "lat": -49,
+      "lon": -123
+    },
+    "price": 573
+  },
+  {
+    "flightNumber": "UL2047",
+    "airlineCompany": "SriLankan Airlines",
+    "planeModel": "Boeing 737 Jet",
+    "totalSeats": 150,
+    "availableSeats": 142,
+    "departureTime": "2026-07-05T12:00:00.000Z",
+    "arrivalTime": "2026-07-05T13:40:00.000Z",
+    "departureAirport": "Kuala Lumpur International Airport (klia)",
+    "departureCode": "KUL",
+    "departureCoordinates": {
+      "lat": 46,
+      "lon": -118
+    },
+    "arrivalAirport": "Da Nang",
+    "arrivalCode": "DAD",
+    "arrivalCoordinates": {
+      "lat": -49,
+      "lon": -123
+    },
+    "price": 808
+  },
+  {
+    "flightNumber": "QR4478",
+    "airlineCompany": "Qatar Airways",
+    "planeModel": "Boeing 737 Jet",
+    "totalSeats": 150,
+    "availableSeats": 112,
+    "departureTime": "2026-07-05T12:00:00.000Z",
+    "arrivalTime": "2026-07-05T13:40:00.000Z",
+    "departureAirport": "Kuala Lumpur International Airport (klia)",
+    "departureCode": "KUL",
+    "departureCoordinates": {
+      "lat": 46,
+      "lon": -118
+    },
+    "arrivalAirport": "Da Nang",
+    "arrivalCode": "DAD",
+    "arrivalCoordinates": {
+      "lat": -49,
+      "lon": -123
+    },
+    "price": 341
+  },
+  {
+    "flightNumber": "H14466",
+    "airlineCompany": "Global Airlines",
+    "planeModel": "Boeing 737 Jet",
+    "totalSeats": 150,
+    "availableSeats": 121,
+    "departureTime": "2026-07-05T12:10:00.000Z",
+    "arrivalTime": "2026-07-05T13:30:00.000Z",
+    "departureAirport": "Noibai International",
+    "departureCode": "HAN",
+    "departureCoordinates": {
+      "lat": -45,
+      "lon": -145
+    },
+    "arrivalAirport": "Da Nang",
+    "arrivalCode": "DAD",
+    "arrivalCoordinates": {
+      "lat": -49,
+      "lon": -123
+    },
+    "price": 822
+  },
+  {
+    "flightNumber": "W24515",
+    "airlineCompany": "Flexflight",
+    "planeModel": "Boeing 737 Jet",
+    "totalSeats": 150,
+    "availableSeats": 144,
+    "departureTime": "2026-07-05T12:10:00.000Z",
+    "arrivalTime": "2026-07-05T13:30:00.000Z",
+    "departureAirport": "Noibai International",
+    "departureCode": "HAN",
+    "departureCoordinates": {
+      "lat": -45,
+      "lon": -145
+    },
+    "arrivalAirport": "Da Nang",
+    "arrivalCode": "DAD",
+    "arrivalCoordinates": {
+      "lat": -49,
+      "lon": -123
+    },
+    "price": 831
+  },
+  {
+    "flightNumber": "A12515",
+    "airlineCompany": "Global Airlines",
+    "planeModel": "Boeing 737 Jet",
+    "totalSeats": 150,
+    "availableSeats": 116,
+    "departureTime": "2026-07-05T12:10:00.000Z",
+    "arrivalTime": "2026-07-05T13:30:00.000Z",
+    "departureAirport": "Noibai International",
+    "departureCode": "HAN",
+    "departureCoordinates": {
+      "lat": -45,
+      "lon": -145
+    },
+    "arrivalAirport": "Da Nang",
+    "arrivalCode": "DAD",
+    "arrivalCoordinates": {
+      "lat": -49,
+      "lon": -123
+    },
+    "price": 398
+  },
+  {
+    "flightNumber": "K63169",
+    "airlineCompany": "Air Cambodia",
+    "planeModel": "Boeing 737 Jet",
+    "totalSeats": 150,
+    "availableSeats": 131,
+    "departureTime": "2026-07-05T11:50:00.000Z",
+    "arrivalTime": "2026-07-05T13:15:00.000Z",
+    "departureAirport": "Noibai International",
+    "departureCode": "HAN",
+    "departureCoordinates": {
+      "lat": -45,
+      "lon": -145
+    },
+    "arrivalAirport": "Da Nang",
+    "arrivalCode": "DAD",
+    "arrivalCoordinates": {
+      "lat": -49,
+      "lon": -123
+    },
+    "price": 432
+  },
+  {
+    "flightNumber": "CI8869",
+    "airlineCompany": "China Airlines",
+    "planeModel": "Boeing 737 Jet",
+    "totalSeats": 150,
+    "availableSeats": 142,
+    "departureTime": "2026-07-05T11:50:00.000Z",
+    "arrivalTime": "2026-07-05T13:15:00.000Z",
+    "departureAirport": "Noibai International",
+    "departureCode": "HAN",
+    "departureCoordinates": {
+      "lat": -45,
+      "lon": -145
+    },
+    "arrivalAirport": "Da Nang",
+    "arrivalCode": "DAD",
+    "arrivalCoordinates": {
+      "lat": -49,
+      "lon": -123
+    },
+    "price": 910
+  },
+  {
+    "flightNumber": "H14508",
+    "airlineCompany": "Global Airlines",
+    "planeModel": "Boeing 737 Jet",
+    "totalSeats": 150,
+    "availableSeats": 147,
+    "departureTime": "2026-07-05T14:55:00.000Z",
+    "arrivalTime": "2026-07-05T16:15:00.000Z",
+    "departureAirport": "Da Nang",
+    "departureCode": "DAD",
+    "departureCoordinates": {
+      "lat": -49,
+      "lon": -123
+    },
+    "arrivalAirport": "Noibai International",
+    "arrivalCode": "HAN",
+    "arrivalCoordinates": {
+      "lat": -45,
+      "lon": -145
+    },
+    "price": 573
+  },
+  {
+    "flightNumber": "W24530",
+    "airlineCompany": "Flexflight",
+    "planeModel": "Boeing 737 Jet",
+    "totalSeats": 150,
+    "availableSeats": 124,
+    "departureTime": "2026-07-05T14:55:00.000Z",
+    "arrivalTime": "2026-07-05T16:15:00.000Z",
+    "departureAirport": "Da Nang",
+    "departureCode": "DAD",
+    "departureCoordinates": {
+      "lat": -49,
+      "lon": -123
+    },
+    "arrivalAirport": "Noibai International",
+    "arrivalCode": "HAN",
+    "arrivalCoordinates": {
+      "lat": -45,
+      "lon": -145
+    },
+    "price": 629
+  },
+  {
+    "flightNumber": "A12530",
+    "airlineCompany": "Global Airlines",
+    "planeModel": "Boeing 737 Jet",
+    "totalSeats": 150,
+    "availableSeats": 143,
+    "departureTime": "2026-07-05T14:55:00.000Z",
+    "arrivalTime": "2026-07-05T16:15:00.000Z",
+    "departureAirport": "Da Nang",
+    "departureCode": "DAD",
+    "departureCoordinates": {
+      "lat": -49,
+      "lon": -123
+    },
+    "arrivalAirport": "Noibai International",
+    "arrivalCode": "HAN",
+    "arrivalCoordinates": {
+      "lat": -45,
+      "lon": -145
+    },
+    "price": 559
+  },
+  {
+    "flightNumber": "H13217",
+    "airlineCompany": "Global Airlines",
+    "planeModel": "Boeing 737 Jet",
+    "totalSeats": 150,
+    "availableSeats": 133,
+    "departureTime": "2026-07-05T14:50:00.000Z",
+    "arrivalTime": "2026-07-05T16:10:00.000Z",
+    "departureAirport": "Da Nang",
+    "departureCode": "DAD",
+    "departureCoordinates": {
+      "lat": -49,
+      "lon": -123
+    },
+    "arrivalAirport": "Tan Son Nhat International",
+    "arrivalCode": "SGN",
+    "arrivalCoordinates": {
+      "lat": 42,
+      "lon": -86
+    },
+    "price": 719
+  },
+  {
+    "flightNumber": "W24633",
+    "airlineCompany": "Flexflight",
+    "planeModel": "Boeing 737 Jet",
+    "totalSeats": 150,
+    "availableSeats": 112,
+    "departureTime": "2026-07-05T14:50:00.000Z",
+    "arrivalTime": "2026-07-05T16:10:00.000Z",
+    "departureAirport": "Da Nang",
+    "departureCode": "DAD",
+    "departureCoordinates": {
+      "lat": -49,
+      "lon": -123
+    },
+    "arrivalAirport": "Tan Son Nhat International",
+    "arrivalCode": "SGN",
+    "arrivalCoordinates": {
+      "lat": 42,
+      "lon": -86
+    },
+    "price": 371
+  },
+  {
+    "flightNumber": "A12633",
+    "airlineCompany": "Global Airlines",
+    "planeModel": "Boeing 737 Jet",
+    "totalSeats": 150,
+    "availableSeats": 142,
+    "departureTime": "2026-07-05T14:50:00.000Z",
+    "arrivalTime": "2026-07-05T16:10:00.000Z",
+    "departureAirport": "Da Nang",
+    "departureCode": "DAD",
+    "departureCoordinates": {
+      "lat": -49,
+      "lon": -123
+    },
+    "arrivalAirport": "Tan Son Nhat International",
+    "arrivalCode": "SGN",
+    "arrivalCoordinates": {
+      "lat": 42,
+      "lon": -86
+    },
+    "price": 661
+  },
+  {
+    "flightNumber": "JL5758",
+    "airlineCompany": "Japan Airlines",
+    "planeModel": "Boeing 737 Jet",
+    "totalSeats": 150,
+    "availableSeats": 132,
+    "departureTime": "2026-07-05T14:50:00.000Z",
+    "arrivalTime": "2026-07-05T16:10:00.000Z",
+    "departureAirport": "Da Nang",
+    "departureCode": "DAD",
+    "departureCoordinates": {
+      "lat": -49,
+      "lon": -123
+    },
+    "arrivalAirport": "Tan Son Nhat International",
+    "arrivalCode": "SGN",
+    "arrivalCoordinates": {
+      "lat": 42,
+      "lon": -86
+    },
+    "price": 467
+  },
+  {
+    "flightNumber": "MF3929",
+    "airlineCompany": "Xiamen Air",
+    "planeModel": "Boeing 737 Jet",
+    "totalSeats": 150,
+    "availableSeats": 120,
+    "departureTime": "2026-07-05T11:50:00.000Z",
+    "arrivalTime": "2026-07-05T14:00:00.000Z",
+    "departureAirport": "Shanghai Pudong International",
+    "departureCode": "PVG",
+    "departureCoordinates": {
+      "lat": 37,
+      "lon": -141
+    },
+    "arrivalAirport": "Dalian",
+    "arrivalCode": "DLC",
+    "arrivalCoordinates": {
+      "lat": -39,
+      "lon": 97
+    },
+    "price": 618
+  },
+  {
+    "flightNumber": "3U1910",
+    "airlineCompany": "Sichuan Airlines",
+    "planeModel": "Boeing 737 Jet",
+    "totalSeats": 150,
+    "availableSeats": 144,
+    "departureTime": "2026-07-05T11:05:00.000Z",
+    "arrivalTime": "2026-07-05T13:30:00.000Z",
+    "departureAirport": "Xianyang",
+    "departureCode": "XIY",
+    "departureCoordinates": {
+      "lat": -30,
+      "lon": -140
+    },
+    "arrivalAirport": "Dalian",
+    "arrivalCode": "DLC",
+    "arrivalCoordinates": {
+      "lat": -39,
+      "lon": 97
+    },
+    "price": 776
+  },
+  {
+    "flightNumber": "NS6033",
+    "airlineCompany": "Hebei Airlines",
+    "planeModel": "Boeing 737 Jet",
+    "totalSeats": 150,
+    "availableSeats": 149,
+    "departureTime": "2026-07-05T11:20:00.000Z",
+    "arrivalTime": "2026-07-05T13:25:00.000Z",
+    "departureAirport": "Hangzhou",
+    "departureCode": "HGH",
+    "departureCoordinates": {
+      "lat": 25,
+      "lon": 35
+    },
+    "arrivalAirport": "Dalian",
+    "arrivalCode": "DLC",
+    "arrivalCoordinates": {
+      "lat": -39,
+      "lon": 97
+    },
+    "price": 680
+  },
+  {
+    "flightNumber": "HO7004",
+    "airlineCompany": "Juneyao Air",
+    "planeModel": "Boeing 737 Jet",
+    "totalSeats": 150,
+    "availableSeats": 122,
+    "departureTime": "2026-07-05T11:20:00.000Z",
+    "arrivalTime": "2026-07-05T13:25:00.000Z",
+    "departureAirport": "Hangzhou",
+    "departureCode": "HGH",
+    "departureCoordinates": {
+      "lat": 25,
+      "lon": 35
+    },
+    "arrivalAirport": "Dalian",
+    "arrivalCode": "DLC",
+    "arrivalCoordinates": {
+      "lat": -39,
+      "lon": 97
+    },
+    "price": 437
+  },
+  {
+    "flightNumber": "9I624",
+    "airlineCompany": "Alliance Air",
+    "planeModel": "Boeing 737 Jet",
+    "totalSeats": 150,
+    "availableSeats": 120,
+    "departureTime": "2026-07-05T13:05:00.000Z",
+    "arrivalTime": "2026-07-05T14:10:00.000Z",
+    "departureAirport": "Diu",
+    "departureCode": "DIU",
+    "departureCoordinates": {
+      "lat": -4,
+      "lon": -68
+    },
+    "arrivalAirport": "Chhatrapati Shivaji International (Sahar International)",
+    "arrivalCode": "BOM",
+    "arrivalCoordinates": {
+      "lat": 12,
+      "lon": -36
+    },
+    "price": 599
+  },
+  {
+    "flightNumber": "6E7967",
+    "airlineCompany": "IndiGo",
+    "planeModel": "Boeing 737 Jet",
+    "totalSeats": 150,
+    "availableSeats": 129,
+    "departureTime": "2026-07-05T12:50:00.000Z",
+    "arrivalTime": "2026-07-05T13:40:00.000Z",
+    "departureAirport": "Diu",
+    "departureCode": "DIU",
+    "departureCoordinates": {
+      "lat": -4,
+      "lon": -68
+    },
+    "arrivalAirport": "Surat",
+    "arrivalCode": "STV",
+    "arrivalCoordinates": {
+      "lat": 13,
+      "lon": -89
+    },
+    "price": 470
+  },
+  {
+    "flightNumber": "SL703",
+    "airlineCompany": "Thai Lion Air",
+    "planeModel": "Boeing 737 Jet",
+    "totalSeats": 150,
+    "availableSeats": 139,
+    "departureTime": "2026-07-05T08:25:00.000Z",
+    "arrivalTime": "2026-07-05T09:50:00.000Z",
+    "departureAirport": "Hat Yai",
+    "departureCode": "HDY",
+    "departureCoordinates": {
+      "lat": 59,
+      "lon": -137
+    },
+    "arrivalAirport": "Don Muang",
+    "arrivalCode": "DMK",
+    "arrivalCoordinates": {
+      "lat": 0,
+      "lon": 10
+    },
+    "price": 887
+  },
+  {
+    "flightNumber": "IB6344",
+    "airlineCompany": "Iberia",
+    "planeModel": "Boeing 737 Jet",
+    "totalSeats": 150,
+    "availableSeats": 133,
+    "departureTime": "2026-07-05T07:55:00.000Z",
+    "arrivalTime": "2026-07-05T18:50:00.000Z",
+    "departureAirport": "Doha International",
+    "departureCode": "DOH",
+    "departureCoordinates": {
+      "lat": 59,
+      "lon": 63
+    },
+    "arrivalAirport": "Phuket International",
+    "arrivalCode": "HKT",
+    "arrivalCoordinates": {
+      "lat": 51,
+      "lon": -93
+    },
+    "price": 357
+  },
+  {
+    "flightNumber": "BA6389",
+    "airlineCompany": "British Airways",
+    "planeModel": "Boeing 737 Jet",
+    "totalSeats": 150,
+    "availableSeats": 116,
+    "departureTime": "2026-07-05T07:55:00.000Z",
+    "arrivalTime": "2026-07-05T18:50:00.000Z",
+    "departureAirport": "Doha International",
+    "departureCode": "DOH",
+    "departureCoordinates": {
+      "lat": 59,
+      "lon": 63
+    },
+    "arrivalAirport": "Phuket International",
+    "arrivalCode": "HKT",
+    "arrivalCoordinates": {
+      "lat": 51,
+      "lon": -93
+    },
+    "price": 886
+  },
+  {
+    "flightNumber": "B66573",
+    "airlineCompany": "JetBlue",
+    "planeModel": "Boeing 737 Jet",
+    "totalSeats": 150,
+    "availableSeats": 147,
+    "departureTime": "2026-07-05T07:55:00.000Z",
+    "arrivalTime": "2026-07-05T18:50:00.000Z",
+    "departureAirport": "Doha International",
+    "departureCode": "DOH",
+    "departureCoordinates": {
+      "lat": 59,
+      "lon": 63
+    },
+    "arrivalAirport": "Phuket International",
+    "arrivalCode": "HKT",
+    "arrivalCoordinates": {
+      "lat": 51,
+      "lon": -93
+    },
+    "price": 652
+  },
+  {
+    "flightNumber": "AY6701",
+    "airlineCompany": "Finnair",
+    "planeModel": "Boeing 737 Jet",
+    "totalSeats": 150,
+    "availableSeats": 112,
+    "departureTime": "2026-07-05T07:55:00.000Z",
+    "arrivalTime": "2026-07-05T18:50:00.000Z",
+    "departureAirport": "Doha International",
+    "departureCode": "DOH",
+    "departureCoordinates": {
+      "lat": 59,
+      "lon": 63
+    },
+    "arrivalAirport": "Phuket International",
+    "arrivalCode": "HKT",
+    "arrivalCoordinates": {
+      "lat": 51,
+      "lon": -93
+    },
+    "price": 746
+  },
+  {
+    "flightNumber": "AS5912",
+    "airlineCompany": "AlphaSky",
+    "planeModel": "Boeing 737 Jet",
+    "totalSeats": 150,
+    "availableSeats": 148,
+    "departureTime": "2026-07-05T07:55:00.000Z",
+    "arrivalTime": "2026-07-05T18:50:00.000Z",
+    "departureAirport": "Doha International",
+    "departureCode": "DOH",
+    "departureCoordinates": {
+      "lat": 59,
+      "lon": 63
+    },
+    "arrivalAirport": "Phuket International",
+    "arrivalCode": "HKT",
+    "arrivalCoordinates": {
+      "lat": 51,
+      "lon": -93
+    },
+    "price": 742
+  },
+  {
+    "flightNumber": "AA8273",
+    "airlineCompany": "American Airlines",
+    "planeModel": "Boeing 737 Jet",
+    "totalSeats": 150,
+    "availableSeats": 111,
+    "departureTime": "2026-07-05T07:55:00.000Z",
+    "arrivalTime": "2026-07-05T18:50:00.000Z",
+    "departureAirport": "Doha International",
+    "departureCode": "DOH",
+    "departureCoordinates": {
+      "lat": 59,
+      "lon": 63
+    },
+    "arrivalAirport": "Phuket International",
+    "arrivalCode": "HKT",
+    "arrivalCoordinates": {
+      "lat": 51,
+      "lon": -93
+    },
+    "price": 302
+  },
+  {
+    "flightNumber": "WB1629",
+    "airlineCompany": "RwandAir",
+    "planeModel": "Boeing 737 Jet",
+    "totalSeats": 150,
+    "availableSeats": 134,
+    "departureTime": "2026-07-05T07:55:00.000Z",
+    "arrivalTime": "2026-07-05T18:50:00.000Z",
+    "departureAirport": "Doha International",
+    "departureCode": "DOH",
+    "departureCoordinates": {
+      "lat": 59,
+      "lon": 63
+    },
+    "arrivalAirport": "Phuket International",
+    "arrivalCode": "HKT",
+    "arrivalCoordinates": {
+      "lat": 51,
+      "lon": -93
+    },
+    "price": 676
+  },
+  {
+    "flightNumber": "WB1037",
+    "airlineCompany": "RwandAir",
+    "planeModel": "Boeing 737 Jet",
+    "totalSeats": 150,
+    "availableSeats": 127,
+    "departureTime": "2026-07-05T07:55:00.000Z",
+    "arrivalTime": "2026-07-05T12:15:00.000Z",
+    "departureAirport": "Doha International",
+    "departureCode": "DOH",
+    "departureCoordinates": {
+      "lat": 59,
+      "lon": 63
+    },
+    "arrivalAirport": "Istanbul Airport",
+    "arrivalCode": "IST",
+    "arrivalCoordinates": {
+      "lat": 41.275,
+      "lon": 28.751
+    },
+    "price": 367
+  },
+  {
+    "flightNumber": "EM264",
+    "airlineCompany": "empty",
+    "planeModel": "Boeing 737 Jet",
+    "totalSeats": 150,
+    "availableSeats": 116,
+    "departureTime": "2026-07-05T12:00:00.000Z",
+    "arrivalTime": "2026-07-05T12:48:00.000Z",
+    "departureAirport": "Launceston",
+    "departureCode": "LST",
+    "departureCoordinates": {
+      "lat": -37,
+      "lon": 111
+    },
+    "arrivalAirport": "King Island",
+    "arrivalCode": "KNS",
+    "arrivalCoordinates": {
+      "lat": 56,
+      "lon": -148
+    },
+    "price": 301
+  },
+  {
+    "flightNumber": "EM157",
+    "airlineCompany": "empty",
+    "planeModel": "Boeing 737 Jet",
+    "totalSeats": 150,
+    "availableSeats": 139,
+    "departureTime": "2026-07-05T09:00:00.000Z",
+    "arrivalTime": "2026-07-05T11:13:00.000Z",
+    "departureAirport": "Geraldton",
+    "departureCode": "GET",
+    "departureCoordinates": {
+      "lat": 4,
+      "lon": 158
+    },
+    "arrivalAirport": "Geraldton",
+    "arrivalCode": "GET",
+    "arrivalCoordinates": {
+      "lat": 4,
+      "lon": 158
+    },
+    "price": 340
+  },
+  {
+    "flightNumber": "EM436",
+    "airlineCompany": "empty",
+    "planeModel": "Boeing 737 Jet",
+    "totalSeats": 150,
+    "availableSeats": 138,
+    "departureTime": "2026-07-05T15:25:00.000Z",
+    "arrivalTime": "2026-07-05T16:22:00.000Z",
+    "departureAirport": "Port Keats",
+    "departureCode": "PKT",
+    "departureCoordinates": {
+      "lat": 39,
+      "lon": 83
+    },
+    "arrivalAirport": "Darwin",
+    "arrivalCode": "DRW",
+    "arrivalCoordinates": {
+      "lat": 57,
+      "lon": 99
+    },
+    "price": 623
+  },
+  {
+    "flightNumber": "EM108",
+    "airlineCompany": "empty",
+    "planeModel": "Boeing 737 Jet",
+    "totalSeats": 150,
+    "availableSeats": 136,
+    "departureTime": "2026-07-05T13:15:00.000Z",
+    "arrivalTime": "2026-07-05T13:44:00.000Z",
+    "departureAirport": "Snake Bay",
+    "departureCode": "SNB",
+    "departureCoordinates": {
+      "lat": 27,
+      "lon": -91
+    },
+    "arrivalAirport": "Darwin",
+    "arrivalCode": "DRW",
+    "arrivalCoordinates": {
+      "lat": 57,
+      "lon": 99
+    },
+    "price": 818
+  },
+  {
+    "flightNumber": "EM24",
+    "airlineCompany": "empty",
+    "planeModel": "Boeing 737 Jet",
+    "totalSeats": 150,
+    "availableSeats": 119,
+    "departureTime": "2026-07-05T12:50:00.000Z",
+    "arrivalTime": "2026-07-05T13:13:00.000Z",
+    "departureAirport": "Bathurst Island",
+    "departureCode": "BRT",
+    "departureCoordinates": {
+      "lat": 2,
+      "lon": -56
+    },
+    "arrivalAirport": "Darwin",
+    "arrivalCode": "DRW",
+    "arrivalCoordinates": {
+      "lat": 57,
+      "lon": 99
+    },
+    "price": 357
+  },
+  {
+    "flightNumber": "EM135",
+    "airlineCompany": "empty",
+    "planeModel": "Boeing 737 Jet",
+    "totalSeats": 150,
+    "availableSeats": 145,
+    "departureTime": "2026-07-05T14:00:00.000Z",
+    "arrivalTime": "2026-07-05T14:54:00.000Z",
+    "departureAirport": "Darwin",
+    "departureCode": "DRW",
+    "departureCoordinates": {
+      "lat": 57,
+      "lon": 99
+    },
+    "arrivalAirport": "Port Keats",
+    "arrivalCode": "PKT",
+    "arrivalCoordinates": {
+      "lat": 39,
+      "lon": 83
+    },
+    "price": 287
+  },
+  {
+    "flightNumber": "EM915",
+    "airlineCompany": "empty",
+    "planeModel": "Boeing 737 Jet",
+    "totalSeats": 150,
+    "availableSeats": 134,
+    "departureTime": "2026-07-05T12:00:00.000Z",
+    "arrivalTime": "2026-07-05T12:27:00.000Z",
+    "departureAirport": "Darwin",
+    "departureCode": "DRW",
+    "departureCoordinates": {
+      "lat": 57,
+      "lon": 99
+    },
+    "arrivalAirport": "Garden Point",
+    "arrivalCode": "GPN",
+    "arrivalCoordinates": {
+      "lat": 9,
+      "lon": -17
+    },
+    "price": 878
+  },
+  {
+    "flightNumber": "EM318",
+    "airlineCompany": "empty",
+    "planeModel": "Boeing 737 Jet",
+    "totalSeats": 150,
+    "availableSeats": 124,
+    "departureTime": "2026-07-05T10:30:00.000Z",
+    "arrivalTime": "2026-07-05T10:46:00.000Z",
+    "departureAirport": "Darwin",
+    "departureCode": "DRW",
+    "departureCoordinates": {
+      "lat": 57,
+      "lon": 99
+    },
+    "arrivalAirport": "Bathurst Island",
+    "arrivalCode": "BRT",
+    "arrivalCoordinates": {
+      "lat": 2,
+      "lon": -56
+    },
+    "price": 486
+  },
+  {
+    "flightNumber": "EM848",
+    "airlineCompany": "empty",
+    "planeModel": "Boeing 737 Jet",
+    "totalSeats": 150,
+    "availableSeats": 141,
+    "departureTime": "2026-07-05T12:00:00.000Z",
+    "arrivalTime": "2026-07-05T12:48:00.000Z",
+    "departureAirport": "Launceston",
+    "departureCode": "LST",
+    "departureCoordinates": {
+      "lat": -37,
+      "lon": 111
+    },
+    "arrivalAirport": "King Island",
+    "arrivalCode": "KNS",
+    "arrivalCoordinates": {
+      "lat": 56,
+      "lon": -148
+    },
+    "price": 817
+  },
+  {
+    "flightNumber": "EM562",
+    "airlineCompany": "empty",
+    "planeModel": "Boeing 737 Jet",
+    "totalSeats": 150,
+    "availableSeats": 128,
+    "departureTime": "2026-07-05T09:00:00.000Z",
+    "arrivalTime": "2026-07-05T11:13:00.000Z",
+    "departureAirport": "Geraldton",
+    "departureCode": "GET",
+    "departureCoordinates": {
+      "lat": 4,
+      "lon": 158
+    },
+    "arrivalAirport": "Geraldton",
+    "arrivalCode": "GET",
+    "arrivalCoordinates": {
+      "lat": 4,
+      "lon": 158
+    },
+    "price": 818
+  },
+  {
+    "flightNumber": "EM778",
+    "airlineCompany": "empty",
+    "planeModel": "Boeing 737 Jet",
+    "totalSeats": 150,
+    "availableSeats": 118,
+    "departureTime": "2026-07-05T15:25:00.000Z",
+    "arrivalTime": "2026-07-05T16:22:00.000Z",
+    "departureAirport": "Port Keats",
+    "departureCode": "PKT",
+    "departureCoordinates": {
+      "lat": 39,
+      "lon": 83
+    },
+    "arrivalAirport": "Darwin",
+    "arrivalCode": "DRW",
+    "arrivalCoordinates": {
+      "lat": 57,
+      "lon": 99
+    },
+    "price": 474
+  },
+  {
+    "flightNumber": "EM927",
+    "airlineCompany": "empty",
+    "planeModel": "Boeing 737 Jet",
+    "totalSeats": 150,
+    "availableSeats": 125,
+    "departureTime": "2026-07-05T13:15:00.000Z",
+    "arrivalTime": "2026-07-05T13:44:00.000Z",
+    "departureAirport": "Snake Bay",
+    "departureCode": "SNB",
+    "departureCoordinates": {
+      "lat": 27,
+      "lon": -91
+    },
+    "arrivalAirport": "Darwin",
+    "arrivalCode": "DRW",
+    "arrivalCoordinates": {
+      "lat": 57,
+      "lon": 99
+    },
+    "price": 347
+  },
+  {
+    "flightNumber": "EM787",
+    "airlineCompany": "empty",
+    "planeModel": "Boeing 737 Jet",
+    "totalSeats": 150,
+    "availableSeats": 114,
+    "departureTime": "2026-07-05T12:50:00.000Z",
+    "arrivalTime": "2026-07-05T13:13:00.000Z",
+    "departureAirport": "Bathurst Island",
+    "departureCode": "BRT",
+    "departureCoordinates": {
+      "lat": 2,
+      "lon": -56
+    },
+    "arrivalAirport": "Darwin",
+    "arrivalCode": "DRW",
+    "arrivalCoordinates": {
+      "lat": 57,
+      "lon": 99
+    },
+    "price": 574
+  },
+  {
+    "flightNumber": "EM191",
+    "airlineCompany": "empty",
+    "planeModel": "Boeing 737 Jet",
+    "totalSeats": 150,
+    "availableSeats": 149,
+    "departureTime": "2026-07-05T14:00:00.000Z",
+    "arrivalTime": "2026-07-05T14:54:00.000Z",
+    "departureAirport": "Darwin",
+    "departureCode": "DRW",
+    "departureCoordinates": {
+      "lat": 57,
+      "lon": 99
+    },
+    "arrivalAirport": "Port Keats",
+    "arrivalCode": "PKT",
+    "arrivalCoordinates": {
+      "lat": 39,
+      "lon": 83
+    },
+    "price": 455
+  },
+  {
+    "flightNumber": "EM321",
+    "airlineCompany": "empty",
+    "planeModel": "Boeing 737 Jet",
+    "totalSeats": 150,
+    "availableSeats": 111,
+    "departureTime": "2026-07-05T12:00:00.000Z",
+    "arrivalTime": "2026-07-05T12:27:00.000Z",
+    "departureAirport": "Darwin",
+    "departureCode": "DRW",
+    "departureCoordinates": {
+      "lat": 57,
+      "lon": 99
+    },
+    "arrivalAirport": "Garden Point",
+    "arrivalCode": "GPN",
+    "arrivalCoordinates": {
+      "lat": 9,
+      "lon": -17
+    },
+    "price": 570
+  },
+  {
+    "flightNumber": "EM306",
+    "airlineCompany": "empty",
+    "planeModel": "Boeing 737 Jet",
+    "totalSeats": 150,
+    "availableSeats": 138,
+    "departureTime": "2026-07-05T10:30:00.000Z",
+    "arrivalTime": "2026-07-05T10:46:00.000Z",
+    "departureAirport": "Darwin",
+    "departureCode": "DRW",
+    "departureCoordinates": {
+      "lat": 57,
+      "lon": 99
+    },
+    "arrivalAirport": "Bathurst Island",
+    "arrivalCode": "BRT",
+    "arrivalCoordinates": {
+      "lat": 2,
+      "lon": -56
+    },
+    "price": 894
+  },
+  {
+    "flightNumber": "EM418",
+    "airlineCompany": "empty",
+    "planeModel": "Boeing 737 Jet",
+    "totalSeats": 150,
+    "availableSeats": 138,
+    "departureTime": "2026-07-05T12:00:00.000Z",
+    "arrivalTime": "2026-07-05T12:48:00.000Z",
+    "departureAirport": "Launceston",
+    "departureCode": "LST",
+    "departureCoordinates": {
+      "lat": -37,
+      "lon": 111
+    },
+    "arrivalAirport": "King Island",
+    "arrivalCode": "KNS",
+    "arrivalCoordinates": {
+      "lat": 56,
+      "lon": -148
+    },
+    "price": 344
+  },
+  {
+    "flightNumber": "EM387",
+    "airlineCompany": "empty",
+    "planeModel": "Boeing 737 Jet",
+    "totalSeats": 150,
+    "availableSeats": 137,
+    "departureTime": "2026-07-05T09:00:00.000Z",
+    "arrivalTime": "2026-07-05T11:13:00.000Z",
+    "departureAirport": "Geraldton",
+    "departureCode": "GET",
+    "departureCoordinates": {
+      "lat": 4,
+      "lon": 158
+    },
+    "arrivalAirport": "Geraldton",
+    "arrivalCode": "GET",
+    "arrivalCoordinates": {
+      "lat": 4,
+      "lon": 158
+    },
+    "price": 626
+  },
+  {
+    "flightNumber": "EM638",
+    "airlineCompany": "empty",
+    "planeModel": "Boeing 737 Jet",
+    "totalSeats": 150,
+    "availableSeats": 112,
+    "departureTime": "2026-07-05T15:25:00.000Z",
+    "arrivalTime": "2026-07-05T16:22:00.000Z",
+    "departureAirport": "Port Keats",
+    "departureCode": "PKT",
+    "departureCoordinates": {
+      "lat": 39,
+      "lon": 83
+    },
+    "arrivalAirport": "Darwin",
+    "arrivalCode": "DRW",
+    "arrivalCoordinates": {
+      "lat": 57,
+      "lon": 99
+    },
+    "price": 652
+  },
+  {
+    "flightNumber": "EM498",
+    "airlineCompany": "empty",
+    "planeModel": "Boeing 737 Jet",
+    "totalSeats": 150,
+    "availableSeats": 150,
+    "departureTime": "2026-07-05T13:15:00.000Z",
+    "arrivalTime": "2026-07-05T13:44:00.000Z",
+    "departureAirport": "Snake Bay",
+    "departureCode": "SNB",
+    "departureCoordinates": {
+      "lat": 27,
+      "lon": -91
+    },
+    "arrivalAirport": "Darwin",
+    "arrivalCode": "DRW",
+    "arrivalCoordinates": {
+      "lat": 57,
+      "lon": 99
+    },
+    "price": 701
+  },
+  {
+    "flightNumber": "EM259",
+    "airlineCompany": "empty",
+    "planeModel": "Boeing 737 Jet",
+    "totalSeats": 150,
+    "availableSeats": 118,
+    "departureTime": "2026-07-05T12:50:00.000Z",
+    "arrivalTime": "2026-07-05T13:13:00.000Z",
+    "departureAirport": "Bathurst Island",
+    "departureCode": "BRT",
+    "departureCoordinates": {
+      "lat": 2,
+      "lon": -56
+    },
+    "arrivalAirport": "Darwin",
+    "arrivalCode": "DRW",
+    "arrivalCoordinates": {
+      "lat": 57,
+      "lon": 99
+    },
+    "price": 883
+  },
+  {
+    "flightNumber": "EM150",
+    "airlineCompany": "empty",
+    "planeModel": "Boeing 737 Jet",
+    "totalSeats": 150,
+    "availableSeats": 123,
+    "departureTime": "2026-07-05T14:00:00.000Z",
+    "arrivalTime": "2026-07-05T14:54:00.000Z",
+    "departureAirport": "Darwin",
+    "departureCode": "DRW",
+    "departureCoordinates": {
+      "lat": 57,
+      "lon": 99
+    },
+    "arrivalAirport": "Port Keats",
+    "arrivalCode": "PKT",
+    "arrivalCoordinates": {
+      "lat": 39,
+      "lon": 83
+    },
+    "price": 843
+  },
+  {
+    "flightNumber": "EM906",
+    "airlineCompany": "empty",
+    "planeModel": "Boeing 737 Jet",
+    "totalSeats": 150,
+    "availableSeats": 118,
+    "departureTime": "2026-07-05T12:00:00.000Z",
+    "arrivalTime": "2026-07-05T12:27:00.000Z",
+    "departureAirport": "Darwin",
+    "departureCode": "DRW",
+    "departureCoordinates": {
+      "lat": 57,
+      "lon": 99
+    },
+    "arrivalAirport": "Garden Point",
+    "arrivalCode": "GPN",
+    "arrivalCoordinates": {
+      "lat": 9,
+      "lon": -17
+    },
+    "price": 412
+  },
+  {
+    "flightNumber": "EM343",
+    "airlineCompany": "empty",
+    "planeModel": "Boeing 737 Jet",
+    "totalSeats": 150,
+    "availableSeats": 123,
+    "departureTime": "2026-07-05T10:30:00.000Z",
+    "arrivalTime": "2026-07-05T10:46:00.000Z",
+    "departureAirport": "Darwin",
+    "departureCode": "DRW",
+    "departureCoordinates": {
+      "lat": 57,
+      "lon": 99
+    },
+    "arrivalAirport": "Bathurst Island",
+    "arrivalCode": "BRT",
+    "arrivalCoordinates": {
+      "lat": 2,
+      "lon": -56
+    },
+    "price": 382
+  },
+  {
+    "flightNumber": "FS7208",
+    "airlineCompany": "FlyArystan",
+    "planeModel": "Boeing 737 Jet",
+    "totalSeats": 150,
+    "availableSeats": 115,
+    "departureTime": "2026-07-05T07:25:00.000Z",
+    "arrivalTime": "2026-07-05T08:55:00.000Z",
+    "departureAirport": "Astana",
+    "departureCode": "NQZ",
+    "departureCoordinates": {
+      "lat": -41,
+      "lon": -147
+    },
+    "arrivalAirport": "Atyrau International",
+    "arrivalCode": "GUW",
+    "arrivalCoordinates": {
+      "lat": -47,
+      "lon": 51
+    },
+    "price": 305
+  },
+  {
+    "flightNumber": "FS7054",
+    "airlineCompany": "FlyArystan",
+    "planeModel": "Boeing 737 Jet",
+    "totalSeats": 150,
+    "availableSeats": 122,
+    "departureTime": "2026-07-05T07:15:00.000Z",
+    "arrivalTime": "2026-07-05T09:00:00.000Z",
+    "departureAirport": "Astana",
+    "departureCode": "NQZ",
+    "departureCoordinates": {
+      "lat": -41,
+      "lon": -147
+    },
+    "arrivalAirport": "Almaty",
+    "arrivalCode": "ALA",
+    "arrivalCoordinates": {
+      "lat": 46,
+      "lon": 62
+    },
+    "price": 894
+  },
+  {
+    "flightNumber": "SC5390",
+    "airlineCompany": "Shandong Airlines",
+    "planeModel": "Boeing 737 Jet",
+    "totalSeats": 150,
+    "availableSeats": 111,
+    "departureTime": "2026-07-05T10:40:00.000Z",
+    "arrivalTime": "2026-07-05T12:50:00.000Z",
+    "departureAirport": "Beijing Daxing International Airport",
+    "departureCode": "PKX",
+    "departureCoordinates": {
+      "lat": 43,
+      "lon": 111
+    },
+    "arrivalAirport": "Shanghai Pudong International",
+    "arrivalCode": "PVG",
+    "arrivalCoordinates": {
+      "lat": 37,
+      "lon": -141
+    },
+    "price": 196
+  },
+  {
+    "flightNumber": "EY5753",
+    "airlineCompany": "Etihad Airways",
+    "planeModel": "Boeing 737 Jet",
+    "totalSeats": 150,
+    "availableSeats": 150,
+    "departureTime": "2026-07-05T10:30:00.000Z",
+    "arrivalTime": "2026-07-05T14:00:00.000Z",
+    "departureAirport": "Beijing Daxing International Airport",
+    "departureCode": "PKX",
+    "departureCoordinates": {
+      "lat": 43,
+      "lon": 111
+    },
+    "arrivalAirport": "Kunming",
+    "arrivalCode": "KMG",
+    "arrivalCoordinates": {
+      "lat": 13,
+      "lon": -89
+    },
+    "price": 346
+  },
+  {
+    "flightNumber": "MF3996",
+    "airlineCompany": "Xiamen Air",
+    "planeModel": "Boeing 737 Jet",
+    "totalSeats": 150,
+    "availableSeats": 126,
+    "departureTime": "2026-07-05T10:30:00.000Z",
+    "arrivalTime": "2026-07-05T14:00:00.000Z",
+    "departureAirport": "Beijing Daxing International Airport",
+    "departureCode": "PKX",
+    "departureCoordinates": {
+      "lat": 43,
+      "lon": 111
+    },
+    "arrivalAirport": "Kunming",
+    "arrivalCode": "KMG",
+    "arrivalCoordinates": {
+      "lat": 13,
+      "lon": -89
+    },
+    "price": 716
+  },
+  {
+    "flightNumber": "KN6184",
+    "airlineCompany": "China United Airlines",
+    "planeModel": "Boeing 737 Jet",
+    "totalSeats": 150,
+    "availableSeats": 128,
+    "departureTime": "2026-07-05T10:30:00.000Z",
+    "arrivalTime": "2026-07-05T14:00:00.000Z",
+    "departureAirport": "Beijing Daxing International Airport",
+    "departureCode": "PKX",
+    "departureCoordinates": {
+      "lat": 43,
+      "lon": 111
+    },
+    "arrivalAirport": "Kunming",
+    "arrivalCode": "KMG",
+    "arrivalCoordinates": {
+      "lat": 13,
+      "lon": -89
+    },
+    "price": 423
+  },
+  {
+    "flightNumber": "MF3004",
+    "airlineCompany": "Xiamen Air",
+    "planeModel": "Boeing 737 Jet",
+    "totalSeats": 150,
+    "availableSeats": 122,
+    "departureTime": "2026-07-05T10:00:00.000Z",
+    "arrivalTime": "2026-07-05T11:55:00.000Z",
+    "departureAirport": "Beijing Daxing International Airport",
+    "departureCode": "PKX",
+    "departureCoordinates": {
+      "lat": 43,
+      "lon": 111
+    },
+    "arrivalAirport": "Xianyang",
+    "arrivalCode": "XIY",
+    "arrivalCoordinates": {
+      "lat": -30,
+      "lon": -140
+    },
+    "price": 780
+  },
+  {
+    "flightNumber": "KN6006",
+    "airlineCompany": "China United Airlines",
+    "planeModel": "Boeing 737 Jet",
+    "totalSeats": 150,
+    "availableSeats": 125,
+    "departureTime": "2026-07-05T10:00:00.000Z",
+    "arrivalTime": "2026-07-05T11:55:00.000Z",
+    "departureAirport": "Beijing Daxing International Airport",
+    "departureCode": "PKX",
+    "departureCoordinates": {
+      "lat": 43,
+      "lon": 111
+    },
+    "arrivalAirport": "Xianyang",
+    "arrivalCode": "XIY",
+    "arrivalCoordinates": {
+      "lat": -30,
+      "lon": -140
+    },
+    "price": 325
+  },
+  {
+    "flightNumber": "MF9102",
+    "airlineCompany": "Xiamen Air",
+    "planeModel": "Boeing 737 Jet",
+    "totalSeats": 150,
+    "availableSeats": 121,
+    "departureTime": "2026-07-05T10:00:00.000Z",
+    "arrivalTime": "2026-07-05T16:30:00.000Z",
+    "departureAirport": "Beijing Daxing International Airport",
+    "departureCode": "PKX",
+    "departureCoordinates": {
+      "lat": 43,
+      "lon": 111
+    },
+    "arrivalAirport": "Kuala Lumpur International Airport (klia)",
+    "arrivalCode": "KUL",
+    "arrivalCoordinates": {
+      "lat": 46,
+      "lon": -118
+    },
+    "price": 483
+  },
+  {
+    "flightNumber": "CZ703",
+    "airlineCompany": "China Southern Airlines",
+    "planeModel": "Boeing 737 Jet",
+    "totalSeats": 150,
+    "availableSeats": 134,
+    "departureTime": "2026-07-05T10:00:00.000Z",
+    "arrivalTime": "2026-07-05T16:30:00.000Z",
+    "departureAirport": "Beijing Daxing International Airport",
+    "departureCode": "PKX",
+    "departureCoordinates": {
+      "lat": 43,
+      "lon": 111
+    },
+    "arrivalAirport": "Kuala Lumpur International Airport (klia)",
+    "arrivalCode": "KUL",
+    "arrivalCoordinates": {
+      "lat": 46,
+      "lon": -118
+    },
+    "price": 457
+  },
+  {
+    "flightNumber": "3U1533",
+    "airlineCompany": "Sichuan Airlines",
+    "planeModel": "Boeing 737 Jet",
+    "totalSeats": 150,
+    "availableSeats": 135,
+    "departureTime": "2026-07-05T10:00:00.000Z",
+    "arrivalTime": "2026-07-05T13:15:00.000Z",
+    "departureAirport": "Beijing Daxing International Airport",
+    "departureCode": "PKX",
+    "departureCoordinates": {
+      "lat": 43,
+      "lon": 111
+    },
+    "arrivalAirport": "Chengdu Tianfu International Airport",
+    "arrivalCode": "TFU",
+    "arrivalCoordinates": {
+      "lat": -11,
+      "lon": -7
+    },
+    "price": 924
+  },
+  {
+    "flightNumber": "3U1072",
+    "airlineCompany": "Sichuan Airlines",
+    "planeModel": "Boeing 737 Jet",
+    "totalSeats": 150,
+    "availableSeats": 121,
+    "departureTime": "2026-07-05T10:00:00.000Z",
+    "arrivalTime": "2026-07-05T13:15:00.000Z",
+    "departureAirport": "Beijing Daxing International Airport",
+    "departureCode": "PKX",
+    "departureCoordinates": {
+      "lat": 43,
+      "lon": 111
+    },
+    "arrivalAirport": "Shenzhen",
+    "arrivalCode": "SZX",
+    "arrivalCoordinates": {
+      "lat": -19,
+      "lon": 147
+    },
+    "price": 940
+  },
+  {
+    "flightNumber": "CZ2004",
+    "airlineCompany": "China Southern Airlines",
+    "planeModel": "Boeing 737 Jet",
+    "totalSeats": 150,
+    "availableSeats": 111,
+    "departureTime": "2026-07-05T09:55:00.000Z",
+    "arrivalTime": "2026-07-05T12:45:00.000Z",
+    "departureAirport": "Beijing Daxing International Airport",
+    "departureCode": "PKX",
+    "departureCoordinates": {
+      "lat": 43,
+      "lon": 111
+    },
+    "arrivalAirport": "Chongqing Jiangbei International",
+    "arrivalCode": "CKG",
+    "arrivalCoordinates": {
+      "lat": -37,
+      "lon": 21
+    },
+    "price": 190
+  },
+  {
+    "flightNumber": "3U1343",
+    "airlineCompany": "Sichuan Airlines",
+    "planeModel": "Boeing 737 Jet",
+    "totalSeats": 150,
+    "availableSeats": 146,
+    "departureTime": "2026-07-05T16:00:00.000Z",
+    "arrivalTime": "2026-07-05T19:10:00.000Z",
+    "departureAirport": "Zhuhai Airport",
+    "departureCode": "ZUH",
+    "departureCoordinates": {
+      "lat": 47,
+      "lon": -41
+    },
+    "arrivalAirport": "Beijing Daxing International Airport",
+    "arrivalCode": "PKX",
+    "arrivalCoordinates": {
+      "lat": 43,
+      "lon": 111
+    },
+    "price": 272
+  },
+  {
+    "flightNumber": "ZH2532",
+    "airlineCompany": "Shenzhen Airlines",
+    "planeModel": "Boeing 737 Jet",
+    "totalSeats": 150,
+    "availableSeats": 117,
+    "departureTime": "2026-07-05T15:50:00.000Z",
+    "arrivalTime": "2026-07-05T18:40:00.000Z",
+    "departureAirport": "Zhuhai Airport",
+    "departureCode": "ZUH",
+    "departureCoordinates": {
+      "lat": 47,
+      "lon": -41
+    },
+    "arrivalAirport": "Jinan",
+    "arrivalCode": "TNA",
+    "arrivalCoordinates": {
+      "lat": -3,
+      "lon": 149
+    },
+    "price": 704
+  },
+  {
+    "flightNumber": "TV3032",
+    "airlineCompany": "Tibet Airlines",
+    "planeModel": "Boeing 737 Jet",
+    "totalSeats": 150,
+    "availableSeats": 130,
+    "departureTime": "2026-07-05T15:50:00.000Z",
+    "arrivalTime": "2026-07-05T18:40:00.000Z",
+    "departureAirport": "Zhuhai Airport",
+    "departureCode": "ZUH",
+    "departureCoordinates": {
+      "lat": 47,
+      "lon": -41
+    },
+    "arrivalAirport": "Jinan",
+    "arrivalCode": "TNA",
+    "arrivalCoordinates": {
+      "lat": -3,
+      "lon": 149
+    },
+    "price": 331
+  },
+  {
+    "flightNumber": "G58330",
+    "airlineCompany": "China Express Airlines",
+    "planeModel": "Boeing 737 Jet",
+    "totalSeats": 150,
+    "availableSeats": 143,
+    "departureTime": "2026-07-05T15:50:00.000Z",
+    "arrivalTime": "2026-07-05T18:40:00.000Z",
+    "departureAirport": "Zhuhai Airport",
+    "departureCode": "ZUH",
+    "departureCoordinates": {
+      "lat": 47,
+      "lon": -41
+    },
+    "arrivalAirport": "Jinan",
+    "arrivalCode": "TNA",
+    "arrivalCoordinates": {
+      "lat": -3,
+      "lon": 149
+    },
+    "price": 466
+  },
+  {
+    "flightNumber": "CA4624",
+    "airlineCompany": "Air China",
+    "planeModel": "Boeing 737 Jet",
+    "totalSeats": 150,
+    "availableSeats": 122,
+    "departureTime": "2026-07-05T15:50:00.000Z",
+    "arrivalTime": "2026-07-05T18:40:00.000Z",
+    "departureAirport": "Zhuhai Airport",
+    "departureCode": "ZUH",
+    "departureCoordinates": {
+      "lat": 47,
+      "lon": -41
+    },
+    "arrivalAirport": "Jinan",
+    "arrivalCode": "TNA",
+    "arrivalCoordinates": {
+      "lat": -3,
+      "lon": 149
+    },
+    "price": 329
+  },
+  {
+    "flightNumber": "JD4030",
+    "airlineCompany": "Capital Airlines",
+    "planeModel": "Boeing 737 Jet",
+    "totalSeats": 150,
+    "availableSeats": 129,
+    "departureTime": "2026-07-05T15:50:00.000Z",
+    "arrivalTime": "2026-07-05T18:00:00.000Z",
+    "departureAirport": "Zhuhai Airport",
+    "departureCode": "ZUH",
+    "departureCoordinates": {
+      "lat": 47,
+      "lon": -41
+    },
+    "arrivalAirport": "Hangzhou",
+    "arrivalCode": "HGH",
+    "arrivalCoordinates": {
+      "lat": 25,
+      "lon": 35
+    },
+    "price": 928
+  },
+  {
+    "flightNumber": "G55042",
+    "airlineCompany": "China Express Airlines",
+    "planeModel": "Boeing 737 Jet",
+    "totalSeats": 150,
+    "availableSeats": 138,
+    "departureTime": "2026-07-05T15:50:00.000Z",
+    "arrivalTime": "2026-07-05T18:00:00.000Z",
+    "departureAirport": "Zhuhai Airport",
+    "departureCode": "ZUH",
+    "departureCoordinates": {
+      "lat": 47,
+      "lon": -41
+    },
+    "arrivalAirport": "Hangzhou",
+    "arrivalCode": "HGH",
+    "arrivalCoordinates": {
+      "lat": 25,
+      "lon": 35
+    },
+    "price": 894
+  },
+  {
+    "flightNumber": "EY5869",
+    "airlineCompany": "Etihad Airways",
+    "planeModel": "Boeing 737 Jet",
+    "totalSeats": 150,
+    "availableSeats": 111,
+    "departureTime": "2026-07-05T15:45:00.000Z",
+    "arrivalTime": "2026-07-05T18:15:00.000Z",
+    "departureAirport": "Zhuhai Airport",
+    "departureCode": "ZUH",
+    "departureCoordinates": {
+      "lat": 47,
+      "lon": -41
+    },
+    "arrivalAirport": "Shanghai Pudong International",
+    "arrivalCode": "PVG",
+    "arrivalCoordinates": {
+      "lat": 37,
+      "lon": -141
+    },
+    "price": 732
+  },
+  {
+    "flightNumber": "HO5415",
+    "airlineCompany": "Juneyao Air",
+    "planeModel": "Boeing 737 Jet",
+    "totalSeats": 150,
+    "availableSeats": 114,
+    "departureTime": "2026-07-05T15:45:00.000Z",
+    "arrivalTime": "2026-07-05T18:15:00.000Z",
+    "departureAirport": "Zhuhai Airport",
+    "departureCode": "ZUH",
+    "departureCoordinates": {
+      "lat": 47,
+      "lon": -41
+    },
+    "arrivalAirport": "Shanghai Pudong International",
+    "arrivalCode": "PVG",
+    "arrivalCoordinates": {
+      "lat": 37,
+      "lon": -141
+    },
+    "price": 793
+  },
+  {
+    "flightNumber": "ZH3803",
+    "airlineCompany": "Shenzhen Airlines",
+    "planeModel": "Boeing 737 Jet",
+    "totalSeats": 150,
+    "availableSeats": 116,
+    "departureTime": "2026-07-05T13:30:00.000Z",
+    "arrivalTime": "2026-07-05T15:35:00.000Z",
+    "departureAirport": "Chongqing Jiangbei International",
+    "departureCode": "CKG",
+    "departureCoordinates": {
+      "lat": -37,
+      "lon": 21
+    },
+    "arrivalAirport": "Xuzhou",
+    "arrivalCode": "XUZ",
+    "arrivalCoordinates": {
+      "lat": 13,
+      "lon": -49
+    },
+    "price": 918
+  },
+  {
+    "flightNumber": "MF5318",
+    "airlineCompany": "Xiamen Air",
+    "planeModel": "Boeing 737 Jet",
+    "totalSeats": 150,
+    "availableSeats": 132,
+    "departureTime": "2026-07-05T12:10:00.000Z",
+    "arrivalTime": "2026-07-05T14:35:00.000Z",
+    "departureAirport": "Shenzhen",
+    "departureCode": "SZX",
+    "departureCoordinates": {
+      "lat": -19,
+      "lon": 147
+    },
+    "arrivalAirport": "Xuzhou",
+    "arrivalCode": "XUZ",
+    "arrivalCoordinates": {
+      "lat": 13,
+      "lon": -49
+    },
+    "price": 444
+  },
+  {
+    "flightNumber": "TV2479",
+    "airlineCompany": "Tibet Airlines",
+    "planeModel": "Boeing 737 Jet",
+    "totalSeats": 150,
+    "availableSeats": 124,
+    "departureTime": "2026-07-05T12:10:00.000Z",
+    "arrivalTime": "2026-07-05T14:35:00.000Z",
+    "departureAirport": "Shenzhen",
+    "departureCode": "SZX",
+    "departureCoordinates": {
+      "lat": -19,
+      "lon": 147
+    },
+    "arrivalAirport": "Xuzhou",
+    "arrivalCode": "XUZ",
+    "arrivalCoordinates": {
+      "lat": 13,
+      "lon": -49
+    },
+    "price": 419
+  },
+  {
+    "flightNumber": "MF3236",
+    "airlineCompany": "Xiamen Air",
+    "planeModel": "Boeing 737 Jet",
+    "totalSeats": 150,
+    "availableSeats": 134,
+    "departureTime": "2026-07-05T10:30:00.000Z",
+    "arrivalTime": "2026-07-05T12:45:00.000Z",
+    "departureAirport": "Xianyang",
+    "departureCode": "XIY",
+    "departureCoordinates": {
+      "lat": -30,
+      "lon": -140
+    },
+    "arrivalAirport": "Qingdao",
+    "arrivalCode": "TAO",
+    "arrivalCoordinates": {
+      "lat": 48,
+      "lon": -54
+    },
+    "price": 565
+  },
+  {
+    "flightNumber": "3U5050",
+    "airlineCompany": "Sichuan Airlines",
+    "planeModel": "Boeing 737 Jet",
+    "totalSeats": 150,
+    "availableSeats": 139,
+    "departureTime": "2026-07-05T10:30:00.000Z",
+    "arrivalTime": "2026-07-05T12:45:00.000Z",
+    "departureAirport": "Xianyang",
+    "departureCode": "XIY",
+    "departureCoordinates": {
+      "lat": -30,
+      "lon": -140
+    },
+    "arrivalAirport": "Qingdao",
+    "arrivalCode": "TAO",
+    "arrivalCoordinates": {
+      "lat": 48,
+      "lon": -54
+    },
+    "price": 206
+  },
+  {
+    "flightNumber": "9H7138",
+    "airlineCompany": "Air Changan",
+    "planeModel": "Boeing 737 Jet",
+    "totalSeats": 150,
+    "availableSeats": 139,
+    "departureTime": "2026-07-05T10:30:00.000Z",
+    "arrivalTime": "2026-07-05T12:50:00.000Z",
+    "departureAirport": "Xianyang",
+    "departureCode": "XIY",
+    "departureCoordinates": {
+      "lat": -30,
+      "lon": -140
+    },
+    "arrivalAirport": "Beijing Capital International",
+    "arrivalCode": "PEK",
+    "arrivalCoordinates": {
+      "lat": 40.08,
+      "lon": 116.584
+    },
+    "price": 191
+  },
+  {
+    "flightNumber": "HX1138",
+    "airlineCompany": "Hong Kong Airlines",
+    "planeModel": "Boeing 737 Jet",
+    "totalSeats": 150,
+    "availableSeats": 124,
+    "departureTime": "2026-07-05T10:30:00.000Z",
+    "arrivalTime": "2026-07-05T12:50:00.000Z",
+    "departureAirport": "Xianyang",
+    "departureCode": "XIY",
+    "departureCoordinates": {
+      "lat": -30,
+      "lon": -140
+    },
+    "arrivalAirport": "Beijing Capital International",
+    "arrivalCode": "PEK",
+    "arrivalCoordinates": {
+      "lat": 40.08,
+      "lon": 116.584
+    },
+    "price": 840
+  },
+  {
+    "flightNumber": "BA2017",
+    "airlineCompany": "British Airways",
+    "planeModel": "Boeing 737 Jet",
+    "totalSeats": 150,
+    "availableSeats": 131,
+    "departureTime": "2026-07-05T10:30:00.000Z",
+    "arrivalTime": "2026-07-05T13:05:00.000Z",
+    "departureAirport": "Xianyang",
+    "departureCode": "XIY",
+    "departureCoordinates": {
+      "lat": -30,
+      "lon": -140
+    },
+    "arrivalAirport": "Shanghai Pudong International",
+    "arrivalCode": "PVG",
+    "arrivalCoordinates": {
+      "lat": 37,
+      "lon": -141
+    },
+    "price": 486
+  },
+  {
+    "flightNumber": "MF9033",
+    "airlineCompany": "Xiamen Air",
+    "planeModel": "Boeing 737 Jet",
+    "totalSeats": 150,
+    "availableSeats": 113,
+    "departureTime": "2026-07-05T10:25:00.000Z",
+    "arrivalTime": "2026-07-05T13:35:00.000Z",
+    "departureAirport": "Xianyang",
+    "departureCode": "XIY",
+    "departureCoordinates": {
+      "lat": -30,
+      "lon": -140
+    },
+    "arrivalAirport": "Hong Kong International",
+    "arrivalCode": "HKG",
+    "arrivalCoordinates": {
+      "lat": 22.308,
+      "lon": 113.914
+    },
+    "price": 222
+  },
+  {
+    "flightNumber": "ZH1770",
+    "airlineCompany": "Shenzhen Airlines",
+    "planeModel": "Boeing 737 Jet",
+    "totalSeats": 150,
+    "availableSeats": 119,
+    "departureTime": "2026-07-05T10:20:00.000Z",
+    "arrivalTime": "2026-07-05T12:50:00.000Z",
+    "departureAirport": "Xianyang",
+    "departureCode": "XIY",
+    "departureCoordinates": {
+      "lat": -30,
+      "lon": -140
+    },
+    "arrivalAirport": "Hangzhou",
+    "arrivalCode": "HGH",
+    "arrivalCoordinates": {
+      "lat": 25,
+      "lon": 35
+    },
+    "price": 737
+  },
+  {
+    "flightNumber": "SC5358",
+    "airlineCompany": "Shandong Airlines",
+    "planeModel": "Boeing 737 Jet",
+    "totalSeats": 150,
+    "availableSeats": 141,
+    "departureTime": "2026-07-05T10:20:00.000Z",
+    "arrivalTime": "2026-07-05T12:50:00.000Z",
+    "departureAirport": "Xianyang",
+    "departureCode": "XIY",
+    "departureCoordinates": {
+      "lat": -30,
+      "lon": -140
+    },
+    "arrivalAirport": "Hangzhou",
+    "arrivalCode": "HGH",
+    "arrivalCoordinates": {
+      "lat": 25,
+      "lon": 35
+    },
+    "price": 658
+  },
+  {
+    "flightNumber": "SC9761",
+    "airlineCompany": "Shandong Airlines",
+    "planeModel": "Boeing 737 Jet",
+    "totalSeats": 150,
+    "availableSeats": 119,
+    "departureTime": "2026-07-05T16:00:00.000Z",
+    "arrivalTime": "2026-07-05T18:05:00.000Z",
+    "departureAirport": "Wuxi",
+    "departureCode": "WUX",
+    "departureCoordinates": {
+      "lat": 40,
+      "lon": 50
+    },
+    "arrivalAirport": "Taiyuan",
+    "arrivalCode": "TYN",
+    "arrivalCoordinates": {
+      "lat": 21,
+      "lon": 107
+    },
+    "price": 860
+  },
+  {
+    "flightNumber": "HO5016",
+    "airlineCompany": "Juneyao Air",
+    "planeModel": "Boeing 737 Jet",
+    "totalSeats": 150,
+    "availableSeats": 131,
+    "departureTime": "2026-07-05T16:00:00.000Z",
+    "arrivalTime": "2026-07-05T18:05:00.000Z",
+    "departureAirport": "Wuxi",
+    "departureCode": "WUX",
+    "departureCoordinates": {
+      "lat": 40,
+      "lon": 50
+    },
+    "arrivalAirport": "Taiyuan",
+    "arrivalCode": "TYN",
+    "arrivalCoordinates": {
+      "lat": 21,
+      "lon": 107
+    },
+    "price": 224
+  },
+  {
+    "flightNumber": "CZ1863",
+    "airlineCompany": "China Southern Airlines",
+    "planeModel": "Boeing 737 Jet",
+    "totalSeats": 150,
+    "availableSeats": 130,
+    "departureTime": "2026-07-05T15:55:00.000Z",
+    "arrivalTime": "2026-07-05T19:05:00.000Z",
+    "departureAirport": "Wuxi",
+    "departureCode": "WUX",
+    "departureCoordinates": {
+      "lat": 40,
+      "lon": 50
+    },
+    "arrivalAirport": "Kunming",
+    "arrivalCode": "KMG",
+    "arrivalCoordinates": {
+      "lat": 13,
+      "lon": -89
+    },
+    "price": 524
+  },
+  {
+    "flightNumber": "SC9430",
+    "airlineCompany": "Shandong Airlines",
+    "planeModel": "Boeing 737 Jet",
+    "totalSeats": 150,
+    "availableSeats": 116,
+    "departureTime": "2026-07-05T15:50:00.000Z",
+    "arrivalTime": "2026-07-05T18:15:00.000Z",
+    "departureAirport": "Wuxi",
+    "departureCode": "WUX",
+    "departureCoordinates": {
+      "lat": 40,
+      "lon": 50
+    },
+    "arrivalAirport": "Guangzhou Baiyun International",
+    "arrivalCode": "CAN",
+    "arrivalCoordinates": {
+      "lat": -10,
+      "lon": 60
+    },
+    "price": 289
+  },
+  {
+    "flightNumber": "HO5241",
+    "airlineCompany": "Juneyao Air",
+    "planeModel": "Boeing 737 Jet",
+    "totalSeats": 150,
+    "availableSeats": 112,
+    "departureTime": "2026-07-05T15:50:00.000Z",
+    "arrivalTime": "2026-07-05T18:15:00.000Z",
+    "departureAirport": "Wuxi",
+    "departureCode": "WUX",
+    "departureCoordinates": {
+      "lat": 40,
+      "lon": 50
+    },
+    "arrivalAirport": "Guangzhou Baiyun International",
+    "arrivalCode": "CAN",
+    "arrivalCoordinates": {
+      "lat": -10,
+      "lon": 60
+    },
+    "price": 219
+  },
+  {
+    "flightNumber": "CA3694",
+    "airlineCompany": "Air China",
+    "planeModel": "Boeing 737 Jet",
+    "totalSeats": 150,
+    "availableSeats": 133,
+    "departureTime": "2026-07-05T15:50:00.000Z",
+    "arrivalTime": "2026-07-05T18:15:00.000Z",
+    "departureAirport": "Wuxi",
+    "departureCode": "WUX",
+    "departureCoordinates": {
+      "lat": 40,
+      "lon": 50
+    },
+    "arrivalAirport": "Guangzhou Baiyun International",
+    "arrivalCode": "CAN",
+    "arrivalCoordinates": {
+      "lat": -10,
+      "lon": 60
+    },
+    "price": 352
+  },
+  {
+    "flightNumber": "SC9353",
+    "airlineCompany": "Shandong Airlines",
+    "planeModel": "Boeing 737 Jet",
+    "totalSeats": 150,
+    "availableSeats": 144,
+    "departureTime": "2026-07-05T15:50:00.000Z",
+    "arrivalTime": "2026-07-05T18:35:00.000Z",
+    "departureAirport": "Wuxi",
+    "departureCode": "WUX",
+    "departureCoordinates": {
+      "lat": 40,
+      "lon": 50
+    },
+    "arrivalAirport": "Lanzhou Zhongchuan Airport",
+    "arrivalCode": "LHW",
+    "arrivalCoordinates": {
+      "lat": -45,
+      "lon": -95
+    },
+    "price": 487
+  },
+  {
+    "flightNumber": "MF3527",
+    "airlineCompany": "Xiamen Air",
+    "planeModel": "Boeing 737 Jet",
+    "totalSeats": 150,
+    "availableSeats": 137,
+    "departureTime": "2026-07-05T15:50:00.000Z",
+    "arrivalTime": "2026-07-05T18:20:00.000Z",
+    "departureAirport": "Wuxi",
+    "departureCode": "WUX",
+    "departureCoordinates": {
+      "lat": 40,
+      "lon": 50
+    },
+    "arrivalAirport": "Shenzhen",
+    "arrivalCode": "SZX",
+    "arrivalCoordinates": {
+      "lat": -19,
+      "lon": 147
+    },
+    "price": 803
+  },
+  {
+    "flightNumber": "CZ4164",
+    "airlineCompany": "China Southern Airlines",
+    "planeModel": "Boeing 737 Jet",
+    "totalSeats": 150,
+    "availableSeats": 120,
+    "departureTime": "2026-07-05T10:00:00.000Z",
+    "arrivalTime": "2026-07-05T12:25:00.000Z",
+    "departureAirport": "Xiamen",
+    "departureCode": "XMN",
+    "departureCoordinates": {
+      "lat": -27,
+      "lon": -69
+    },
+    "arrivalAirport": "Zhengzhou",
+    "arrivalCode": "CGO",
+    "arrivalCoordinates": {
+      "lat": -43,
+      "lon": -71
+    },
+    "price": 839
+  },
+  {
+    "flightNumber": "NS8233",
+    "airlineCompany": "Hebei Airlines",
+    "planeModel": "Boeing 737 Jet",
+    "totalSeats": 150,
+    "availableSeats": 131,
+    "departureTime": "2026-07-05T10:00:00.000Z",
+    "arrivalTime": "2026-07-05T12:25:00.000Z",
+    "departureAirport": "Xiamen",
+    "departureCode": "XMN",
+    "departureCoordinates": {
+      "lat": -27,
+      "lon": -69
+    },
+    "arrivalAirport": "Zhengzhou",
+    "arrivalCode": "CGO",
+    "arrivalCoordinates": {
+      "lat": -43,
+      "lon": -71
+    },
+    "price": 603
+  },
+  {
+    "flightNumber": "3U2377",
+    "airlineCompany": "Sichuan Airlines",
+    "planeModel": "Boeing 737 Jet",
+    "totalSeats": 150,
+    "availableSeats": 116,
+    "departureTime": "2026-07-05T10:00:00.000Z",
+    "arrivalTime": "2026-07-05T12:25:00.000Z",
+    "departureAirport": "Xiamen",
+    "departureCode": "XMN",
+    "departureCoordinates": {
+      "lat": -27,
+      "lon": -69
+    },
+    "arrivalAirport": "Zhengzhou",
+    "arrivalCode": "CGO",
+    "arrivalCoordinates": {
+      "lat": -43,
+      "lon": -71
+    },
+    "price": 407
+  },
+  {
+    "flightNumber": "MU4738",
+    "airlineCompany": "China Eastern Airlines",
+    "planeModel": "Boeing 737 Jet",
+    "totalSeats": 150,
+    "availableSeats": 137,
+    "departureTime": "2026-07-05T10:00:00.000Z",
+    "arrivalTime": "2026-07-05T12:25:00.000Z",
+    "departureAirport": "Xiamen",
+    "departureCode": "XMN",
+    "departureCoordinates": {
+      "lat": -27,
+      "lon": -69
+    },
+    "arrivalAirport": "Zhengzhou",
+    "arrivalCode": "CGO",
+    "arrivalCoordinates": {
+      "lat": -43,
+      "lon": -71
+    },
+    "price": 626
+  },
+  {
+    "flightNumber": "HO7088",
+    "airlineCompany": "Juneyao Air",
+    "planeModel": "Boeing 737 Jet",
+    "totalSeats": 150,
+    "availableSeats": 131,
+    "departureTime": "2026-07-05T10:00:00.000Z",
+    "arrivalTime": "2026-07-05T12:25:00.000Z",
+    "departureAirport": "Xiamen",
+    "departureCode": "XMN",
+    "departureCoordinates": {
+      "lat": -27,
+      "lon": -69
+    },
+    "arrivalAirport": "Zhengzhou",
+    "arrivalCode": "CGO",
+    "arrivalCoordinates": {
+      "lat": -43,
+      "lon": -71
+    },
+    "price": 342
+  },
+  {
+    "flightNumber": "G59183",
+    "airlineCompany": "China Express Airlines",
+    "planeModel": "Boeing 737 Jet",
+    "totalSeats": 150,
+    "availableSeats": 150,
+    "departureTime": "2026-07-05T10:00:00.000Z",
+    "arrivalTime": "2026-07-05T12:25:00.000Z",
+    "departureAirport": "Xiamen",
+    "departureCode": "XMN",
+    "departureCoordinates": {
+      "lat": -27,
+      "lon": -69
+    },
+    "arrivalAirport": "Zhengzhou",
+    "arrivalCode": "CGO",
+    "arrivalCoordinates": {
+      "lat": -43,
+      "lon": -71
+    },
+    "price": 247
+  },
+  {
+    "flightNumber": "MU8394",
+    "airlineCompany": "China Eastern Airlines",
+    "planeModel": "Boeing 737 Jet",
+    "totalSeats": 150,
+    "availableSeats": 145,
+    "departureTime": "2026-07-05T09:40:00.000Z",
+    "arrivalTime": "2026-07-05T11:40:00.000Z",
+    "departureAirport": "Xiamen",
+    "departureCode": "XMN",
+    "departureCoordinates": {
+      "lat": -27,
+      "lon": -69
+    },
+    "arrivalAirport": "Shanghai Hongqiao International",
+    "arrivalCode": "SHA",
+    "arrivalCoordinates": {
+      "lat": -50,
+      "lon": 40
+    },
+    "price": 280
+  },
+  {
+    "flightNumber": "MF3659",
+    "airlineCompany": "Xiamen Air",
+    "planeModel": "Boeing 737 Jet",
+    "totalSeats": 150,
+    "availableSeats": 126,
+    "departureTime": "2026-07-05T09:35:00.000Z",
+    "arrivalTime": "2026-07-05T12:30:00.000Z",
+    "departureAirport": "Xiamen",
+    "departureCode": "XMN",
+    "departureCoordinates": {
+      "lat": -27,
+      "lon": -69
+    },
+    "arrivalAirport": "Kunming",
+    "arrivalCode": "KMG",
+    "arrivalCoordinates": {
+      "lat": 13,
+      "lon": -89
+    },
+    "price": 734
+  },
+  {
+    "flightNumber": "3U5177",
+    "airlineCompany": "Sichuan Airlines",
+    "planeModel": "Boeing 737 Jet",
+    "totalSeats": 150,
+    "availableSeats": 148,
+    "departureTime": "2026-07-05T09:35:00.000Z",
+    "arrivalTime": "2026-07-05T12:30:00.000Z",
+    "departureAirport": "Xiamen",
+    "departureCode": "XMN",
+    "departureCoordinates": {
+      "lat": -27,
+      "lon": -69
+    },
+    "arrivalAirport": "Kunming",
+    "arrivalCode": "KMG",
+    "arrivalCoordinates": {
+      "lat": 13,
+      "lon": -89
+    },
+    "price": 851
+  },
+  {
+    "flightNumber": "TV3049",
+    "airlineCompany": "Tibet Airlines",
+    "planeModel": "Boeing 737 Jet",
+    "totalSeats": 150,
+    "availableSeats": 129,
+    "departureTime": "2026-07-05T09:30:00.000Z",
+    "arrivalTime": "2026-07-05T12:25:00.000Z",
+    "departureAirport": "Xiamen",
+    "departureCode": "XMN",
+    "departureCoordinates": {
+      "lat": -27,
+      "lon": -69
+    },
+    "arrivalAirport": "Beijing Capital International",
+    "arrivalCode": "PEK",
+    "arrivalCoordinates": {
+      "lat": 40.08,
+      "lon": 116.584
+    },
+    "price": 599
+  },
+  {
+    "flightNumber": "G58385",
+    "airlineCompany": "China Express Airlines",
+    "planeModel": "Boeing 737 Jet",
+    "totalSeats": 150,
+    "availableSeats": 150,
+    "departureTime": "2026-07-05T09:30:00.000Z",
+    "arrivalTime": "2026-07-05T12:25:00.000Z",
+    "departureAirport": "Xiamen",
+    "departureCode": "XMN",
+    "departureCoordinates": {
+      "lat": -27,
+      "lon": -69
+    },
+    "arrivalAirport": "Beijing Capital International",
+    "arrivalCode": "PEK",
+    "arrivalCoordinates": {
+      "lat": 40.08,
+      "lon": 116.584
+    },
+    "price": 757
+  },
+  {
+    "flightNumber": "CA4639",
+    "airlineCompany": "Air China",
+    "planeModel": "Boeing 737 Jet",
+    "totalSeats": 150,
+    "availableSeats": 115,
+    "departureTime": "2026-07-05T09:30:00.000Z",
+    "arrivalTime": "2026-07-05T12:25:00.000Z",
+    "departureAirport": "Xiamen",
+    "departureCode": "XMN",
+    "departureCoordinates": {
+      "lat": -27,
+      "lon": -69
+    },
+    "arrivalAirport": "Beijing Capital International",
+    "arrivalCode": "PEK",
+    "arrivalCoordinates": {
+      "lat": 40.08,
+      "lon": 116.584
+    },
+    "price": 354
+  },
+  {
+    "flightNumber": "ZH2549",
+    "airlineCompany": "Shenzhen Airlines",
+    "planeModel": "Boeing 737 Jet",
+    "totalSeats": 150,
+    "availableSeats": 149,
+    "departureTime": "2026-07-05T09:30:00.000Z",
+    "arrivalTime": "2026-07-05T12:25:00.000Z",
+    "departureAirport": "Xiamen",
+    "departureCode": "XMN",
+    "departureCoordinates": {
+      "lat": -27,
+      "lon": -69
+    },
+    "arrivalAirport": "Beijing Capital International",
+    "arrivalCode": "PEK",
+    "arrivalCoordinates": {
+      "lat": 40.08,
+      "lon": 116.584
+    },
+    "price": 479
+  },
+  {
+    "flightNumber": "GA9734",
+    "airlineCompany": "Garuda Indonesia",
+    "planeModel": "Boeing 737 Jet",
+    "totalSeats": 150,
+    "availableSeats": 124,
+    "departureTime": "2026-07-05T09:30:00.000Z",
+    "arrivalTime": "2026-07-05T13:50:00.000Z",
+    "departureAirport": "Xiamen",
+    "departureCode": "XMN",
+    "departureCoordinates": {
+      "lat": -27,
+      "lon": -69
+    },
+    "arrivalAirport": "Singapore Changi",
+    "arrivalCode": "SIN",
+    "arrivalCoordinates": {
+      "lat": 1.364,
+      "lon": 103.991
+    },
+    "price": 859
+  },
+  {
+    "flightNumber": "MU4899",
+    "airlineCompany": "China Eastern Airlines",
+    "planeModel": "Boeing 737 Jet",
+    "totalSeats": 150,
+    "availableSeats": 138,
+    "departureTime": "2026-07-05T09:30:00.000Z",
+    "arrivalTime": "2026-07-05T13:50:00.000Z",
+    "departureAirport": "Xiamen",
+    "departureCode": "XMN",
+    "departureCoordinates": {
+      "lat": -27,
+      "lon": -69
+    },
+    "arrivalAirport": "Singapore Changi",
+    "arrivalCode": "SIN",
+    "arrivalCoordinates": {
+      "lat": 1.364,
+      "lon": 103.991
+    },
+    "price": 752
+  },
+  {
+    "flightNumber": "CZ4154",
+    "airlineCompany": "China Southern Airlines",
+    "planeModel": "Boeing 737 Jet",
+    "totalSeats": 150,
+    "availableSeats": 114,
+    "departureTime": "2026-07-05T09:25:00.000Z",
+    "arrivalTime": "2026-07-05T12:35:00.000Z",
+    "departureAirport": "Xiamen",
+    "departureCode": "XMN",
+    "departureCoordinates": {
+      "lat": -27,
+      "lon": -69
+    },
+    "arrivalAirport": "Xianyang",
+    "arrivalCode": "XIY",
+    "arrivalCoordinates": {
+      "lat": -30,
+      "lon": -140
+    },
+    "price": 930
+  },
+  {
+    "flightNumber": "NS8217",
+    "airlineCompany": "Hebei Airlines",
+    "planeModel": "Boeing 737 Jet",
+    "totalSeats": 150,
+    "availableSeats": 142,
+    "departureTime": "2026-07-05T09:25:00.000Z",
+    "arrivalTime": "2026-07-05T12:35:00.000Z",
+    "departureAirport": "Xiamen",
+    "departureCode": "XMN",
+    "departureCoordinates": {
+      "lat": -27,
+      "lon": -69
+    },
+    "arrivalAirport": "Xianyang",
+    "arrivalCode": "XIY",
+    "arrivalCoordinates": {
+      "lat": -30,
+      "lon": -140
+    },
+    "price": 752
+  },
+  {
+    "flightNumber": "3U2363",
+    "airlineCompany": "Sichuan Airlines",
+    "planeModel": "Boeing 737 Jet",
+    "totalSeats": 150,
+    "availableSeats": 112,
+    "departureTime": "2026-07-05T09:25:00.000Z",
+    "arrivalTime": "2026-07-05T12:35:00.000Z",
+    "departureAirport": "Xiamen",
+    "departureCode": "XMN",
+    "departureCoordinates": {
+      "lat": -27,
+      "lon": -69
+    },
+    "arrivalAirport": "Xianyang",
+    "arrivalCode": "XIY",
+    "arrivalCoordinates": {
+      "lat": -30,
+      "lon": -140
+    },
+    "price": 382
+  },
+  {
+    "flightNumber": "MU4706",
+    "airlineCompany": "China Eastern Airlines",
+    "planeModel": "Boeing 737 Jet",
+    "totalSeats": 150,
+    "availableSeats": 137,
+    "departureTime": "2026-07-05T09:25:00.000Z",
+    "arrivalTime": "2026-07-05T12:35:00.000Z",
+    "departureAirport": "Xiamen",
+    "departureCode": "XMN",
+    "departureCoordinates": {
+      "lat": -27,
+      "lon": -69
+    },
+    "arrivalAirport": "Xianyang",
+    "arrivalCode": "XIY",
+    "arrivalCoordinates": {
+      "lat": -30,
+      "lon": -140
+    },
+    "price": 250
+  },
+  {
+    "flightNumber": "HO7080",
+    "airlineCompany": "Juneyao Air",
+    "planeModel": "Boeing 737 Jet",
+    "totalSeats": 150,
+    "availableSeats": 112,
+    "departureTime": "2026-07-05T09:25:00.000Z",
+    "arrivalTime": "2026-07-05T12:35:00.000Z",
+    "departureAirport": "Xiamen",
+    "departureCode": "XMN",
+    "departureCoordinates": {
+      "lat": -27,
+      "lon": -69
+    },
+    "arrivalAirport": "Xianyang",
+    "arrivalCode": "XIY",
+    "arrivalCoordinates": {
+      "lat": -30,
+      "lon": -140
+    },
+    "price": 892
+  },
+  {
+    "flightNumber": "G59275",
+    "airlineCompany": "China Express Airlines",
+    "planeModel": "Boeing 737 Jet",
+    "totalSeats": 150,
+    "availableSeats": 134,
+    "departureTime": "2026-07-05T09:25:00.000Z",
+    "arrivalTime": "2026-07-05T12:35:00.000Z",
+    "departureAirport": "Xiamen",
+    "departureCode": "XMN",
+    "departureCoordinates": {
+      "lat": -27,
+      "lon": -69
+    },
+    "arrivalAirport": "Xianyang",
+    "arrivalCode": "XIY",
+    "arrivalCoordinates": {
+      "lat": -30,
+      "lon": -140
+    },
+    "price": 211
+  },
+  {
+    "flightNumber": "VN3551",
+    "airlineCompany": "Vietnam Airlines",
+    "planeModel": "Boeing 737 Jet",
+    "totalSeats": 150,
+    "availableSeats": 133,
+    "departureTime": "2026-07-05T09:20:00.000Z",
+    "arrivalTime": "2026-07-05T11:25:00.000Z",
+    "departureAirport": "Xiamen",
+    "departureCode": "XMN",
+    "departureCoordinates": {
+      "lat": -27,
+      "lon": -69
+    },
+    "arrivalAirport": "Tan Son Nhat International",
+    "arrivalCode": "SGN",
+    "arrivalCoordinates": {
+      "lat": 42,
+      "lon": -86
+    },
+    "price": 205
+  },
+  {
+    "flightNumber": "CZ1823",
+    "airlineCompany": "China Southern Airlines",
+    "planeModel": "Boeing 737 Jet",
+    "totalSeats": 150,
+    "availableSeats": 120,
+    "departureTime": "2026-07-05T09:20:00.000Z",
+    "arrivalTime": "2026-07-05T11:25:00.000Z",
+    "departureAirport": "Xiamen",
+    "departureCode": "XMN",
+    "departureCoordinates": {
+      "lat": -27,
+      "lon": -69
+    },
+    "arrivalAirport": "Tan Son Nhat International",
+    "arrivalCode": "SGN",
+    "arrivalCoordinates": {
+      "lat": 42,
+      "lon": -86
+    },
+    "price": 466
+  },
+  {
+    "flightNumber": "CZ1805",
+    "airlineCompany": "China Southern Airlines",
+    "planeModel": "Boeing 737 Jet",
+    "totalSeats": 150,
+    "availableSeats": 139,
+    "departureTime": "2026-07-05T09:15:00.000Z",
+    "arrivalTime": "2026-07-05T11:20:00.000Z",
+    "departureAirport": "Xiamen",
+    "departureCode": "XMN",
+    "departureCoordinates": {
+      "lat": -27,
+      "lon": -69
+    },
+    "arrivalAirport": "Techo International Airport",
+    "arrivalCode": "KTI",
+    "arrivalCoordinates": {
+      "lat": 12,
+      "lon": 4
+    },
+    "price": 241
+  },
+  {
+    "flightNumber": "NS8591",
+    "airlineCompany": "Hebei Airlines",
+    "planeModel": "Boeing 737 Jet",
+    "totalSeats": 150,
+    "availableSeats": 115,
+    "departureTime": "2026-07-05T09:15:00.000Z",
+    "arrivalTime": "2026-07-05T10:55:00.000Z",
+    "departureAirport": "Xiamen",
+    "departureCode": "XMN",
+    "departureCoordinates": {
+      "lat": -27,
+      "lon": -69
+    },
+    "arrivalAirport": "Hangzhou",
+    "arrivalCode": "HGH",
+    "arrivalCoordinates": {
+      "lat": 25,
+      "lon": 35
+    },
+    "price": 774
+  },
+  {
+    "flightNumber": "MU4710",
+    "airlineCompany": "China Eastern Airlines",
+    "planeModel": "Boeing 737 Jet",
+    "totalSeats": 150,
+    "availableSeats": 115,
+    "departureTime": "2026-07-05T09:15:00.000Z",
+    "arrivalTime": "2026-07-05T10:55:00.000Z",
+    "departureAirport": "Xiamen",
+    "departureCode": "XMN",
+    "departureCoordinates": {
+      "lat": -27,
+      "lon": -69
+    },
+    "arrivalAirport": "Hangzhou",
+    "arrivalCode": "HGH",
+    "arrivalCoordinates": {
+      "lat": 25,
+      "lon": 35
+    },
+    "price": 623
+  },
+  {
+    "flightNumber": "HO7304",
+    "airlineCompany": "Juneyao Air",
+    "planeModel": "Boeing 737 Jet",
+    "totalSeats": 150,
+    "availableSeats": 111,
+    "departureTime": "2026-07-05T09:15:00.000Z",
+    "arrivalTime": "2026-07-05T10:55:00.000Z",
+    "departureAirport": "Xiamen",
+    "departureCode": "XMN",
+    "departureCoordinates": {
+      "lat": -27,
+      "lon": -69
+    },
+    "arrivalAirport": "Hangzhou",
+    "arrivalCode": "HGH",
+    "arrivalCoordinates": {
+      "lat": 25,
+      "lon": 35
+    },
+    "price": 365
+  },
+  {
+    "flightNumber": "GJ3823",
+    "airlineCompany": "Loong Air",
+    "planeModel": "Boeing 737 Jet",
+    "totalSeats": 150,
+    "availableSeats": 130,
+    "departureTime": "2026-07-05T09:15:00.000Z",
+    "arrivalTime": "2026-07-05T10:55:00.000Z",
+    "departureAirport": "Xiamen",
+    "departureCode": "XMN",
+    "departureCoordinates": {
+      "lat": -27,
+      "lon": -69
+    },
+    "arrivalAirport": "Hangzhou",
+    "arrivalCode": "HGH",
+    "arrivalCoordinates": {
+      "lat": 25,
+      "lon": 35
+    },
+    "price": 451
+  },
+  {
+    "flightNumber": "G59373",
+    "airlineCompany": "China Express Airlines",
+    "planeModel": "Boeing 737 Jet",
+    "totalSeats": 150,
+    "availableSeats": 124,
+    "departureTime": "2026-07-05T09:15:00.000Z",
+    "arrivalTime": "2026-07-05T10:55:00.000Z",
+    "departureAirport": "Xiamen",
+    "departureCode": "XMN",
+    "departureCoordinates": {
+      "lat": -27,
+      "lon": -69
+    },
+    "arrivalAirport": "Hangzhou",
+    "arrivalCode": "HGH",
+    "arrivalCoordinates": {
+      "lat": 25,
+      "lon": 35
+    },
+    "price": 789
+  },
+  {
+    "flightNumber": "CZ4450",
+    "airlineCompany": "China Southern Airlines",
+    "planeModel": "Boeing 737 Jet",
+    "totalSeats": 150,
+    "availableSeats": 114,
+    "departureTime": "2026-07-05T09:15:00.000Z",
+    "arrivalTime": "2026-07-05T10:55:00.000Z",
+    "departureAirport": "Xiamen",
+    "departureCode": "XMN",
+    "departureCoordinates": {
+      "lat": -27,
+      "lon": -69
+    },
+    "arrivalAirport": "Hangzhou",
+    "arrivalCode": "HGH",
+    "arrivalCoordinates": {
+      "lat": 25,
+      "lon": 35
+    },
+    "price": 575
+  },
+  {
+    "flightNumber": "3U2687",
+    "airlineCompany": "Sichuan Airlines",
+    "planeModel": "Boeing 737 Jet",
+    "totalSeats": 150,
+    "availableSeats": 146,
+    "departureTime": "2026-07-05T09:15:00.000Z",
+    "arrivalTime": "2026-07-05T10:55:00.000Z",
+    "departureAirport": "Xiamen",
+    "departureCode": "XMN",
+    "departureCoordinates": {
+      "lat": -27,
+      "lon": -69
+    },
+    "arrivalAirport": "Hangzhou",
+    "arrivalCode": "HGH",
+    "arrivalCoordinates": {
+      "lat": 25,
+      "lon": 35
+    },
+    "price": 351
+  },
+  {
+    "flightNumber": "TV3111",
+    "airlineCompany": "Tibet Airlines",
+    "planeModel": "Boeing 737 Jet",
+    "totalSeats": 150,
+    "availableSeats": 118,
+    "departureTime": "2026-07-05T08:55:00.000Z",
+    "arrivalTime": "2026-07-05T11:10:00.000Z",
+    "departureAirport": "Xiamen",
+    "departureCode": "XMN",
+    "departureCoordinates": {
+      "lat": -27,
+      "lon": -69
+    },
+    "arrivalAirport": "Zhengzhou",
+    "arrivalCode": "CGO",
+    "arrivalCoordinates": {
+      "lat": -43,
+      "lon": -71
+    },
+    "price": 561
+  },
+  {
+    "flightNumber": "G56513",
+    "airlineCompany": "China Express Airlines",
+    "planeModel": "Boeing 737 Jet",
+    "totalSeats": 150,
+    "availableSeats": 145,
+    "departureTime": "2026-07-05T08:55:00.000Z",
+    "arrivalTime": "2026-07-05T11:10:00.000Z",
+    "departureAirport": "Xiamen",
+    "departureCode": "XMN",
+    "departureCoordinates": {
+      "lat": -27,
+      "lon": -69
+    },
+    "arrivalAirport": "Zhengzhou",
+    "arrivalCode": "CGO",
+    "arrivalCoordinates": {
+      "lat": -43,
+      "lon": -71
+    },
+    "price": 557
+  },
+  {
+    "flightNumber": "CA4677",
+    "airlineCompany": "Air China",
+    "planeModel": "Boeing 737 Jet",
+    "totalSeats": 150,
+    "availableSeats": 132,
+    "departureTime": "2026-07-05T08:55:00.000Z",
+    "arrivalTime": "2026-07-05T11:10:00.000Z",
+    "departureAirport": "Xiamen",
+    "departureCode": "XMN",
+    "departureCoordinates": {
+      "lat": -27,
+      "lon": -69
+    },
+    "arrivalAirport": "Zhengzhou",
+    "arrivalCode": "CGO",
+    "arrivalCoordinates": {
+      "lat": -43,
+      "lon": -71
+    },
+    "price": 233
+  },
+  {
+    "flightNumber": "ZH2609",
+    "airlineCompany": "Shenzhen Airlines",
+    "planeModel": "Boeing 737 Jet",
+    "totalSeats": 150,
+    "availableSeats": 142,
+    "departureTime": "2026-07-05T08:55:00.000Z",
+    "arrivalTime": "2026-07-05T11:10:00.000Z",
+    "departureAirport": "Xiamen",
+    "departureCode": "XMN",
+    "departureCoordinates": {
+      "lat": -27,
+      "lon": -69
+    },
+    "arrivalAirport": "Zhengzhou",
+    "arrivalCode": "CGO",
+    "arrivalCoordinates": {
+      "lat": -43,
+      "lon": -71
+    },
+    "price": 843
+  },
+  {
+    "flightNumber": "G58332",
+    "airlineCompany": "China Express Airlines",
+    "planeModel": "Boeing 737 Jet",
+    "totalSeats": 150,
+    "availableSeats": 123,
+    "departureTime": "2026-07-05T16:00:00.000Z",
+    "arrivalTime": "2026-07-05T18:15:00.000Z",
+    "departureAirport": "Wenzhou",
+    "departureCode": "WNZ",
+    "departureCoordinates": {
+      "lat": 45,
+      "lon": -15
+    },
+    "arrivalAirport": "Jinan",
+    "arrivalCode": "TNA",
+    "arrivalCoordinates": {
+      "lat": -3,
+      "lon": 149
+    },
+    "price": 790
+  },
+  {
+    "flightNumber": "CA4626",
+    "airlineCompany": "Air China",
+    "planeModel": "Boeing 737 Jet",
+    "totalSeats": 150,
+    "availableSeats": 122,
+    "departureTime": "2026-07-05T16:00:00.000Z",
+    "arrivalTime": "2026-07-05T18:15:00.000Z",
+    "departureAirport": "Wenzhou",
+    "departureCode": "WNZ",
+    "departureCoordinates": {
+      "lat": 45,
+      "lon": -15
+    },
+    "arrivalAirport": "Jinan",
+    "arrivalCode": "TNA",
+    "arrivalCoordinates": {
+      "lat": -3,
+      "lon": 149
+    },
+    "price": 703
+  },
+  {
+    "flightNumber": "MU8073",
+    "airlineCompany": "China Eastern Airlines",
+    "planeModel": "Boeing 737 Jet",
+    "totalSeats": 150,
+    "availableSeats": 138,
+    "departureTime": "2026-07-05T16:00:00.000Z",
+    "arrivalTime": "2026-07-05T18:35:00.000Z",
+    "departureAirport": "Wenzhou",
+    "departureCode": "WNZ",
+    "departureCoordinates": {
+      "lat": 45,
+      "lon": -15
+    },
+    "arrivalAirport": "Zunyi",
+    "arrivalCode": "ZYI",
+    "arrivalCoordinates": {
+      "lat": -48,
+      "lon": 114
+    },
+    "price": 845
+  },
+  {
+    "flightNumber": "ZH4897",
+    "airlineCompany": "Shenzhen Airlines",
+    "planeModel": "Boeing 737 Jet",
+    "totalSeats": 150,
+    "availableSeats": 118,
+    "departureTime": "2026-07-05T15:50:00.000Z",
+    "arrivalTime": "2026-07-05T18:40:00.000Z",
+    "departureAirport": "Wenzhou",
+    "departureCode": "WNZ",
+    "departureCoordinates": {
+      "lat": 45,
+      "lon": -15
+    },
+    "arrivalAirport": "Taiyuan",
+    "arrivalCode": "TYN",
+    "arrivalCoordinates": {
+      "lat": 21,
+      "lon": 107
+    },
+    "price": 673
+  },
+  {
+    "flightNumber": "MU8180",
+    "airlineCompany": "China Eastern Airlines",
+    "planeModel": "Boeing 737 Jet",
+    "totalSeats": 150,
+    "availableSeats": 113,
+    "departureTime": "2026-07-05T15:40:00.000Z",
+    "arrivalTime": "2026-07-05T18:15:00.000Z",
+    "departureAirport": "Wenzhou",
+    "departureCode": "WNZ",
+    "departureCoordinates": {
+      "lat": 45,
+      "lon": -15
+    },
+    "arrivalAirport": "Beijing Daxing International Airport",
+    "arrivalCode": "PKX",
+    "arrivalCoordinates": {
+      "lat": 43,
+      "lon": 111
+    },
+    "price": 619
+  },
+  {
+    "flightNumber": "KN3021",
+    "airlineCompany": "China United Airlines",
+    "planeModel": "Boeing 737 Jet",
+    "totalSeats": 150,
+    "availableSeats": 117,
+    "departureTime": "2026-07-05T15:25:00.000Z",
+    "arrivalTime": "2026-07-05T17:35:00.000Z",
+    "departureAirport": "Wenzhou",
+    "departureCode": "WNZ",
+    "departureCoordinates": {
+      "lat": 45,
+      "lon": -15
+    },
+    "arrivalAirport": "Dalian",
+    "arrivalCode": "DLC",
+    "arrivalCoordinates": {
+      "lat": -39,
+      "lon": 97
+    },
+    "price": 795
+  },
+  {
+    "flightNumber": "MU8599",
+    "airlineCompany": "China Eastern Airlines",
+    "planeModel": "Boeing 737 Jet",
+    "totalSeats": 150,
+    "availableSeats": 117,
+    "departureTime": "2026-07-05T15:25:00.000Z",
+    "arrivalTime": "2026-07-05T17:35:00.000Z",
+    "departureAirport": "Wenzhou",
+    "departureCode": "WNZ",
+    "departureCoordinates": {
+      "lat": 45,
+      "lon": -15
+    },
+    "arrivalAirport": "Dalian",
+    "arrivalCode": "DLC",
+    "arrivalCoordinates": {
+      "lat": -39,
+      "lon": 97
+    },
+    "price": 843
+  },
+  {
+    "flightNumber": "ZH1553",
+    "airlineCompany": "Shenzhen Airlines",
+    "planeModel": "Boeing 737 Jet",
+    "totalSeats": 150,
+    "availableSeats": 138,
+    "departureTime": "2026-07-05T15:15:00.000Z",
+    "arrivalTime": "2026-07-05T18:00:00.000Z",
+    "departureAirport": "Wenzhou",
+    "departureCode": "WNZ",
+    "departureCoordinates": {
+      "lat": 45,
+      "lon": -15
+    },
+    "arrivalAirport": "Beijing Capital International",
+    "arrivalCode": "PEK",
+    "arrivalCoordinates": {
+      "lat": 40.08,
+      "lon": 116.584
+    },
+    "price": 937
+  },
+  {
+    "flightNumber": "MU8347",
+    "airlineCompany": "China Eastern Airlines",
+    "planeModel": "Boeing 737 Jet",
+    "totalSeats": 150,
+    "availableSeats": 116,
+    "departureTime": "2026-07-05T15:00:00.000Z",
+    "arrivalTime": "2026-07-05T19:00:00.000Z",
+    "departureAirport": "Wenzhou",
+    "departureCode": "WNZ",
+    "departureCoordinates": {
+      "lat": 45,
+      "lon": -15
+    },
+    "arrivalAirport": "Xining",
+    "arrivalCode": "XNN",
+    "arrivalCoordinates": {
+      "lat": 4,
+      "lon": 148
+    },
+    "price": 894
+  },
+  {
+    "flightNumber": "KN3037",
+    "airlineCompany": "China United Airlines",
+    "planeModel": "Boeing 737 Jet",
+    "totalSeats": 150,
+    "availableSeats": 148,
+    "departureTime": "2026-07-05T15:00:00.000Z",
+    "arrivalTime": "2026-07-05T19:00:00.000Z",
+    "departureAirport": "Wenzhou",
+    "departureCode": "WNZ",
+    "departureCoordinates": {
+      "lat": 45,
+      "lon": -15
+    },
+    "arrivalAirport": "Xining",
+    "arrivalCode": "XNN",
+    "arrivalCoordinates": {
+      "lat": 4,
+      "lon": 148
+    },
+    "price": 597
+  },
+  {
+    "flightNumber": "S8124",
+    "airlineCompany": "Sounds Air",
+    "planeModel": "Boeing 737 Jet",
+    "totalSeats": 150,
+    "availableSeats": 131,
+    "departureTime": "2026-07-05T12:30:00.000Z",
+    "arrivalTime": "2026-07-05T13:00:00.000Z",
+    "departureAirport": "Koromiko",
+    "departureCode": "PCN",
+    "departureCoordinates": {
+      "lat": 5,
+      "lon": 105
+    },
+    "arrivalAirport": "Wellington International",
+    "arrivalCode": "WLG",
+    "arrivalCoordinates": {
+      "lat": -36,
+      "lon": 138
+    },
+    "price": 608
+  },
+  {
+    "flightNumber": "TM111",
+    "airlineCompany": "LAM",
+    "planeModel": "Boeing 737 Jet",
+    "totalSeats": 150,
+    "availableSeats": 145,
+    "departureTime": "2026-07-05T09:20:00.000Z",
+    "arrivalTime": "2026-07-05T11:00:00.000Z",
+    "departureAirport": "Chimoio",
+    "departureCode": "VPY",
+    "departureCoordinates": {
+      "lat": 25,
+      "lon": 165
+    },
+    "arrivalAirport": "Maputo International",
+    "arrivalCode": "MPM",
+    "arrivalCoordinates": {
+      "lat": 54,
+      "lon": 18
+    },
+    "price": 830
+  },
+  {
+    "flightNumber": "BR3941",
+    "airlineCompany": "EVA Air",
+    "planeModel": "Boeing 737 Jet",
+    "totalSeats": 150,
+    "availableSeats": 130,
+    "departureTime": "2026-07-05T11:00:00.000Z",
+    "arrivalTime": "2026-07-05T12:05:00.000Z",
+    "departureAirport": "Suvarnabhumi International",
+    "departureCode": "BKK",
+    "departureCoordinates": {
+      "lat": -4,
+      "lon": 162
+    },
+    "arrivalAirport": "Koh Samui",
+    "arrivalCode": "USM",
+    "arrivalCoordinates": {
+      "lat": 25,
+      "lon": 125
+    },
+    "price": 163
+  },
+  {
+    "flightNumber": "AY6899",
+    "airlineCompany": "Finnair",
+    "planeModel": "Boeing 737 Jet",
+    "totalSeats": 150,
+    "availableSeats": 147,
+    "departureTime": "2026-07-05T11:00:00.000Z",
+    "arrivalTime": "2026-07-05T12:05:00.000Z",
+    "departureAirport": "Suvarnabhumi International",
+    "departureCode": "BKK",
+    "departureCoordinates": {
+      "lat": -4,
+      "lon": 162
+    },
+    "arrivalAirport": "Koh Samui",
+    "arrivalCode": "USM",
+    "arrivalCoordinates": {
+      "lat": 25,
+      "lon": 125
+    },
+    "price": 588
+  },
+  {
+    "flightNumber": "WY5829",
+    "airlineCompany": "Oman Air",
+    "planeModel": "Boeing 737 Jet",
+    "totalSeats": 150,
+    "availableSeats": 149,
+    "departureTime": "2026-07-05T10:05:00.000Z",
+    "arrivalTime": "2026-07-05T11:15:00.000Z",
+    "departureAirport": "Suvarnabhumi International",
+    "departureCode": "BKK",
+    "departureCoordinates": {
+      "lat": -4,
+      "lon": 162
+    },
+    "arrivalAirport": "Koh Samui",
+    "arrivalCode": "USM",
+    "arrivalCoordinates": {
+      "lat": 25,
+      "lon": 125
+    },
+    "price": 869
+  },
+  {
+    "flightNumber": "TK7507",
+    "airlineCompany": "Turkish Airlines",
+    "planeModel": "Boeing 737 Jet",
+    "totalSeats": 150,
+    "availableSeats": 136,
+    "departureTime": "2026-07-05T10:05:00.000Z",
+    "arrivalTime": "2026-07-05T11:15:00.000Z",
+    "departureAirport": "Suvarnabhumi International",
+    "departureCode": "BKK",
+    "departureCoordinates": {
+      "lat": -4,
+      "lon": 162
+    },
+    "arrivalAirport": "Koh Samui",
+    "arrivalCode": "USM",
+    "arrivalCoordinates": {
+      "lat": 25,
+      "lon": 125
+    },
+    "price": 398
+  },
+  {
+    "flightNumber": "TG5910",
+    "airlineCompany": "Thai Airways",
+    "planeModel": "Boeing 737 Jet",
+    "totalSeats": 150,
+    "availableSeats": 117,
+    "departureTime": "2026-07-05T10:05:00.000Z",
+    "arrivalTime": "2026-07-05T11:15:00.000Z",
+    "departureAirport": "Suvarnabhumi International",
+    "departureCode": "BKK",
+    "departureCoordinates": {
+      "lat": -4,
+      "lon": 162
+    },
+    "arrivalAirport": "Koh Samui",
+    "arrivalCode": "USM",
+    "arrivalCoordinates": {
+      "lat": 25,
+      "lon": 125
+    },
+    "price": 363
+  },
+  {
+    "flightNumber": "SQ5407",
+    "airlineCompany": "Singapore Airlines",
+    "planeModel": "Boeing 737 Jet",
+    "totalSeats": 150,
+    "availableSeats": 123,
+    "departureTime": "2026-07-05T10:05:00.000Z",
+    "arrivalTime": "2026-07-05T11:15:00.000Z",
+    "departureAirport": "Suvarnabhumi International",
+    "departureCode": "BKK",
+    "departureCoordinates": {
+      "lat": -4,
+      "lon": 162
+    },
+    "arrivalAirport": "Koh Samui",
+    "arrivalCode": "USM",
+    "arrivalCoordinates": {
+      "lat": 25,
+      "lon": 125
+    },
+    "price": 930
+  },
+  {
+    "flightNumber": "QR4313",
+    "airlineCompany": "Qatar Airways",
+    "planeModel": "Boeing 737 Jet",
+    "totalSeats": 150,
+    "availableSeats": 145,
+    "departureTime": "2026-07-05T10:05:00.000Z",
+    "arrivalTime": "2026-07-05T11:15:00.000Z",
+    "departureAirport": "Suvarnabhumi International",
+    "departureCode": "BKK",
+    "departureCoordinates": {
+      "lat": -4,
+      "lon": 162
+    },
+    "arrivalAirport": "Koh Samui",
+    "arrivalCode": "USM",
+    "arrivalCoordinates": {
+      "lat": 25,
+      "lon": 125
+    },
+    "price": 516
+  },
+  {
+    "flightNumber": "MH4885",
+    "airlineCompany": "Malaysia Airlines",
+    "planeModel": "Boeing 737 Jet",
+    "totalSeats": 150,
+    "availableSeats": 141,
+    "departureTime": "2026-07-05T10:05:00.000Z",
+    "arrivalTime": "2026-07-05T11:15:00.000Z",
+    "departureAirport": "Suvarnabhumi International",
+    "departureCode": "BKK",
+    "departureCoordinates": {
+      "lat": -4,
+      "lon": 162
+    },
+    "arrivalAirport": "Koh Samui",
+    "arrivalCode": "USM",
+    "arrivalCoordinates": {
+      "lat": 25,
+      "lon": 125
+    },
+    "price": 850
+  },
+  {
+    "flightNumber": "JL5981",
+    "airlineCompany": "Japan Airlines",
+    "planeModel": "Boeing 737 Jet",
+    "totalSeats": 150,
+    "availableSeats": 144,
+    "departureTime": "2026-07-05T10:05:00.000Z",
+    "arrivalTime": "2026-07-05T11:15:00.000Z",
+    "departureAirport": "Suvarnabhumi International",
+    "departureCode": "BKK",
+    "departureCoordinates": {
+      "lat": -4,
+      "lon": 162
+    },
+    "arrivalAirport": "Koh Samui",
+    "arrivalCode": "USM",
+    "arrivalCoordinates": {
+      "lat": 25,
+      "lon": 125
+    },
+    "price": 576
+  },
+  {
+    "flightNumber": "G58677",
+    "airlineCompany": "China Express Airlines",
+    "planeModel": "Boeing 737 Jet",
+    "totalSeats": 150,
+    "availableSeats": 137,
+    "departureTime": "2026-07-05T14:45:00.000Z",
+    "arrivalTime": "2026-07-05T16:35:00.000Z",
+    "departureAirport": "Taiyuan",
+    "departureCode": "TYN",
+    "departureCoordinates": {
+      "lat": 21,
+      "lon": 107
+    },
+    "arrivalAirport": "Lanzhou Zhongchuan Airport",
+    "arrivalCode": "LHW",
+    "arrivalCoordinates": {
+      "lat": -45,
+      "lon": -95
+    },
+    "price": 873
+  },
+  {
+    "flightNumber": "EU7155",
+    "airlineCompany": "Chengdu Airlines",
+    "planeModel": "Boeing 737 Jet",
+    "totalSeats": 150,
+    "availableSeats": 143,
+    "departureTime": "2026-07-05T14:45:00.000Z",
+    "arrivalTime": "2026-07-05T16:35:00.000Z",
+    "departureAirport": "Taiyuan",
+    "departureCode": "TYN",
+    "departureCoordinates": {
+      "lat": 21,
+      "lon": 107
+    },
+    "arrivalAirport": "Lanzhou Zhongchuan Airport",
+    "arrivalCode": "LHW",
+    "arrivalCoordinates": {
+      "lat": -45,
+      "lon": -95
+    },
+    "price": 580
+  },
+  {
+    "flightNumber": "CZ4697",
+    "airlineCompany": "China Southern Airlines",
+    "planeModel": "Boeing 737 Jet",
+    "totalSeats": 150,
+    "availableSeats": 135,
+    "departureTime": "2026-07-05T14:45:00.000Z",
+    "arrivalTime": "2026-07-05T16:35:00.000Z",
+    "departureAirport": "Taiyuan",
+    "departureCode": "TYN",
+    "departureCoordinates": {
+      "lat": 21,
+      "lon": 107
+    },
+    "arrivalAirport": "Lanzhou Zhongchuan Airport",
+    "arrivalCode": "LHW",
+    "arrivalCoordinates": {
+      "lat": -45,
+      "lon": -95
+    },
+    "price": 173
+  },
+  {
+    "flightNumber": "UN133",
+    "airlineCompany": "Unicair",
+    "planeModel": "Boeing 737 Jet",
+    "totalSeats": 150,
+    "availableSeats": 121,
+    "departureTime": "2026-07-05T10:00:00.000Z",
+    "arrivalTime": "2026-07-05T13:58:00.000Z",
+    "departureAirport": "Franz Josef Strauss",
+    "departureCode": "MUC",
+    "departureCoordinates": {
+      "lat": 48.353,
+      "lon": 11.786
+    },
+    "arrivalAirport": "Antalya",
+    "arrivalCode": "AYT",
+    "arrivalCoordinates": {
+      "lat": 28,
+      "lon": 136
+    },
+    "price": 757
+  },
+  {
+    "flightNumber": "LH5720",
+    "airlineCompany": "Lufthansa",
+    "planeModel": "Boeing 737 Jet",
+    "totalSeats": 150,
+    "availableSeats": 127,
+    "departureTime": "2026-07-05T10:00:00.000Z",
+    "arrivalTime": "2026-07-05T11:35:00.000Z",
+    "departureAirport": "Franz Josef Strauss",
+    "departureCode": "MUC",
+    "departureCoordinates": {
+      "lat": 48.353,
+      "lon": 11.786
+    },
+    "arrivalAirport": "Frederic Chopin",
+    "arrivalCode": "WAW",
+    "arrivalCoordinates": {
+      "lat": -31,
+      "lon": 23
+    },
+    "price": 795
+  },
+  {
+    "flightNumber": "AI7918",
+    "airlineCompany": "Air India",
+    "planeModel": "Boeing 737 Jet",
+    "totalSeats": 150,
+    "availableSeats": 143,
+    "departureTime": "2026-07-05T10:00:00.000Z",
+    "arrivalTime": "2026-07-05T11:35:00.000Z",
+    "departureAirport": "Franz Josef Strauss",
+    "departureCode": "MUC",
+    "departureCoordinates": {
+      "lat": 48.353,
+      "lon": 11.786
+    },
+    "arrivalAirport": "Frederic Chopin",
+    "arrivalCode": "WAW",
+    "arrivalCoordinates": {
+      "lat": -31,
+      "lon": 23
+    },
+    "price": 647
+  },
+  {
+    "flightNumber": "AC9469",
+    "airlineCompany": "Air Canada",
+    "planeModel": "Boeing 737 Jet",
+    "totalSeats": 150,
+    "availableSeats": 140,
+    "departureTime": "2026-07-05T10:00:00.000Z",
+    "arrivalTime": "2026-07-05T12:35:00.000Z",
+    "departureAirport": "Franz Josef Strauss",
+    "departureCode": "MUC",
+    "departureCoordinates": {
+      "lat": 48.353,
+      "lon": 11.786
+    },
+    "arrivalAirport": "Chicago O'hare International",
+    "arrivalCode": "ORD",
+    "arrivalCoordinates": {
+      "lat": 41.974,
+      "lon": -87.907
+    },
+    "price": 927
+  },
+  {
+    "flightNumber": "UA8738",
+    "airlineCompany": "United Airlines",
+    "planeModel": "Boeing 737 Jet",
+    "totalSeats": 150,
+    "availableSeats": 138,
+    "departureTime": "2026-07-05T10:00:00.000Z",
+    "arrivalTime": "2026-07-05T12:35:00.000Z",
+    "departureAirport": "Franz Josef Strauss",
+    "departureCode": "MUC",
+    "departureCoordinates": {
+      "lat": 48.353,
+      "lon": 11.786
+    },
+    "arrivalAirport": "Chicago O'hare International",
+    "arrivalCode": "ORD",
+    "arrivalCoordinates": {
+      "lat": 41.974,
+      "lon": -87.907
+    },
+    "price": 806
+  },
+  {
+    "flightNumber": "UA9183",
+    "airlineCompany": "United Airlines",
+    "planeModel": "Boeing 737 Jet",
+    "totalSeats": 150,
+    "availableSeats": 148,
+    "departureTime": "2026-07-05T10:00:00.000Z",
+    "arrivalTime": "2026-07-05T11:00:00.000Z",
+    "departureAirport": "Franz Josef Strauss",
+    "departureCode": "MUC",
+    "departureCoordinates": {
+      "lat": 48.353,
+      "lon": 11.786
+    },
+    "arrivalAirport": "Frankfurt International Airport",
+    "arrivalCode": "FRA",
+    "arrivalCoordinates": {
+      "lat": 50.033,
+      "lon": 8.57
+    },
+    "price": 681
+  },
+  {
+    "flightNumber": "SQ2225",
+    "airlineCompany": "Singapore Airlines",
+    "planeModel": "Boeing 737 Jet",
+    "totalSeats": 150,
+    "availableSeats": 142,
+    "departureTime": "2026-07-05T10:00:00.000Z",
+    "arrivalTime": "2026-07-05T11:00:00.000Z",
+    "departureAirport": "Franz Josef Strauss",
+    "departureCode": "MUC",
+    "departureCoordinates": {
+      "lat": 48.353,
+      "lon": 11.786
+    },
+    "arrivalAirport": "Frankfurt International Airport",
+    "arrivalCode": "FRA",
+    "arrivalCoordinates": {
+      "lat": 50.033,
+      "lon": 8.57
+    },
+    "price": 308
+  },
+  {
+    "flightNumber": "NH6214",
+    "airlineCompany": "All Nippon Airways",
+    "planeModel": "Boeing 737 Jet",
+    "totalSeats": 150,
+    "availableSeats": 125,
+    "departureTime": "2026-07-05T10:00:00.000Z",
+    "arrivalTime": "2026-07-05T11:00:00.000Z",
+    "departureAirport": "Franz Josef Strauss",
+    "departureCode": "MUC",
+    "departureCoordinates": {
+      "lat": 48.353,
+      "lon": 11.786
+    },
+    "arrivalAirport": "Frankfurt International Airport",
+    "arrivalCode": "FRA",
+    "arrivalCoordinates": {
+      "lat": 50.033,
+      "lon": 8.57
+    },
+    "price": 260
+  },
+  {
+    "flightNumber": "AI8527",
+    "airlineCompany": "Air India",
+    "planeModel": "Boeing 737 Jet",
+    "totalSeats": 150,
+    "availableSeats": 125,
+    "departureTime": "2026-07-05T10:00:00.000Z",
+    "arrivalTime": "2026-07-05T11:00:00.000Z",
+    "departureAirport": "Franz Josef Strauss",
+    "departureCode": "MUC",
+    "departureCoordinates": {
+      "lat": 48.353,
+      "lon": 11.786
+    },
+    "arrivalAirport": "Frankfurt International Airport",
+    "arrivalCode": "FRA",
+    "arrivalCoordinates": {
+      "lat": 50.033,
+      "lon": 8.57
+    },
+    "price": 783
+  },
+  {
+    "flightNumber": "LH4456",
+    "airlineCompany": "Lufthansa",
+    "planeModel": "Boeing 737 Jet",
+    "totalSeats": 150,
+    "availableSeats": 112,
+    "departureTime": "2026-07-05T09:55:00.000Z",
+    "arrivalTime": "2026-07-05T13:15:00.000Z",
+    "departureAirport": "Franz Josef Strauss",
+    "departureCode": "MUC",
+    "departureCoordinates": {
+      "lat": 48.353,
+      "lon": 11.786
+    },
+    "arrivalAirport": "Ulemiste",
+    "arrivalCode": "TLL",
+    "arrivalCoordinates": {
+      "lat": 56,
+      "lon": 152
+    },
+    "price": 750
+  },
+  {
+    "flightNumber": "AC6468",
+    "airlineCompany": "Air Canada",
+    "planeModel": "Boeing 737 Jet",
+    "totalSeats": 150,
+    "availableSeats": 137,
+    "departureTime": "2026-07-05T09:55:00.000Z",
+    "arrivalTime": "2026-07-05T13:15:00.000Z",
+    "departureAirport": "Franz Josef Strauss",
+    "departureCode": "MUC",
+    "departureCoordinates": {
+      "lat": 48.353,
+      "lon": 11.786
+    },
+    "arrivalAirport": "Ulemiste",
+    "arrivalCode": "TLL",
+    "arrivalCoordinates": {
+      "lat": 56,
+      "lon": 152
+    },
+    "price": 455
+  },
+  {
+    "flightNumber": "LH7609",
+    "airlineCompany": "Lufthansa",
+    "planeModel": "Boeing 737 Jet",
+    "totalSeats": 150,
+    "availableSeats": 130,
+    "departureTime": "2026-07-05T09:50:00.000Z",
+    "arrivalTime": "2026-07-05T12:35:00.000Z",
+    "departureAirport": "Franz Josef Strauss",
+    "departureCode": "MUC",
+    "departureCoordinates": {
+      "lat": 48.353,
+      "lon": 11.786
+    },
+    "arrivalAirport": "Newark Liberty International",
+    "arrivalCode": "EWR",
+    "arrivalCoordinates": {
+      "lat": 40.689,
+      "lon": -74.174
+    },
+    "price": 560
+  },
+  {
+    "flightNumber": "AC3938",
+    "airlineCompany": "Air Canada",
+    "planeModel": "Boeing 737 Jet",
+    "totalSeats": 150,
+    "availableSeats": 117,
+    "departureTime": "2026-07-05T09:50:00.000Z",
+    "arrivalTime": "2026-07-05T12:35:00.000Z",
+    "departureAirport": "Franz Josef Strauss",
+    "departureCode": "MUC",
+    "departureCoordinates": {
+      "lat": 48.353,
+      "lon": 11.786
+    },
+    "arrivalAirport": "Newark Liberty International",
+    "arrivalCode": "EWR",
+    "arrivalCoordinates": {
+      "lat": 40.689,
+      "lon": -74.174
+    },
+    "price": 470
+  },
+  {
+    "flightNumber": "A31498",
+    "airlineCompany": "Aegean Airlines",
+    "planeModel": "Boeing 737 Jet",
+    "totalSeats": 150,
+    "availableSeats": 113,
+    "departureTime": "2026-07-05T09:50:00.000Z",
+    "arrivalTime": "2026-07-05T13:25:00.000Z",
+    "departureAirport": "Franz Josef Strauss",
+    "departureCode": "MUC",
+    "departureCoordinates": {
+      "lat": 48.353,
+      "lon": 11.786
+    },
+    "arrivalAirport": "Mikonos",
+    "arrivalCode": "JMK",
+    "arrivalCoordinates": {
+      "lat": 46,
+      "lon": 52
+    },
+    "price": 712
+  },
+  {
+    "flightNumber": "SQ2851",
+    "airlineCompany": "Singapore Airlines",
+    "planeModel": "Boeing 737 Jet",
+    "totalSeats": 150,
+    "availableSeats": 121,
+    "departureTime": "2026-07-05T09:50:00.000Z",
+    "arrivalTime": "2026-07-05T12:50:00.000Z",
+    "departureAirport": "Franz Josef Strauss",
+    "departureCode": "MUC",
+    "departureCoordinates": {
+      "lat": 48.353,
+      "lon": 11.786
+    },
+    "arrivalAirport": "Macedonia International",
+    "arrivalCode": "SKG",
+    "arrivalCoordinates": {
+      "lat": 49,
+      "lon": 13
+    },
+    "price": 656
+  },
+  {
+    "flightNumber": "LH5930",
+    "airlineCompany": "Lufthansa",
+    "planeModel": "Boeing 737 Jet",
+    "totalSeats": 150,
+    "availableSeats": 123,
+    "departureTime": "2026-07-05T09:50:00.000Z",
+    "arrivalTime": "2026-07-05T12:50:00.000Z",
+    "departureAirport": "Franz Josef Strauss",
+    "departureCode": "MUC",
+    "departureCoordinates": {
+      "lat": 48.353,
+      "lon": 11.786
+    },
+    "arrivalAirport": "Macedonia International",
+    "arrivalCode": "SKG",
+    "arrivalCoordinates": {
+      "lat": 49,
+      "lon": 13
+    },
+    "price": 399
+  },
+  {
+    "flightNumber": "AC5754",
+    "airlineCompany": "Air Canada",
+    "planeModel": "Boeing 737 Jet",
+    "totalSeats": 150,
+    "availableSeats": 128,
+    "departureTime": "2026-07-05T09:50:00.000Z",
+    "arrivalTime": "2026-07-05T12:50:00.000Z",
+    "departureAirport": "Franz Josef Strauss",
+    "departureCode": "MUC",
+    "departureCoordinates": {
+      "lat": 48.353,
+      "lon": 11.786
+    },
+    "arrivalAirport": "Macedonia International",
+    "arrivalCode": "SKG",
+    "arrivalCoordinates": {
+      "lat": 49,
+      "lon": 13
+    },
+    "price": 303
+  },
+  {
+    "flightNumber": "QA1263",
+    "airlineCompany": "QantasLink",
+    "planeModel": "Boeing 737 Jet",
+    "totalSeats": 150,
+    "availableSeats": 139,
+    "departureTime": "2026-07-05T12:20:00.000Z",
+    "arrivalTime": "2026-07-05T14:50:00.000Z",
+    "departureAirport": "Brisbane International",
+    "departureCode": "BNE",
+    "departureCoordinates": {
+      "lat": -27,
+      "lon": 51
+    },
+    "arrivalAirport": "Melbourne - Tullamarine Airport",
+    "arrivalCode": "MEL",
+    "arrivalCoordinates": {
+      "lat": 42,
+      "lon": 144
+    },
+    "price": 210
+  },
+  {
+    "flightNumber": "EM406",
+    "airlineCompany": "empty",
+    "planeModel": "Boeing 737 Jet",
+    "totalSeats": 150,
+    "availableSeats": 150,
+    "departureTime": "2026-07-05T11:30:00.000Z",
+    "arrivalTime": "2026-07-05T11:40:00.000Z",
+    "departureAirport": "Moorabbin",
+    "departureCode": "MBW",
+    "departureCoordinates": {
+      "lat": -40,
+      "lon": -70
+    },
+    "arrivalAirport": "Essendon",
+    "arrivalCode": "MEB",
+    "arrivalCoordinates": {
+      "lat": 32,
+      "lon": 74
+    },
+    "price": 747
+  },
+  {
+    "flightNumber": "QA1293",
+    "airlineCompany": "QantasLink",
+    "planeModel": "Boeing 737 Jet",
+    "totalSeats": 150,
+    "availableSeats": 137,
+    "departureTime": "2026-07-05T12:10:00.000Z",
+    "arrivalTime": "2026-07-05T13:30:00.000Z",
+    "departureAirport": "Melbourne - Tullamarine Airport",
+    "departureCode": "MEL",
+    "departureCoordinates": {
+      "lat": 42,
+      "lon": 144
+    },
+    "arrivalAirport": "Hobart",
+    "arrivalCode": "HBA",
+    "arrivalCoordinates": {
+      "lat": -27,
+      "lon": -19
+    },
+    "price": 838
+  },
+  {
+    "flightNumber": "AF9700",
+    "airlineCompany": "Air France",
+    "planeModel": "Boeing 737 Jet",
+    "totalSeats": 150,
+    "availableSeats": 139,
+    "departureTime": "2026-07-05T12:05:00.000Z",
+    "arrivalTime": "2026-07-05T18:15:00.000Z",
+    "departureAirport": "Melbourne - Tullamarine Airport",
+    "departureCode": "MEL",
+    "departureCoordinates": {
+      "lat": 42,
+      "lon": 144
+    },
+    "arrivalAirport": "Singapore Changi",
+    "arrivalCode": "SIN",
+    "arrivalCoordinates": {
+      "lat": 1.364,
+      "lon": 103.991
+    },
+    "price": 367
+  },
+  {
+    "flightNumber": "6E4603",
+    "airlineCompany": "IndiGo",
+    "planeModel": "Boeing 737 Jet",
+    "totalSeats": 150,
+    "availableSeats": 149,
+    "departureTime": "2026-07-05T12:05:00.000Z",
+    "arrivalTime": "2026-07-05T18:15:00.000Z",
+    "departureAirport": "Melbourne - Tullamarine Airport",
+    "departureCode": "MEL",
+    "departureCoordinates": {
+      "lat": 42,
+      "lon": 144
+    },
+    "arrivalAirport": "Singapore Changi",
+    "arrivalCode": "SIN",
+    "arrivalCoordinates": {
+      "lat": 1.364,
+      "lon": 103.991
+    },
+    "price": 746
+  },
+  {
+    "flightNumber": "UL3377",
+    "airlineCompany": "SriLankan Airlines",
+    "planeModel": "Boeing 737 Jet",
+    "totalSeats": 150,
+    "availableSeats": 126,
+    "departureTime": "2026-07-05T12:05:00.000Z",
+    "arrivalTime": "2026-07-05T18:15:00.000Z",
+    "departureAirport": "Melbourne - Tullamarine Airport",
+    "departureCode": "MEL",
+    "departureCoordinates": {
+      "lat": 42,
+      "lon": 144
+    },
+    "arrivalAirport": "Singapore Changi",
+    "arrivalCode": "SIN",
+    "arrivalCoordinates": {
+      "lat": 1.364,
+      "lon": 103.991
+    },
+    "price": 737
+  },
+  {
+    "flightNumber": "PG4540",
+    "airlineCompany": "Bangkok Airways",
+    "planeModel": "Boeing 737 Jet",
+    "totalSeats": 150,
+    "availableSeats": 129,
+    "departureTime": "2026-07-05T12:05:00.000Z",
+    "arrivalTime": "2026-07-05T18:15:00.000Z",
+    "departureAirport": "Melbourne - Tullamarine Airport",
+    "departureCode": "MEL",
+    "departureCoordinates": {
+      "lat": 42,
+      "lon": 144
+    },
+    "arrivalAirport": "Singapore Changi",
+    "arrivalCode": "SIN",
+    "arrivalCoordinates": {
+      "lat": 1.364,
+      "lon": 103.991
+    },
+    "price": 341
+  },
+  {
+    "flightNumber": "KL4895",
+    "airlineCompany": "KLM",
+    "planeModel": "Boeing 737 Jet",
+    "totalSeats": 150,
+    "availableSeats": 144,
+    "departureTime": "2026-07-05T12:05:00.000Z",
+    "arrivalTime": "2026-07-05T18:15:00.000Z",
+    "departureAirport": "Melbourne - Tullamarine Airport",
+    "departureCode": "MEL",
+    "departureCoordinates": {
+      "lat": 42,
+      "lon": 144
+    },
+    "arrivalAirport": "Singapore Changi",
+    "arrivalCode": "SIN",
+    "arrivalCoordinates": {
+      "lat": 1.364,
+      "lon": 103.991
+    },
+    "price": 551
+  },
+  {
+    "flightNumber": "JL7890",
+    "airlineCompany": "Japan Airlines",
+    "planeModel": "Boeing 737 Jet",
+    "totalSeats": 150,
+    "availableSeats": 137,
+    "departureTime": "2026-07-05T12:05:00.000Z",
+    "arrivalTime": "2026-07-05T18:15:00.000Z",
+    "departureAirport": "Melbourne - Tullamarine Airport",
+    "departureCode": "MEL",
+    "departureCoordinates": {
+      "lat": 42,
+      "lon": 144
+    },
+    "arrivalAirport": "Singapore Changi",
+    "arrivalCode": "SIN",
+    "arrivalCoordinates": {
+      "lat": 1.364,
+      "lon": 103.991
+    },
+    "price": 402
+  },
+  {
+    "flightNumber": "FJ5324",
+    "airlineCompany": "Fiji Airways",
+    "planeModel": "Boeing 737 Jet",
+    "totalSeats": 150,
+    "availableSeats": 139,
+    "departureTime": "2026-07-05T12:05:00.000Z",
+    "arrivalTime": "2026-07-05T18:15:00.000Z",
+    "departureAirport": "Melbourne - Tullamarine Airport",
+    "departureCode": "MEL",
+    "departureCoordinates": {
+      "lat": 42,
+      "lon": 144
+    },
+    "arrivalAirport": "Singapore Changi",
+    "arrivalCode": "SIN",
+    "arrivalCoordinates": {
+      "lat": 1.364,
+      "lon": 103.991
+    },
+    "price": 671
+  },
+  {
+    "flightNumber": "EK5035",
+    "airlineCompany": "Emirates",
+    "planeModel": "Boeing 737 Jet",
+    "totalSeats": 150,
+    "availableSeats": 134,
+    "departureTime": "2026-07-05T12:05:00.000Z",
+    "arrivalTime": "2026-07-05T18:15:00.000Z",
+    "departureAirport": "Melbourne - Tullamarine Airport",
+    "departureCode": "MEL",
+    "departureCoordinates": {
+      "lat": 42,
+      "lon": 144
+    },
+    "arrivalAirport": "Singapore Changi",
+    "arrivalCode": "SIN",
+    "arrivalCoordinates": {
+      "lat": 1.364,
+      "lon": 103.991
+    },
+    "price": 719
+  },
+  {
+    "flightNumber": "AY5014",
+    "airlineCompany": "Finnair",
+    "planeModel": "Boeing 737 Jet",
+    "totalSeats": 150,
+    "availableSeats": 129,
+    "departureTime": "2026-07-05T12:05:00.000Z",
+    "arrivalTime": "2026-07-05T18:15:00.000Z",
+    "departureAirport": "Melbourne - Tullamarine Airport",
+    "departureCode": "MEL",
+    "departureCoordinates": {
+      "lat": 42,
+      "lon": 144
+    },
+    "arrivalAirport": "Singapore Changi",
+    "arrivalCode": "SIN",
+    "arrivalCoordinates": {
+      "lat": 1.364,
+      "lon": 103.991
+    },
+    "price": 567
+  },
+  {
+    "flightNumber": "SQ6807",
+    "airlineCompany": "Singapore Airlines",
+    "planeModel": "Boeing 737 Jet",
+    "totalSeats": 150,
+    "availableSeats": 115,
+    "departureTime": "2026-07-05T12:00:00.000Z",
+    "arrivalTime": "2026-07-05T13:25:00.000Z",
+    "departureAirport": "Melbourne - Tullamarine Airport",
+    "departureCode": "MEL",
+    "departureCoordinates": {
+      "lat": 42,
+      "lon": 144
+    },
+    "arrivalAirport": "Sydney Kingsford Smith Airport",
+    "arrivalCode": "SYD",
+    "arrivalCoordinates": {
+      "lat": -33.946,
+      "lon": 151.177
+    },
+    "price": 738
+  },
+  {
+    "flightNumber": "QR6375",
+    "airlineCompany": "Qatar Airways",
+    "planeModel": "Boeing 737 Jet",
+    "totalSeats": 150,
+    "availableSeats": 122,
+    "departureTime": "2026-07-05T12:00:00.000Z",
+    "arrivalTime": "2026-07-05T13:25:00.000Z",
+    "departureAirport": "Melbourne - Tullamarine Airport",
+    "departureCode": "MEL",
+    "departureCoordinates": {
+      "lat": 42,
+      "lon": 144
+    },
+    "arrivalAirport": "Sydney Kingsford Smith Airport",
+    "arrivalCode": "SYD",
+    "arrivalCoordinates": {
+      "lat": -33.946,
+      "lon": 151.177
+    },
+    "price": 880
+  },
+  {
+    "flightNumber": "CZ1023",
+    "airlineCompany": "China Southern Airlines",
+    "planeModel": "Boeing 737 Jet",
+    "totalSeats": 150,
+    "availableSeats": 134,
+    "departureTime": "2026-07-05T12:00:00.000Z",
+    "arrivalTime": "2026-07-05T13:25:00.000Z",
+    "departureAirport": "Melbourne - Tullamarine Airport",
+    "departureCode": "MEL",
+    "departureCoordinates": {
+      "lat": 42,
+      "lon": 144
+    },
+    "arrivalAirport": "Sydney Kingsford Smith Airport",
+    "arrivalCode": "SYD",
+    "arrivalCoordinates": {
+      "lat": -33.946,
+      "lon": 151.177
+    },
+    "price": 412
+  },
+  {
+    "flightNumber": "AA7369",
+    "airlineCompany": "American Airlines",
+    "planeModel": "Boeing 737 Jet",
+    "totalSeats": 150,
+    "availableSeats": 148,
+    "departureTime": "2026-07-05T12:00:00.000Z",
+    "arrivalTime": "2026-07-05T13:25:00.000Z",
+    "departureAirport": "Melbourne - Tullamarine Airport",
+    "departureCode": "MEL",
+    "departureCoordinates": {
+      "lat": 42,
+      "lon": 144
+    },
+    "arrivalAirport": "Sydney Kingsford Smith Airport",
+    "arrivalCode": "SYD",
+    "arrivalCoordinates": {
+      "lat": -33.946,
+      "lon": 151.177
+    },
+    "price": 353
+  },
+  {
+    "flightNumber": "AS5066",
+    "airlineCompany": "AlphaSky",
+    "planeModel": "Boeing 737 Jet",
+    "totalSeats": 150,
+    "availableSeats": 128,
+    "departureTime": "2026-07-05T12:00:00.000Z",
+    "arrivalTime": "2026-07-05T13:25:00.000Z",
+    "departureAirport": "Melbourne - Tullamarine Airport",
+    "departureCode": "MEL",
+    "departureCoordinates": {
+      "lat": 42,
+      "lon": 144
+    },
+    "arrivalAirport": "Sydney Kingsford Smith Airport",
+    "arrivalCode": "SYD",
+    "arrivalCoordinates": {
+      "lat": -33.946,
+      "lon": 151.177
+    },
+    "price": 762
+  },
+  {
+    "flightNumber": "MU4125",
+    "airlineCompany": "China Eastern Airlines",
+    "planeModel": "Boeing 737 Jet",
+    "totalSeats": 150,
+    "availableSeats": 115,
+    "departureTime": "2026-07-05T12:00:00.000Z",
+    "arrivalTime": "2026-07-05T13:25:00.000Z",
+    "departureAirport": "Melbourne - Tullamarine Airport",
+    "departureCode": "MEL",
+    "departureCoordinates": {
+      "lat": 42,
+      "lon": 144
+    },
+    "arrivalAirport": "Sydney Kingsford Smith Airport",
+    "arrivalCode": "SYD",
+    "arrivalCoordinates": {
+      "lat": -33.946,
+      "lon": 151.177
+    },
+    "price": 867
+  },
+  {
+    "flightNumber": "NZ1807",
+    "airlineCompany": "Air New Zealand",
+    "planeModel": "Boeing 737 Jet",
+    "totalSeats": 150,
+    "availableSeats": 150,
+    "departureTime": "2026-07-05T12:00:00.000Z",
+    "arrivalTime": "2026-07-05T13:25:00.000Z",
+    "departureAirport": "Melbourne - Tullamarine Airport",
+    "departureCode": "MEL",
+    "departureCoordinates": {
+      "lat": 42,
+      "lon": 144
+    },
+    "arrivalAirport": "Sydney Kingsford Smith Airport",
+    "arrivalCode": "SYD",
+    "arrivalCoordinates": {
+      "lat": -33.946,
+      "lon": 151.177
+    },
+    "price": 620
+  },
+  {
+    "flightNumber": "6E4822",
+    "airlineCompany": "IndiGo",
+    "planeModel": "Boeing 737 Jet",
+    "totalSeats": 150,
+    "availableSeats": 128,
+    "departureTime": "2026-07-05T12:00:00.000Z",
+    "arrivalTime": "2026-07-05T13:25:00.000Z",
+    "departureAirport": "Melbourne - Tullamarine Airport",
+    "departureCode": "MEL",
+    "departureCoordinates": {
+      "lat": 42,
+      "lon": 144
+    },
+    "arrivalAirport": "Sydney Kingsford Smith Airport",
+    "arrivalCode": "SYD",
+    "arrivalCoordinates": {
+      "lat": -33.946,
+      "lon": 151.177
+    },
+    "price": 872
+  },
+  {
+    "flightNumber": "EK5442",
+    "airlineCompany": "Emirates",
+    "planeModel": "Boeing 737 Jet",
+    "totalSeats": 150,
+    "availableSeats": 117,
+    "departureTime": "2026-07-05T12:00:00.000Z",
+    "arrivalTime": "2026-07-05T13:25:00.000Z",
+    "departureAirport": "Melbourne - Tullamarine Airport",
+    "departureCode": "MEL",
+    "departureCoordinates": {
+      "lat": 42,
+      "lon": 144
+    },
+    "arrivalAirport": "Sydney Kingsford Smith Airport",
+    "arrivalCode": "SYD",
+    "arrivalCoordinates": {
+      "lat": -33.946,
+      "lon": 151.177
+    },
+    "price": 150
+  },
+  {
+    "flightNumber": "QF3961",
+    "airlineCompany": "Qantas",
+    "planeModel": "Boeing 737 Jet",
+    "totalSeats": 150,
+    "availableSeats": 116,
+    "departureTime": "2026-07-05T12:00:00.000Z",
+    "arrivalTime": "2026-07-05T10:35:00.000Z",
+    "departureAirport": "Melbourne - Tullamarine Airport",
+    "departureCode": "MEL",
+    "departureCoordinates": {
+      "lat": 42,
+      "lon": 144
+    },
+    "arrivalAirport": "Arturo Merino Benitez",
+    "arrivalCode": "SCL",
+    "arrivalCoordinates": {
+      "lat": -33.393,
+      "lon": -70.786
+    },
+    "price": 516
+  },
+  {
+    "flightNumber": "ZL3472",
+    "airlineCompany": "Rex",
+    "planeModel": "Boeing 737 Jet",
+    "totalSeats": 150,
+    "availableSeats": 129,
+    "departureTime": "2026-07-05T11:20:00.000Z",
+    "arrivalTime": "2026-07-05T12:40:00.000Z",
+    "departureAirport": "Melbourne - Tullamarine Airport",
+    "departureCode": "MEL",
+    "departureCoordinates": {
+      "lat": 42,
+      "lon": 144
+    },
+    "arrivalAirport": "Merimbula",
+    "arrivalCode": "MIM",
+    "arrivalCoordinates": {
+      "lat": 57,
+      "lon": -61
+    },
+    "price": 315
+  },
+  {
+    "flightNumber": "QA1466",
+    "airlineCompany": "QantasLink",
+    "planeModel": "Boeing 737 Jet",
+    "totalSeats": 150,
+    "availableSeats": 131,
+    "departureTime": "2026-07-05T10:50:00.000Z",
+    "arrivalTime": "2026-07-05T12:10:00.000Z",
+    "departureAirport": "Melbourne - Tullamarine Airport",
+    "departureCode": "MEL",
+    "departureCoordinates": {
+      "lat": 42,
+      "lon": 144
+    },
+    "arrivalAirport": "Canberra",
+    "arrivalCode": "CBR",
+    "arrivalCoordinates": {
+      "lat": 25,
+      "lon": -55
+    },
+    "price": 264
+  },
+  {
+    "flightNumber": "EM43",
+    "airlineCompany": "empty",
+    "planeModel": "Boeing 737 Jet",
+    "totalSeats": 150,
+    "availableSeats": 131,
+    "departureTime": "2026-07-05T12:00:00.000Z",
+    "arrivalTime": "2026-07-05T14:10:00.000Z",
+    "departureAirport": "Essendon",
+    "departureCode": "MEB",
+    "departureCoordinates": {
+      "lat": 32,
+      "lon": 74
+    },
+    "arrivalAirport": "Sydney Bankstown",
+    "arrivalCode": "BWU",
+    "arrivalCoordinates": {
+      "lat": 48,
+      "lon": -44
+    },
+    "price": 216
+  },
+  {
+    "flightNumber": "EY7557",
+    "airlineCompany": "Etihad Airways",
+    "planeModel": "Boeing 737 Jet",
+    "totalSeats": 150,
+    "availableSeats": 145,
+    "departureTime": "2026-07-05T07:00:00.000Z",
+    "arrivalTime": "2026-07-05T09:45:00.000Z",
+    "departureAirport": "Barajas",
+    "departureCode": "MAD",
+    "departureCoordinates": {
+      "lat": 40.498,
+      "lon": -3.567
+    },
+    "arrivalAirport": "Frankfurt International Airport",
+    "arrivalCode": "FRA",
+    "arrivalCoordinates": {
+      "lat": 50.033,
+      "lon": 8.57
+    },
+    "price": 802
+  },
+  {
+    "flightNumber": "CI9235",
+    "airlineCompany": "China Airlines",
+    "planeModel": "Boeing 737 Jet",
+    "totalSeats": 150,
+    "availableSeats": 126,
+    "departureTime": "2026-07-05T07:00:00.000Z",
+    "arrivalTime": "2026-07-05T09:45:00.000Z",
+    "departureAirport": "Barajas",
+    "departureCode": "MAD",
+    "departureCoordinates": {
+      "lat": 40.498,
+      "lon": -3.567
+    },
+    "arrivalAirport": "Frankfurt International Airport",
+    "arrivalCode": "FRA",
+    "arrivalCoordinates": {
+      "lat": 50.033,
+      "lon": 8.57
+    },
+    "price": 898
+  },
+  {
+    "flightNumber": "AM6888",
+    "airlineCompany": "Aeromexico",
+    "planeModel": "Boeing 737 Jet",
+    "totalSeats": 150,
+    "availableSeats": 114,
+    "departureTime": "2026-07-05T07:00:00.000Z",
+    "arrivalTime": "2026-07-05T09:45:00.000Z",
+    "departureAirport": "Barajas",
+    "departureCode": "MAD",
+    "departureCoordinates": {
+      "lat": 40.498,
+      "lon": -3.567
+    },
+    "arrivalAirport": "Frankfurt International Airport",
+    "arrivalCode": "FRA",
+    "arrivalCoordinates": {
+      "lat": 50.033,
+      "lon": 8.57
+    },
+    "price": 853
+  },
+  {
+    "flightNumber": "CA3906",
+    "airlineCompany": "Air China",
+    "planeModel": "Boeing 737 Jet",
+    "totalSeats": 150,
+    "availableSeats": 130,
+    "departureTime": "2026-07-05T12:45:00.000Z",
+    "arrivalTime": "2026-07-05T14:25:00.000Z",
+    "departureAirport": "Gonggar/Lhasa",
+    "departureCode": "LXA",
+    "departureCoordinates": {
+      "lat": -11,
+      "lon": -17
+    },
+    "arrivalAirport": "Shuangliu",
+    "arrivalCode": "CTU",
+    "arrivalCoordinates": {
+      "lat": 36,
+      "lon": -88
+    },
+    "price": 270
+  },
+  {
+    "flightNumber": "KY6779",
+    "airlineCompany": "Kunming Airlines",
+    "planeModel": "Boeing 737 Jet",
+    "totalSeats": 150,
+    "availableSeats": 138,
+    "departureTime": "2026-07-05T12:40:00.000Z",
+    "arrivalTime": "2026-07-05T15:25:00.000Z",
+    "departureAirport": "Gonggar/Lhasa",
+    "departureCode": "LXA",
+    "departureCoordinates": {
+      "lat": -11,
+      "lon": -17
+    },
+    "arrivalAirport": "Xianyang",
+    "arrivalCode": "XIY",
+    "arrivalCoordinates": {
+      "lat": -30,
+      "lon": -140
+    },
+    "price": 614
+  },
+  {
+    "flightNumber": "GJ5449",
+    "airlineCompany": "Loong Air",
+    "planeModel": "Boeing 737 Jet",
+    "totalSeats": 150,
+    "availableSeats": 148,
+    "departureTime": "2026-07-05T12:40:00.000Z",
+    "arrivalTime": "2026-07-05T15:25:00.000Z",
+    "departureAirport": "Gonggar/Lhasa",
+    "departureCode": "LXA",
+    "departureCoordinates": {
+      "lat": -11,
+      "lon": -17
+    },
+    "arrivalAirport": "Xianyang",
+    "arrivalCode": "XIY",
+    "arrivalCoordinates": {
+      "lat": -30,
+      "lon": -140
+    },
+    "price": 395
+  },
+  {
+    "flightNumber": "EU7807",
+    "airlineCompany": "Chengdu Airlines",
+    "planeModel": "Boeing 737 Jet",
+    "totalSeats": 150,
+    "availableSeats": 144,
+    "departureTime": "2026-07-05T12:40:00.000Z",
+    "arrivalTime": "2026-07-05T15:25:00.000Z",
+    "departureAirport": "Gonggar/Lhasa",
+    "departureCode": "LXA",
+    "departureCoordinates": {
+      "lat": -11,
+      "lon": -17
+    },
+    "arrivalAirport": "Xianyang",
+    "arrivalCode": "XIY",
+    "arrivalCoordinates": {
+      "lat": -30,
+      "lon": -140
+    },
+    "price": 347
+  },
+  {
+    "flightNumber": "SC6107",
+    "airlineCompany": "Shandong Airlines",
+    "planeModel": "Boeing 737 Jet",
+    "totalSeats": 150,
+    "availableSeats": 130,
+    "departureTime": "2026-07-05T12:40:00.000Z",
+    "arrivalTime": "2026-07-05T15:25:00.000Z",
+    "departureAirport": "Gonggar/Lhasa",
+    "departureCode": "LXA",
+    "departureCoordinates": {
+      "lat": -11,
+      "lon": -17
+    },
+    "arrivalAirport": "Xianyang",
+    "arrivalCode": "XIY",
+    "arrivalCoordinates": {
+      "lat": -30,
+      "lon": -140
+    },
+    "price": 781
+  },
+  {
+    "flightNumber": "ZH3719",
+    "airlineCompany": "Shenzhen Airlines",
+    "planeModel": "Boeing 737 Jet",
+    "totalSeats": 150,
+    "availableSeats": 114,
+    "departureTime": "2026-07-05T12:40:00.000Z",
+    "arrivalTime": "2026-07-05T15:25:00.000Z",
+    "departureAirport": "Gonggar/Lhasa",
+    "departureCode": "LXA",
+    "departureCoordinates": {
+      "lat": -11,
+      "lon": -17
+    },
+    "arrivalAirport": "Xianyang",
+    "arrivalCode": "XIY",
+    "arrivalCoordinates": {
+      "lat": -30,
+      "lon": -140
+    },
+    "price": 676
+  },
+  {
+    "flightNumber": "CA5341",
+    "airlineCompany": "Air China",
+    "planeModel": "Boeing 737 Jet",
+    "totalSeats": 150,
+    "availableSeats": 149,
+    "departureTime": "2026-07-05T12:40:00.000Z",
+    "arrivalTime": "2026-07-05T15:25:00.000Z",
+    "departureAirport": "Gonggar/Lhasa",
+    "departureCode": "LXA",
+    "departureCoordinates": {
+      "lat": -11,
+      "lon": -17
+    },
+    "arrivalAirport": "Xianyang",
+    "arrivalCode": "XIY",
+    "arrivalCoordinates": {
+      "lat": -30,
+      "lon": -140
+    },
+    "price": 755
+  },
+  {
+    "flightNumber": "EM909",
+    "airlineCompany": "empty",
+    "planeModel": "Boeing 737 Jet",
+    "totalSeats": 150,
+    "availableSeats": 132,
+    "departureTime": "2026-07-05T13:50:00.000Z",
+    "arrivalTime": "2026-07-05T14:40:00.000Z",
+    "departureAirport": "King Island",
+    "departureCode": "KNS",
+    "departureCoordinates": {
+      "lat": 56,
+      "lon": -148
+    },
+    "arrivalAirport": "Launceston",
+    "arrivalCode": "LST",
+    "arrivalCoordinates": {
+      "lat": -37,
+      "lon": 111
+    },
+    "price": 694
+  },
+  {
+    "flightNumber": "ID1900",
+    "airlineCompany": "Batik Air",
+    "planeModel": "Boeing 737 Jet",
+    "totalSeats": 150,
+    "availableSeats": 115,
+    "departureTime": "2026-07-05T09:30:00.000Z",
+    "arrivalTime": "2026-07-05T12:30:00.000Z",
+    "departureAirport": "Kuala Lumpur International Airport (klia)",
+    "departureCode": "KUL",
+    "departureCoordinates": {
+      "lat": 46,
+      "lon": -118
+    },
+    "arrivalAirport": "Tawau",
+    "arrivalCode": "TWU",
+    "arrivalCoordinates": {
+      "lat": -34,
+      "lon": 82
+    },
+    "price": 597
+  },
+  {
+    "flightNumber": "SQ8339",
+    "airlineCompany": "Singapore Airlines",
+    "planeModel": "Boeing 737 Jet",
+    "totalSeats": 150,
+    "availableSeats": 147,
+    "departureTime": "2026-07-05T11:55:00.000Z",
+    "arrivalTime": "2026-07-05T12:55:00.000Z",
+    "departureAirport": "Kuantan",
+    "departureCode": "KUA",
+    "departureCoordinates": {
+      "lat": 35,
+      "lon": 165
+    },
+    "arrivalAirport": "Singapore Changi",
+    "arrivalCode": "SIN",
+    "arrivalCoordinates": {
+      "lat": 1.364,
+      "lon": 103.991
+    },
+    "price": 209
+  },
+  {
+    "flightNumber": "TK7982",
+    "airlineCompany": "Turkish Airlines",
+    "planeModel": "Boeing 737 Jet",
+    "totalSeats": 150,
+    "availableSeats": 143,
+    "departureTime": "2026-07-05T10:55:00.000Z",
+    "arrivalTime": "2026-07-05T11:50:00.000Z",
+    "departureAirport": "Kuantan",
+    "departureCode": "KUA",
+    "departureCoordinates": {
+      "lat": 35,
+      "lon": 165
+    },
+    "arrivalAirport": "Kuala Lumpur International Airport (klia)",
+    "arrivalCode": "KUL",
+    "arrivalCoordinates": {
+      "lat": 46,
+      "lon": -118
+    },
+    "price": 478
+  },
+  {
+    "flightNumber": "SQ5525",
+    "airlineCompany": "Singapore Airlines",
+    "planeModel": "Boeing 737 Jet",
+    "totalSeats": 150,
+    "availableSeats": 146,
+    "departureTime": "2026-07-05T10:55:00.000Z",
+    "arrivalTime": "2026-07-05T11:50:00.000Z",
+    "departureAirport": "Kuantan",
+    "departureCode": "KUA",
+    "departureCoordinates": {
+      "lat": 35,
+      "lon": 165
+    },
+    "arrivalAirport": "Kuala Lumpur International Airport (klia)",
+    "arrivalCode": "KUL",
+    "arrivalCoordinates": {
+      "lat": 46,
+      "lon": -118
+    },
+    "price": 641
+  },
+  {
+    "flightNumber": "CA8778",
+    "airlineCompany": "Air China",
+    "planeModel": "Boeing 737 Jet",
+    "totalSeats": 150,
+    "availableSeats": 124,
+    "departureTime": "2026-07-05T10:45:00.000Z",
+    "arrivalTime": "2026-07-05T13:50:00.000Z",
+    "departureAirport": "Kunming",
+    "departureCode": "KMG",
+    "departureCoordinates": {
+      "lat": 13,
+      "lon": -89
+    },
+    "arrivalAirport": "Jinan",
+    "arrivalCode": "TNA",
+    "arrivalCoordinates": {
+      "lat": -3,
+      "lon": 149
+    },
+    "price": 779
+  },
+  {
+    "flightNumber": "TV3426",
+    "airlineCompany": "Tibet Airlines",
+    "planeModel": "Boeing 737 Jet",
+    "totalSeats": 150,
+    "availableSeats": 114,
+    "departureTime": "2026-07-05T10:45:00.000Z",
+    "arrivalTime": "2026-07-05T13:50:00.000Z",
+    "departureAirport": "Kunming",
+    "departureCode": "KMG",
+    "departureCoordinates": {
+      "lat": 13,
+      "lon": -89
+    },
+    "arrivalAirport": "Jinan",
+    "arrivalCode": "TNA",
+    "arrivalCoordinates": {
+      "lat": -3,
+      "lon": 149
+    },
+    "price": 248
+  },
+  {
+    "flightNumber": "G56682",
+    "airlineCompany": "China Express Airlines",
+    "planeModel": "Boeing 737 Jet",
+    "totalSeats": 150,
+    "availableSeats": 119,
+    "departureTime": "2026-07-05T10:45:00.000Z",
+    "arrivalTime": "2026-07-05T13:50:00.000Z",
+    "departureAirport": "Kunming",
+    "departureCode": "KMG",
+    "departureCoordinates": {
+      "lat": 13,
+      "lon": -89
+    },
+    "arrivalAirport": "Jinan",
+    "arrivalCode": "TNA",
+    "arrivalCoordinates": {
+      "lat": -3,
+      "lon": 149
+    },
+    "price": 230
+  },
+  {
+    "flightNumber": "ZH2900",
+    "airlineCompany": "Shenzhen Airlines",
+    "planeModel": "Boeing 737 Jet",
+    "totalSeats": 150,
+    "availableSeats": 116,
+    "departureTime": "2026-07-05T10:45:00.000Z",
+    "arrivalTime": "2026-07-05T13:50:00.000Z",
+    "departureAirport": "Kunming",
+    "departureCode": "KMG",
+    "departureCoordinates": {
+      "lat": 13,
+      "lon": -89
+    },
+    "arrivalAirport": "Jinan",
+    "arrivalCode": "TNA",
+    "arrivalCoordinates": {
+      "lat": -3,
+      "lon": 149
+    },
+    "price": 570
+  },
+  {
+    "flightNumber": "3U1212",
+    "airlineCompany": "Sichuan Airlines",
+    "planeModel": "Boeing 737 Jet",
+    "totalSeats": 150,
+    "availableSeats": 135,
+    "departureTime": "2026-07-05T10:30:00.000Z",
+    "arrivalTime": "2026-07-05T12:45:00.000Z",
+    "departureAirport": "Kunming",
+    "departureCode": "KMG",
+    "departureCoordinates": {
+      "lat": 13,
+      "lon": -89
+    },
+    "arrivalAirport": "Guangzhou Baiyun International",
+    "arrivalCode": "CAN",
+    "arrivalCoordinates": {
+      "lat": -10,
+      "lon": 60
+    },
+    "price": 931
+  },
+  {
+    "flightNumber": "EK7449",
+    "airlineCompany": "Emirates",
+    "planeModel": "Boeing 737 Jet",
+    "totalSeats": 150,
+    "availableSeats": 150,
+    "departureTime": "2026-07-05T10:30:00.000Z",
+    "arrivalTime": "2026-07-05T12:45:00.000Z",
+    "departureAirport": "Kunming",
+    "departureCode": "KMG",
+    "departureCoordinates": {
+      "lat": 13,
+      "lon": -89
+    },
+    "arrivalAirport": "Guangzhou Baiyun International",
+    "arrivalCode": "CAN",
+    "arrivalCoordinates": {
+      "lat": -10,
+      "lon": 60
+    },
+    "price": 860
+  },
+  {
+    "flightNumber": "MF7305",
+    "airlineCompany": "Xiamen Air",
+    "planeModel": "Boeing 737 Jet",
+    "totalSeats": 150,
+    "availableSeats": 147,
+    "departureTime": "2026-07-05T10:25:00.000Z",
+    "arrivalTime": "2026-07-05T13:05:00.000Z",
+    "departureAirport": "Kunming",
+    "departureCode": "KMG",
+    "departureCoordinates": {
+      "lat": 13,
+      "lon": -89
+    },
+    "arrivalAirport": "Xiamen",
+    "arrivalCode": "XMN",
+    "arrivalCoordinates": {
+      "lat": -27,
+      "lon": -69
+    },
+    "price": 669
+  },
+  {
+    "flightNumber": "3U5305",
+    "airlineCompany": "Sichuan Airlines",
+    "planeModel": "Boeing 737 Jet",
+    "totalSeats": 150,
+    "availableSeats": 118,
+    "departureTime": "2026-07-05T10:25:00.000Z",
+    "arrivalTime": "2026-07-05T13:05:00.000Z",
+    "departureAirport": "Kunming",
+    "departureCode": "KMG",
+    "departureCoordinates": {
+      "lat": 13,
+      "lon": -89
+    },
+    "arrivalAirport": "Xiamen",
+    "arrivalCode": "XMN",
+    "arrivalCoordinates": {
+      "lat": -27,
+      "lon": -69
+    },
+    "price": 765
+  },
+  {
+    "flightNumber": "NS6912",
+    "airlineCompany": "Hebei Airlines",
+    "planeModel": "Boeing 737 Jet",
+    "totalSeats": 150,
+    "availableSeats": 150,
+    "departureTime": "2026-07-05T13:35:00.000Z",
+    "arrivalTime": "2026-07-05T15:25:00.000Z",
+    "departureAirport": "Guiyang",
+    "departureCode": "KWE",
+    "departureCoordinates": {
+      "lat": -9,
+      "lon": -93
+    },
+    "arrivalAirport": "Nanchang",
+    "arrivalCode": "KHN",
+    "arrivalCoordinates": {
+      "lat": -25,
+      "lon": -45
+    },
+    "price": 800
+  },
+  {
+    "flightNumber": "MF5491",
+    "airlineCompany": "Xiamen Air",
+    "planeModel": "Boeing 737 Jet",
+    "totalSeats": 150,
+    "availableSeats": 132,
+    "departureTime": "2026-07-05T13:35:00.000Z",
+    "arrivalTime": "2026-07-05T15:25:00.000Z",
+    "departureAirport": "Guiyang",
+    "departureCode": "KWE",
+    "departureCoordinates": {
+      "lat": -9,
+      "lon": -93
+    },
+    "arrivalAirport": "Nanchang",
+    "arrivalCode": "KHN",
+    "arrivalCoordinates": {
+      "lat": -25,
+      "lon": -45
+    },
+    "price": 361
+  },
+  {
+    "flightNumber": "BR8917",
+    "airlineCompany": "EVA Air",
+    "planeModel": "Boeing 737 Jet",
+    "totalSeats": 150,
+    "availableSeats": 120,
+    "departureTime": "2026-07-05T09:10:00.000Z",
+    "arrivalTime": "2026-07-05T10:00:00.000Z",
+    "departureAirport": "Kaoshiung International Airport",
+    "departureCode": "KHH",
+    "departureCoordinates": {
+      "lat": -31,
+      "lon": -87
+    },
+    "arrivalAirport": "Shang-Yi",
+    "arrivalCode": "KNH",
+    "arrivalCoordinates": {
+      "lat": 45,
+      "lon": 135
+    },
+    "price": 498
+  },
+  {
+    "flightNumber": "MF7461",
+    "airlineCompany": "Xiamen Air",
+    "planeModel": "Boeing 737 Jet",
+    "totalSeats": 150,
+    "availableSeats": 141,
+    "departureTime": "2026-07-05T15:55:00.000Z",
+    "arrivalTime": "2026-07-05T21:30:00.000Z",
+    "departureAirport": "Kashi",
+    "departureCode": "KHG",
+    "departureCoordinates": {
+      "lat": -32,
+      "lon": -94
+    },
+    "arrivalAirport": "Qingdao",
+    "arrivalCode": "TAO",
+    "arrivalCoordinates": {
+      "lat": 48,
+      "lon": -54
+    },
+    "price": 913
+  },
+  {
+    "flightNumber": "MF5187",
+    "airlineCompany": "Xiamen Air",
+    "planeModel": "Boeing 737 Jet",
+    "totalSeats": 150,
+    "availableSeats": 116,
+    "departureTime": "2026-07-05T15:50:00.000Z",
+    "arrivalTime": "2026-07-05T20:00:00.000Z",
+    "departureAirport": "Kashi",
+    "departureCode": "KHG",
+    "departureCoordinates": {
+      "lat": -32,
+      "lon": -94
+    },
+    "arrivalAirport": "Yinchuan",
+    "arrivalCode": "INC",
+    "arrivalCoordinates": {
+      "lat": -12,
+      "lon": -34
+    },
+    "price": 569
+  },
+  {
+    "flightNumber": "VJ1983",
+    "airlineCompany": "VietJet Air",
+    "planeModel": "Boeing 737 Jet",
+    "totalSeats": 150,
+    "availableSeats": 112,
+    "departureTime": "2026-07-05T09:10:00.000Z",
+    "arrivalTime": "2026-07-05T10:20:00.000Z",
+    "departureAirport": "Kashi",
+    "departureCode": "KHG",
+    "departureCoordinates": {
+      "lat": -32,
+      "lon": -94
+    },
+    "arrivalAirport": "Hotan",
+    "arrivalCode": "HTN",
+    "arrivalCoordinates": {
+      "lat": -6,
+      "lon": 18
+    },
+    "price": 717
+  },
+  {
+    "flightNumber": "X11500",
+    "airlineCompany": "Global Airlines",
+    "planeModel": "Boeing 737 Jet",
+    "totalSeats": 150,
+    "availableSeats": 148,
+    "departureTime": "2026-07-05T02:30:00.000Z",
+    "arrivalTime": "2026-07-05T06:25:00.000Z",
+    "departureAirport": "El Prat De Llobregat",
+    "departureCode": "BCN",
+    "departureCoordinates": {
+      "lat": -29,
+      "lon": -113
+    },
+    "arrivalAirport": "Bacau",
+    "arrivalCode": "BCM",
+    "arrivalCoordinates": {
+      "lat": -30,
+      "lon": -120
+    },
+    "price": 653
+  },
+  {
+    "flightNumber": "A15235",
+    "airlineCompany": "Global Airlines",
+    "planeModel": "Boeing 737 Jet",
+    "totalSeats": 150,
+    "availableSeats": 130,
+    "departureTime": "2026-07-05T02:30:00.000Z",
+    "arrivalTime": "2026-07-05T06:25:00.000Z",
+    "departureAirport": "El Prat De Llobregat",
+    "departureCode": "BCN",
+    "departureCoordinates": {
+      "lat": -29,
+      "lon": -113
+    },
+    "arrivalAirport": "Bacau",
+    "arrivalCode": "BCM",
+    "arrivalCoordinates": {
+      "lat": -30,
+      "lon": -120
+    },
+    "price": 270
   }
 ]

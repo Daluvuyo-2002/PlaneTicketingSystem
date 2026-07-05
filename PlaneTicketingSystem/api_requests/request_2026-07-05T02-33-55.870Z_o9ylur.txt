@@ -1,0 +1,25 @@
+Timestamp: 2026-07-05T02:33:55.885Z
+
+Method: POST
+
+URL: /api/users
+
+IP Address: ::1
+
+Headers: {
+  "user-agent": "Mozilla/5.0 (Windows NT; Windows NT 10.0; en-ZA) WindowsPowerShell/5.1.26100.8737",
+  "content-type": "application/json",
+  "host": "localhost:2015",
+  "content-length": "131",
+  "expect": "100-continue",
+  "connection": "Keep-Alive"
+}
+
+Query Params: {}
+
+Body: {
+  "email": "api_test_auth@example.com",
+  "age": 22,
+  "name": "API Test User",
+  "password": "securepassword"
+}

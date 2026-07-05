@@ -212,7 +212,7 @@ async function searchAviationstackFlights(originCode, destinationCode, depDateSt
   }
 
   try {
-    let url = `https://api.aviationstack.com/v1/flights?access_key=${accessKey}&limit=200`;
+    let url = `http://api.aviationstack.com/v1/flights?access_key=${accessKey}&limit=100`;
     if (originCode && destinationCode) {
       url += `&dep_iata=${originCode.toUpperCase()}&arr_iata=${destinationCode.toUpperCase()}`;
     }
@@ -305,15 +305,34 @@ async function getCachedFlightsFallback(originCode, destinationCode) {
   return null;
 }
 
-async function searchFlights(originCode, destinationCode, depDateStr) {
-  // 1. Try Aviationstack Live API first
+async function searchFlights(originCode, destinationCode, depDateStr, forceRefresh = false) {
+  // If not forcing a refresh, check local cache sources first
+  if (!forceRefresh) {
+    // 1. Try database cache (planes stored in MongoDB)
+    const cachedFlights = await getCachedFlightsFallback(originCode, destinationCode);
+    if (cachedFlights && cachedFlights.length > 0) {
+      console.log(`[CACHE HIT] Returning ${cachedFlights.length} flights from database cache.`);
+      return cachedFlights;
+    }
+
+    // 2. Try local cache file (cached_flights.json)
+    const fileCachedFlights = await getLocalCacheFlights(originCode, destinationCode);
+    if (fileCachedFlights && fileCachedFlights.length > 0) {
+      console.log(`[FILE CACHE HIT] Returning ${fileCachedFlights.length} flights from local cache file.`);
+      return fileCachedFlights;
+    }
+  }
+
+  console.log(forceRefresh ? "[FORCE REFRESH] Fetching fresh live flight data..." : "[CACHE MISS] Fetching fresh live flight data...");
+
+  // 3. Try Aviationstack Live API first
   const aviationstackFlights = await searchAviationstackFlights(originCode, destinationCode, depDateStr);
   if (aviationstackFlights && aviationstackFlights.length > 0) {
     console.log(`Using live Aviationstack flights data (${aviationstackFlights.length} flights loaded)`);
     return aviationstackFlights;
   }
 
-  // 2. Fallback to Amadeus API
+  // 4. Fallback to Amadeus API
   const token = await getAmadeusToken();
   if (token) {
     try {
@@ -369,24 +388,27 @@ async function searchFlights(originCode, destinationCode, depDateStr) {
         }
       }
     } catch (err) {
-      console.warn("Amadeus API fetch failed, proceeding to database fallback:", err.message);
+      console.warn("Amadeus API fetch failed:", err.message);
     }
   }
 
-  // 3. Fallback to database cache (most recent API request data)
-  const cachedFlights = await getCachedFlightsFallback(originCode, destinationCode);
-  if (cachedFlights && cachedFlights.length > 0) {
-    return cachedFlights;
+  // If forceRefresh was true but live APIs failed, try fallback cache as a last resort
+  if (forceRefresh) {
+    const cachedFlights = await getCachedFlightsFallback(originCode, destinationCode);
+    if (cachedFlights && cachedFlights.length > 0) {
+      console.log(`[REFRESH FALLBACK] APIs failed. Reverting to database cache.`);
+      return cachedFlights;
+    }
+
+    const fileCachedFlights = await getLocalCacheFlights(originCode, destinationCode);
+    if (fileCachedFlights && fileCachedFlights.length > 0) {
+      console.log(`[REFRESH FALLBACK] APIs failed. Reverting to local cache file.`);
+      return fileCachedFlights;
+    }
   }
 
-  // 3.5 Fallback to local cache file (if database is empty/cleared)
-  const fileCachedFlights = await getLocalCacheFlights(originCode, destinationCode);
-  if (fileCachedFlights && fileCachedFlights.length > 0) {
-    return fileCachedFlights;
-  }
-
-  // 4. Ultimate fallback to mock data (e.g. at first startup when database has no records yet)
-  console.log("No cached flight data found in database or local file. Using Mock Flight API Mode...");
+  // 5. Ultimate fallback to mock data (e.g. at first startup when database has no records yet)
+  console.log("No cached flight data found. Using Mock Flight API Mode...");
   const mock = generateMockFlights();
   if (originCode && destinationCode) {
     return mock.filter(f => 

@@ -8,6 +8,7 @@ const { checkUserOwnership, checkTicketOwnership } = require('../middleware/auth
 //User Routes
 router.get('/users/default', apiControllers.getOrCreateDefaultUser);
 router.post('/users', apiControllers.createUser);
+router.post('/users/login', apiControllers.loginUser);
 router.get('/users/:id', authenticateJWT, checkUserOwnership, apiControllers.getUser);
 router.put('/users/:id', authenticateJWT, checkUserOwnership, apiControllers.updateUser);
 router.delete('/users/:id', authenticateJWT, checkUserOwnership, apiControllers.deleteUser);

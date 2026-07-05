@@ -1,16 +1,24 @@
-Error running git status: Command failed: git status
-fatal: not a git repository (or any of the parent directories): .git
+On branch main
+Changes not staged for commit:
+  (use "git add <file>..." to update what will be committed)
+  (use "git restore <file>..." to discard changes in working directory)
+	modified:   config/cached_flights.json
+	modified:   config/flightService.js
+	modified:   controllers/apiControllers.js
+	modified:   git_status.txt
+	modified:   middleware/authorize.js
+	modified:   models/User.js
+	modified:   public/3d_assets/plane.glb
+	modified:   public/js/globe.js
+	modified:   routes/apiRoutes.js
+	modified:   server.js
+	modified:   test_api.js
+	modified:   views/pages/dashboard.ejs
 
-Error: Command failed: git status
-fatal: not a git repository (or any of the parent directories): .git
+Untracked files:
+  (use "git add <file>..." to include in what will be committed)
+	README.md
+	challenges/
+	middleware/requestLogger.js
 
-    at genericNodeError (node:internal/errors:985:15)
-    at wrappedFn (node:internal/errors:539:14)
-    at checkExecSyncError (node:child_process:925:11)
-    at execSync (node:child_process:997:15)
-    at Object.<anonymous> (C:\Users\vuyot\Downloads\PlaneTicketingSystem\PlaneTicketingSystem\controllers\pageControllers.js:10:20)
-    at Module._compile (node:internal/modules/cjs/loader:1830:14)
-    at Object..js (node:internal/modules/cjs/loader:1961:10)
-    at Module.load (node:internal/modules/cjs/loader:1553:32)
-    at Module._load (node:internal/modules/cjs/loader:1355:12)
-    at wrapModuleLoad (node:internal/modules/cjs/loader:255:19)
+no changes added to commit (use "git add" and/or "git commit -a")
